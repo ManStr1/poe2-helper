@@ -216,7 +216,7 @@ public sealed class PriceQuery(PriceIndex index)
         { Change = entry.Change, LowData = entry.LowData };
     }
 
-    private static PriceAnswer Summarize(Phrase name, IReadOnlyList<PriceEntry> pool, Phrase? note)
+    private static PriceAnswer Summarize(Phrase name, List<PriceEntry> pool, Phrase? note)
     {
         if (pool.Count == 0)
             return PriceAnswer.NotFound(name);
