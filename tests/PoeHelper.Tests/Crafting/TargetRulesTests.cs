@@ -72,8 +72,8 @@ public class TargetRulesTests
         Assert.InRange(gained / (double)tries / chaos.Good, 0.8, 1.2);
     }
 
-    [Fact]
-    public void DivineChanceMatchesValueRangeAndSandbox()
+    // A T1 Life mod rolled at its minimum, with a threshold 4 below the maximum.
+    private (CraftItem Item, CraftTarget Target, AffixMod T1, (double Lo, double Hi, int Digits) Range) LifeBelowThreshold()
     {
         var lifeLadder = AmuletLab.Ladders("to maximum Life");
         var t1 = AmuletLab.Pool.Normal.Where(m => lifeLadder.Contains(m.LadderKey)).MinBy(m => m.Tier)!;
@@ -81,6 +81,13 @@ public class TargetRulesTests
         var target = DivineOdds.WithMinValues(new CraftTarget(lifeLadder), AmuletLab.Pool, new Dictionary<string, double> { [t1.LadderKey] = range.Hi - 4 });
         var rare = RareWithoutTargets();
         var item = rare with { Mods = [.. rare.Mods.Take(3), CraftSim.Rolled(t1, ModOrigin.Normal, _lab.Rng) with { Lines = [$"+{range.Lo}({range.Lo}-{range.Hi}) to maximum Life"] }] };
+        return (item, target, t1, range);
+    }
+
+    [Fact]
+    public void DivineChanceMatchesValueRangeAndSandbox()
+    {
+        var (item, target, t1, range) = LifeBelowThreshold();
         var analysis = AmuletLab.Analyze(item);
 
         var divine = NextStep.Evaluate(analysis, target).First(r => r.Label == "Divine Orb");
@@ -91,6 +98,31 @@ public class TargetRulesTests
         Assert.Null(divine.Unavailable);
         Assert.Equal(5 / (range.Hi - range.Lo + 1), divine.Good, 9);
         Assert.InRange(hits / (double)tries - divine.Good, -0.03, 0.03);
+    }
+
+    [Fact]
+    public void DivineRepeatStopsWhenValueThresholdIsMet()
+    {
+        var (item, target, _, _) = LifeBelowThreshold();
+        var divine = NextStep.Evaluate(AmuletLab.Analyze(item), target).First(r => r.Label == "Divine Orb");
+        var start = TargetProgress.Of(AmuletLab.Analyze(item), target);
+
+        var attempts = new List<int>();
+        for (var run = 0; run < 300; run++)
+        {
+            var (current, n) = (item, 0);
+            do
+            {
+                current = _lab.Apply(current, new StepSpec(StepAction.Divine));
+                n++;
+            }
+            while (!TargetProgress.Of(AmuletLab.Analyze(current), target).IsBetterThan(start) && n < 1000);
+            Assert.True(DivineOdds.Odds(AmuletLab.Analyze(current), target) is { Met: true });
+            attempts.Add(n);
+        }
+
+        Assert.Equal(new TargetProgress(1, 0), start);
+        Assert.InRange(attempts.Average() * divine.Good, 0.8, 1.2);
     }
 
     [Fact]

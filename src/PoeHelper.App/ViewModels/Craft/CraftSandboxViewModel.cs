@@ -156,7 +156,8 @@ public sealed partial class CraftSandboxViewModel(CraftState state, CraftPricing
         state.Refresh();
     }
 
-    // Repeats the action until the item holds more targets than before; the journal gets one entry.
+    // Repeats the action until the item holds more targets, or more targets meeting their value thresholds, than before;
+    // the journal gets one entry.
     [RelayCommand]
     private void Repeat(CraftStepRow row)
     {
@@ -164,7 +165,7 @@ public sealed partial class CraftSandboxViewModel(CraftState state, CraftPricing
             return;
         var target = state.Target(pool);
         var item = state.Item!;
-        var start = NextStep.Reached(CraftAnalysis.Create(item, pool), target);
+        var start = TargetProgress.Of(CraftAnalysis.Create(item, pool), target);
         var (attempts, reached, stop) = (0, false, (string?)null);
         var watch = Stopwatch.StartNew();
         while (attempts < RepeatLimit)
@@ -178,7 +179,7 @@ public sealed partial class CraftSandboxViewModel(CraftState state, CraftPricing
             }
             attempts++;
             item = result.Item;
-            if (NextStep.Reached(CraftAnalysis.Create(item, pool), target) > start)
+            if (TargetProgress.Of(CraftAnalysis.Create(item, pool), target).IsBetterThan(start))
             {
                 reached = true;
                 break;
