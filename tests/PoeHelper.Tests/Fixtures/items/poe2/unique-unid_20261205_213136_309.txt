@@ -1,0 +1,11 @@
+Item Class: Quarterstaves
+Rarity: Unique
+Wrapped Quarterstaff
+--------
+Physical Damage: 7-12
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.40
+--------
+Item Level: 68
+--------
+Unidentified

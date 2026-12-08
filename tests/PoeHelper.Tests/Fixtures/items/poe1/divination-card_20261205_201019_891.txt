@@ -1,0 +1,11 @@
+Item Class: Divination Cards
+Rarity: Divination Card
+Seven Years Bad Luck
+--------
+Stack Size: 3/13
+--------
+Mirror Shard
+--------
+If enough people believe something to be true, whether or not it is becomes irrelevant.
+--------
+Shift click to unstack.

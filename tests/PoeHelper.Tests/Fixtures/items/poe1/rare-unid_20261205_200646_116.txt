@@ -1,0 +1,14 @@
+Item Class: Boots
+Rarity: Rare
+Vaal Greaves
+--------
+Armour: 243
+--------
+Requirements:
+Strength: 117 (unmet)
+--------
+Sockets: W-W 
+--------
+Item Level: 71
+--------
+Unidentified

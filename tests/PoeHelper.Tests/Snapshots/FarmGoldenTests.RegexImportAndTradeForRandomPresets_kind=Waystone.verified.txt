@@ -1,0 +1,240 @@
+﻿## 0: Waystone - want All/1 tiers 0-0 rules [Want Area has patches of Ignited Ground, Want Monsters deal #% of Damage as Extra Chaos, Want Players are periodically Cursed with Temporal Chains] thresholds [MonsterRarity>=85] raw []
+regex [47] aos emp "f i" "r rarity: \+(9\d|8[5-9]|\d{3})%"
+terms Want:aos Want:emp Want:"f i" Filter:"r rarity: \+(9\d|8[5-9]|\d{3})%"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Monsters deal #% of Damage as Extra Chaos, Want Players are periodically Cursed with Temporal Chains, Want Area has patches of Ignited Ground] thresholds [MonsterRarity>=85] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_rare_monsters":{"min":85}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_133340941"},{"id":"explicit.stat_2200661314"},{"id":"explicit.stat_1629357380"}]}]},"sort":{"price":"asc"}} warnings 
+## 1: Waystone - want Any/1 tiers 0-0 rules [Want Area contains # additional Incubator Queens, Want Monsters have #% increased Attack, Cast and Movement Speed, Want Area has patches of Mana Siphoning Ground >= 38, Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit >= 34] thresholds [] raw []
+regex [15] ana|ato|att|clo
+terms Want:ana|ato|att|clo
+warnings «Area has patches of Mana Siphoning Ground»: минимум 38 регексом не выразить — ищется любое значение.; «Abyssal Monsters have increased Difficulty and Reward for each closed Pit»: минимум 34 регексом не выразить — ищется любое значение.
+import Waystone - want Any/1 tiers 0-0 rules [Want Area has patches of Mana Siphoning Ground, Want Area contains # additional Incubator Queens, Want Monsters have #% increased Attack, Cast and Movement Speed, Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_1827854662"},{"id":"explicit.stat_3909654181"},{"id":"explicit.stat_3190283174","value":{"min":38}},{"id":"explicit.stat_360553763","value":{"min":34}}]}]},"sort":{"price":"asc"}} warnings 
+## 2: Waystone - want Any/1 tiers 0-0 rules [Avoid Area has patches of Ignited Ground, Avoid Abysses spawn #% increased Monsters, Avoid Area has patches of Chilled Ground, Avoid Monsters have #% increased Stun Buildup] thresholds [] raw []
+regex [19] "!bui|chi|f i|es s"
+terms Avoid:"!bui|chi|f i|es s"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Stun Buildup, Avoid Area has patches of Chilled Ground, Avoid Area has patches of Ignited Ground, Avoid Abysses spawn #% increased Monsters] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_133340941"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_349586058"},{"id":"explicit.stat_115425161"}]}]},"sort":{"price":"asc"}} warnings 
+## 3: Waystone - want Any/1 tiers 7-16 rules [Avoid Abysses lead to an Abyssal Boss, Avoid Monsters have #% increased Stun Buildup] thresholds [] raw []
+regex [32] "tier ([7-9]|1[0-6])\)" !bos|bui
+terms Filter:"tier ([7-9]|1[0-6])\)" Avoid:!bos|bui
+warnings 
+import Waystone - want Any/1 tiers 7-16 rules [Avoid Abysses lead to an Abyssal Boss, Avoid Monsters have #% increased Stun Buildup] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":7}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_2399592398"},{"id":"explicit.stat_115425161"}]}]},"sort":{"price":"asc"}} warnings 
+## 4: Waystone - want All/1 tiers 4-11 rules [Want Monsters have #% chance to inflict Bleeding on Hit, Want Players are periodically Cursed with Enfeeble >= 22] thresholds [WaystoneChance>=34] raw []
+regex [62] "tier ([4-9]|1[01])\)" din ebl "ce: \+([4-9]\d|3[4-9]|\d{3})%"
+terms Filter:"tier ([4-9]|1[01])\)" Want:din Want:ebl Filter:"ce: \+([4-9]\d|3[4-9]|\d{3})%"
+warnings «Players are periodically Cursed with Enfeeble»: минимум 22 регексом не выразить — ищется любое значение.
+import Waystone - want All/1 tiers 4-11 rules [Want Monsters have #% chance to inflict Bleeding on Hit, Want Players are periodically Cursed with Enfeeble] thresholds [WaystoneChance>=34] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":4,"max":11},"map_bonus":{"min":34}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_2506820610"},{"id":"explicit.stat_2029171424","value":{"min":22}}]}]},"sort":{"price":"asc"}} warnings 
+## 5: Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Accuracy Rating, Avoid #% more Monster Life, Avoid Monsters have #% increased Attack, Cast and Movement Speed] thresholds [WaystoneChance>=66] raw []
+regex [44] !acc|att|mor "ce: \+([7-9]\d|6[6-9]|\d{3})%"
+terms Avoid:!acc|att|mor Filter:"ce: \+([7-9]\d|6[6-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Accuracy Rating, Avoid Monsters have #% increased Attack, Cast and Movement Speed, Avoid #% more Monster Life] thresholds [WaystoneChance>=66] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_bonus":{"min":66}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_1588049749"},{"id":"explicit.stat_95249895"},{"id":"explicit.stat_3909654181"}]}]},"sort":{"price":"asc"}} warnings 
+## 6: Waystone - want Any/1 tiers 7-11 rules [Want Monsters have #% chance to Poison on Hit, Want Players have #% less Movement and Skill Speed for each time they've used a Skill Recently, Want Players are periodically Cursed with Temporal Chains] thresholds [ItemRarity>=15] raw []
+regex [70] "tier ([7-9]|1[01])\)" "h t|iso" "m rarity: \+([2-9]\d|1[5-9]|\d{3})%"
+terms Filter:"tier ([7-9]|1[01])\)" Want:"h t|iso" Filter:"m rarity: \+([2-9]\d|1[5-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 7-11 rules [Want Players are periodically Cursed with Temporal Chains, Want Players have #% less Movement and Skill Speed for each time they've used a Skill Recently, Want Monsters have #% chance to Poison on Hit] thresholds [ItemRarity>=15] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":7,"max":11},"map_iir":{"min":15}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_95221307"},{"id":"explicit.stat_4274247770"},{"id":"explicit.stat_1629357380"}]}]},"sort":{"price":"asc"}} warnings 
+## 7: Waystone - want All/1 tiers 0-0 rules [Want Rare Monsters have # additional Modifiers >= 47, Want Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold, Want Monsters gain #% of maximum Life as Extra maximum Energy Shield >= 54] thresholds [PackSize>=170] raw []
+regex [94] esh "ve ([5-9]\d|4[7-9]|\d{3}) a" "n ([6-9]\d|5[4-9]|\d{3})% o" "ze: \+([2-9]\d{2}|1[7-9]\d)%"
+terms Want:esh Want:"ve ([5-9]\d|4[7-9]|\d{3}) a" Want:"n ([6-9]\d|5[4-9]|\d{3})% o" Filter:"ze: \+([2-9]\d{2}|1[7-9]\d)%"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold, Want Rare Monsters have # additional Modifiers >= 47, Want Monsters gain #% of maximum Life as Extra maximum Energy Shield >= 54] thresholds [PackSize>=170] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_packsize":{"min":170}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_2550456553","value":{"min":47}},{"id":"explicit.stat_1994551050"},{"id":"explicit.stat_2887760183","value":{"min":54}}]}]},"sort":{"price":"asc"}} warnings 
+## 8: Waystone - want All/1 tiers 0-0 rules [Want Abysses lead to an Abyssal Boss] thresholds [] raw []
+regex [3] bos
+terms Want:bos
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want Abysses lead to an Abyssal Boss] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_2399592398"}]}]},"sort":{"price":"asc"}} warnings 
+## 9: Waystone - want Any/1 tiers 0-0 rules [Avoid Area has patches of Mana Siphoning Ground >= 5, Avoid Area has patches of Chilled Ground, Avoid Players and their Minions deal no damage for # out of every # seconds, Avoid Monsters have #% chance to Poison on Hit >= 31, Avoid Monsters gain #% of maximum Life as Extra maximum Energy Shield, Avoid Players are periodically Cursed with Elemental Weakness >= 27] thresholds [] raw []
+regex [22] "!f m|akn|chi|ini|iso"
+terms Avoid:"!f m|akn|chi|ini|iso"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters gain #% of maximum Life as Extra maximum Energy Shield, Avoid Area has patches of Mana Siphoning Ground, Avoid Players are periodically Cursed with Elemental Weakness, Avoid Area has patches of Chilled Ground, Avoid Players and their Minions deal no damage for # out of every # seconds, Avoid Monsters have #% chance to Poison on Hit] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_3190283174"},{"id":"explicit.stat_349586058"},{"id":"explicit.stat_2408625104"},{"id":"explicit.stat_95221307"},{"id":"explicit.stat_2887760183"},{"id":"explicit.stat_554690751"}]}]},"sort":{"price":"asc"}} warnings 
+## 10: Waystone - want All/1 tiers 3-8 rules [Want Monsters are Evasive >= 54, Want Area has patches of Mana Siphoning Ground] thresholds [ItemRarity>=81] raw []
+regex [56] "tier [3-8]\)" asi ana "m rarity: \+(9\d|8[1-9]|\d{3})%"
+terms Filter:"tier [3-8]\)" Want:asi Want:ana Filter:"m rarity: \+(9\d|8[1-9]|\d{3})%"
+warnings «Monsters are Evasive»: минимум 54 регексом не выразить — ищется любое значение.
+import Waystone - want All/1 tiers 3-8 rules [Want Monsters are Evasive, Want Area has patches of Mana Siphoning Ground] thresholds [ItemRarity>=81] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":3,"max":8},"map_iir":{"min":81}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_2570249991","value":{"min":54}},{"id":"explicit.stat_3190283174"}]}]},"sort":{"price":"asc"}} warnings 
+## 11: Waystone - want Any/1 tiers 0-0 rules [Want Monster have #% increased Elemental Ailment Application, Want Area contains # additional Abysses >= 52] thresholds [PackSize>=152] raw []
+regex [48] "app|l a" "ze: \+([2-9]\d{2}|1[6-9]\d|15[2-9])%"
+terms Want:"app|l a" Filter:"ze: \+([2-9]\d{2}|1[6-9]\d|15[2-9])%"
+warnings «Area contains (2–3) additional Abysses»: минимум 52 регексом не выразить — ищется любое значение.; «Area contains (2–3) additional Abysses» не выделить точно: «l a» совпадёт и с «3 additional Rare Monsters are spawned from Abysses / Area contains (14–18) additional Abysses / Area is overrun by the Abyssal».
+import Waystone - want Any/1 tiers 0-0 rules [Want Monster have #% increased Elemental Ailment Application, Want Area contains # additional Abysses, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal] thresholds [PackSize>=152] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_packsize":{"min":152}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_3877264671"},{"id":"explicit.stat_3490187949","value":{"min":52}}]}]},"sort":{"price":"asc"}} warnings 
+## 12: Waystone - want All/1 tiers 0-0 rules [Want #% increased Monster Damage, Want Monsters deal #% of Damage as Extra Chaos, Want Monsters have #% increased Stun Buildup] thresholds [] raw []
+regex [21] "d monster d" aos bui
+terms Want:"d monster d" Want:aos Want:bui
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want #% increased Monster Damage, Want Monsters deal #% of Damage as Extra Chaos, Want Monsters have #% increased Stun Buildup] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_1890519597"},{"id":"explicit.stat_2200661314"},{"id":"explicit.stat_115425161"}]}]},"sort":{"price":"asc"}} warnings 
+## 13: Waystone - want Any/1 tiers 0-0 rules [Avoid Players and their Minions deal no damage for # out of every # seconds, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Avoid #% less effect of Curses on Monsters, Avoid Area contains # additional Abysses, Avoid Abyssal Monsters have increased Difficulty and Reward for each closed Pit >= 46, Avoid Monsters have #% chance to Poison on Hit, Avoid #% more Monster Life >= 22] thresholds [] raw []
+regex [27] "!t o|cks|clo|iso|mor|l ab"
+terms Avoid:"!t o|cks|clo|iso|mor|l ab"
+warnings «Area contains (2–3) additional Abysses» не выделить точно: «l ab» совпадёт и с «3 additional Rare Monsters are spawned from Abysses / Area contains (14–18) additional Abysses / Area is overrun by the Abyssal».
+import Waystone - want Any/1 tiers 0-0 rules [Avoid #% less effect of Curses on Monsters, Avoid Players and their Minions deal no damage for # out of every # seconds, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Avoid Abyssal Monsters have increased Difficulty and Reward for each closed Pit, Avoid Monsters have #% chance to Poison on Hit, Avoid #% more Monster Life, Avoid Area contains # additional Abysses, Avoid # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_2408625104"},{"id":"explicit.stat_4157613372"},{"id":"explicit.stat_3796523155"},{"id":"explicit.stat_3490187949"},{"id":"explicit.stat_360553763"},{"id":"explicit.stat_95221307"},{"id":"explicit.stat_95249895"}]}]},"sort":{"price":"asc"}} warnings 
+## 14: Waystone - want Any/1 tiers 0-0 rules [Avoid Abysses lead to an Abyssal Boss, Avoid Monsters are Armoured, Avoid #% maximum Player Resistances >= 1, Avoid Monsters have #% chance to Poison on Hit >= 50, Avoid Players have #% less Movement and Skill Speed for each time they've used a Skill Recently, Avoid Area contains # additional Incubator Queens] thresholds [] raw []
+regex [26] "!'ve|ato|bos|iso|m p|ure"
+terms Avoid:"!'ve|ato|bos|iso|m p|ure"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Players have #% less Movement and Skill Speed for each time they've used a Skill Recently, Avoid Area contains # additional Incubator Queens, Avoid Abysses lead to an Abyssal Boss, Avoid Monsters have #% chance to Poison on Hit, Avoid #% maximum Player Resistances, Avoid Monsters are Armoured] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_2399592398"},{"id":"explicit.stat_2539290279"},{"id":"explicit.stat_3376488707"},{"id":"explicit.stat_95221307"},{"id":"explicit.stat_4274247770"},{"id":"explicit.stat_1827854662"}]}]},"sort":{"price":"asc"}} warnings 
+## 15: Waystone - want Any/1 tiers 6-12 rules [Avoid Monster have #% increased Elemental Ailment Application >= 45] thresholds [WaystoneChance>=114] raw []
+regex [67] "tier ([6-9]|1[0-2])\)" !app "ce: \+([2-9]\d{2}|1[2-9]\d|11[4-9])%"
+terms Filter:"tier ([6-9]|1[0-2])\)" Avoid:!app Filter:"ce: \+([2-9]\d{2}|1[2-9]\d|11[4-9])%"
+warnings 
+import Waystone - want Any/1 tiers 6-12 rules [Avoid Monster have #% increased Elemental Ailment Application] thresholds [WaystoneChance>=114] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":6,"max":12},"map_bonus":{"min":114}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_3877264671"}]}]},"sort":{"price":"asc"}} warnings 
+## 16: Waystone - want Any/1 tiers 14-14 rules [Avoid Monsters have #% increased Accuracy Rating, Avoid Area has patches of Chilled Ground, Avoid Area has patches of Ignited Ground, Avoid Monsters take #% reduced Extra Damage from Critical Hits, Avoid Area has patches of Mana Siphoning Ground, Avoid Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus] thresholds [] raw []
+regex [34] "tier 14\)" "!cri|acc|ana|chi|f i"
+terms Filter:"tier 14\)" Avoid:"!cri|acc|ana|chi|f i"
+warnings 
+import Waystone - want Any/1 tiers 14-14 rules [Avoid Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus, Avoid Monsters take #% reduced Extra Damage from Critical Hits, Avoid Monsters have #% increased Accuracy Rating, Avoid Area has patches of Mana Siphoning Ground, Avoid Area has patches of Chilled Ground, Avoid Area has patches of Ignited Ground] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":14,"max":14}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_1588049749"},{"id":"explicit.stat_349586058"},{"id":"explicit.stat_133340941"},{"id":"explicit.stat_337935900"},{"id":"explicit.stat_3190283174"},{"id":"explicit.stat_2753083623"}]}]},"sort":{"price":"asc"}} warnings 
+## 17: Waystone - want All/1 tiers 3-6 rules [Want #% less effect of Curses on Monsters, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal >= 10, Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit] thresholds [PackSize>=106] raw []
+regex [95] "tier [3-6]\)" "ct o" clo "([1-9]\d|\d{3}) additional r" "ze: \+([2-9]\d{2}|1[1-9]\d|10[6-9])%"
+terms Filter:"tier [3-6]\)" Want:"ct o" Want:clo Want:"([1-9]\d|\d{3}) additional r" Filter:"ze: \+([2-9]\d{2}|1[1-9]\d|10[6-9])%"
+warnings 
+import Waystone - want All/1 tiers 3-6 rules [Want #% less effect of Curses on Monsters, Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal] thresholds [PackSize>=106] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":3,"max":6},"map_packsize":{"min":106}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_3796523155"},{"id":"explicit.stat_243380454","value":{"min":10}},{"id":"explicit.stat_360553763"}]}]},"sort":{"price":"asc"}} warnings «3 additional Rare Monsters are spawned from Abysses / Area contains (14–18) additional Abysses / Area is overrun by the Abyssal»: у мода несколько чисел — минимум 10 на трейде относится к первому в стате.
+## 18: Waystone - want All/1 tiers 0-0 rules [Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit, Want Monsters fire # additional Projectiles, Want Monsters have #% increased Attack, Cast and Movement Speed] thresholds [ItemRarity>=55] raw []
+regex [49] att ile clo "m rarity: \+([6-9]\d|5[5-9]|\d{3})%"
+terms Want:att Want:ile Want:clo Filter:"m rarity: \+([6-9]\d|5[5-9]|\d{3})%"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Monsters have #% increased Attack, Cast and Movement Speed, Want Monsters fire # additional Projectiles, Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit] thresholds [ItemRarity>=55] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_iir":{"min":55}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_360553763"},{"id":"explicit.stat_1309819744"},{"id":"explicit.stat_3909654181"}]}]},"sort":{"price":"asc"}} warnings 
+## 19: Waystone - want All/1 tiers 0-0 rules [Want Natural Rare Monsters in Area have # extra Abyssal Modifiers, Want #% Monster Elemental Resistances >= 23] thresholds [MonsterRarity>=230] raw []
+regex [73] "a ab" "([3-9]\d|2[3-9]|\d{3})% mon" "r rarity: \+([3-9]\d{2}|2[3-9]\d)%"
+terms Want:"a ab" Want:"([3-9]\d|2[3-9]|\d{3})% mon" Filter:"r rarity: \+([3-9]\d{2}|2[3-9]\d)%"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Natural Rare Monsters in Area have # extra Abyssal Modifiers, Want #% Monster Elemental Resistances >= 23] thresholds [MonsterRarity>=230] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_rare_monsters":{"min":230}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_1168851547"},{"id":"explicit.stat_1054098949","value":{"min":23}}]}]},"sort":{"price":"asc"}} warnings 
+## 20: Waystone - want Any/1 tiers 0-0 rules [Want Monsters deal #% of Damage as Extra Chaos] thresholds [] raw []
+regex [3] aos
+terms Want:aos
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want Monsters deal #% of Damage as Extra Chaos] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_2200661314"}]}]},"sort":{"price":"asc"}} warnings 
+## 21: Waystone - want All/1 tiers 6-11 rules [Want Monsters deal #% of Damage as Extra Lightning, Want Monsters are Armoured, Want Monsters deal #% of Damage as Extra Cold] thresholds [] raw []
+regex [36] "tier ([6-9]|1[01])\)" col "a l" ure
+terms Filter:"tier ([6-9]|1[01])\)" Want:col Want:"a l" Want:ure
+warnings 
+import Waystone - want All/1 tiers 6-11 rules [Want Monsters deal #% of Damage as Extra Cold, Want Monsters deal #% of Damage as Extra Lightning, Want Monsters are Armoured] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":6,"max":11}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_512071314"},{"id":"explicit.stat_2539290279"},{"id":"explicit.stat_211727"}]}]},"sort":{"price":"asc"}} warnings 
+## 22: Waystone - want Any/1 tiers 0-0 rules [Avoid Area contains # additional Incubator Queens, Avoid Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold, Avoid Players have #% less Recovery Rate of Life and Energy Shield >= 52, Avoid Rare Monsters have # additional Modifiers, Avoid Abysses lead to an Abyssal Boss >= 4, Avoid Monsters have #% increased Stun Buildup, Avoid Monsters deal #% of Damage as Extra Fire, Avoid Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence / Players steal the Eaten Souls of Slain Rare Monsters in Area] thresholds [] raw []
+regex [32] "!n t|a f|ato|bos|bui|f l|nal m"
+terms Avoid:"!n t|a f|ato|bos|bui|f l|nal m"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold, Avoid Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence / Players steal the Eaten Souls of Slain Rare Monsters in Area, Avoid Monsters deal #% of Damage as Extra Fire, Avoid Area contains # additional Incubator Queens, Avoid Abysses lead to an Abyssal Boss, Avoid Monsters have #% increased Stun Buildup, Avoid Players have #% less Recovery Rate of Life and Energy Shield, Avoid Rare Monsters have # additional Modifiers] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_1827854662"},{"id":"explicit.stat_1994551050"},{"id":"explicit.stat_4181072906"},{"id":"explicit.stat_2550456553"},{"id":"explicit.stat_2399592398"},{"id":"explicit.stat_115425161"},{"id":"explicit.stat_92381065"},{"id":"explicit.stat_1266185101"}]}]},"sort":{"price":"asc"}} warnings 
+## 23: Waystone - want Any/1 tiers 0-0 rules [Avoid #% more Monster Life, Avoid Players are periodically Cursed with Elemental Weakness, Avoid Monsters gain #% of maximum Life as Extra maximum Energy Shield >= 3, Avoid Monsters inflict # Grasping Vines on Hit, Avoid Players are Marked for Death for # seconds / after killing a Rare or Unique monster, Avoid Monster have #% increased Elemental Ailment Application >= 11, Avoid Monsters have #% increased Stun Buildup] thresholds [ItemRarity>=34] raw []
+regex [68] "!a r|akn|app|asp|bui|m e|mor" "m rarity: \+([4-9]\d|3[4-9]|\d{3})%"
+terms Avoid:"!a r|akn|app|asp|bui|m e|mor" Filter:"m rarity: \+([4-9]\d|3[4-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Players are Marked for Death for # seconds / after killing a Rare or Unique monster, Avoid Players are periodically Cursed with Elemental Weakness, Avoid Monster have #% increased Elemental Ailment Application, Avoid Monsters inflict # Grasping Vines on Hit, Avoid Monsters have #% increased Stun Buildup, Avoid Monsters gain #% of maximum Life as Extra maximum Energy Shield, Avoid #% more Monster Life] thresholds [ItemRarity>=34] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_iir":{"min":34}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_95249895"},{"id":"explicit.stat_554690751"},{"id":"explicit.stat_2887760183"},{"id":"explicit.stat_1751584857"},{"id":"explicit.stat_436406826"},{"id":"explicit.stat_3877264671"},{"id":"explicit.stat_115425161"}]}]},"sort":{"price":"asc"}} warnings 
+## 24: Waystone - want Any/1 tiers 0-0 rules [Avoid Players are periodically Cursed with Temporal Chains, Avoid Abyssal Monsters have increased Difficulty and Reward for each closed Pit, Avoid Monsters deal #% of Damage as Extra Chaos >= 35, Avoid # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal, Avoid Monster Damage Penetrates #% Elemental Resistances, Avoid Monsters have #% increased Stun Buildup] thresholds [] raw []
+regex [23] "!un b|aos|clo|emp|etr"
+terms Avoid:"!un b|aos|clo|emp|etr"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Stun Buildup, Avoid # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal, Avoid Monsters deal #% of Damage as Extra Chaos, Avoid Abyssal Monsters have increased Difficulty and Reward for each closed Pit, Avoid Players are periodically Cursed with Temporal Chains, Avoid Monster Damage Penetrates #% Elemental Resistances] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_1629357380"},{"id":"explicit.stat_360553763"},{"id":"explicit.stat_2200661314"},{"id":"explicit.stat_243380454"},{"id":"explicit.stat_1898978455"},{"id":"explicit.stat_115425161"}]}]},"sort":{"price":"asc"}} warnings 
+## 25: Waystone - want Any/1 tiers 0-0 rules [Want Monsters gain #% of maximum Life as Extra maximum Energy Shield, Want Abyssal Monsters grant #% increased Experience >= 47, Want #% Monster Elemental Resistances, Want Monsters have #% increased Area of Effect >= 11, Want Monsters have #% increased Attack, Cast and Movement Speed, Want Monsters deal #% of Damage as Extra Fire] thresholds [] raw []
+regex [81] "a f|att|m e|r el|([2-9]\d|1[1-9]|\d{3})% increased ar|nt ([5-9]\d|4[7-9]|\d{3})"
+terms Want:"a f|att|m e|r el|([2-9]\d|1[1-9]|\d{3})% increased ar|nt ([5-9]\d|4[7-9]|\d{3})"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want Monsters deal #% of Damage as Extra Fire, Want Monsters have #% increased Attack, Cast and Movement Speed, Want Monsters gain #% of maximum Life as Extra maximum Energy Shield, Want #% Monster Elemental Resistances, Want Monsters have #% increased Area of Effect, Want Abyssal Monsters grant #% increased Experience >= 47] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_2887760183"},{"id":"explicit.stat_2975078312","value":{"min":47}},{"id":"explicit.stat_1054098949"},{"id":"explicit.stat_1708461270","value":{"min":11}},{"id":"explicit.stat_3909654181"},{"id":"explicit.stat_92381065"}]}]},"sort":{"price":"asc"}} warnings 
+## 26: Waystone - want All/1 tiers 0-0 rules [Want Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold, Want Monsters deal #% of Damage as Extra Fire] thresholds [PackSize>=246] raw []
+regex [48] "a f" esh "ze: \+([3-9]\d{2}|2[5-9]\d|24[6-9])%"
+terms Want:"a f" Want:esh Filter:"ze: \+([3-9]\d{2}|2[5-9]\d|24[6-9])%"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Monsters deal #% of Damage as Extra Fire, Want Monsters have #% increased Ailment Threshold / Monsters have #% increased Stun Threshold] thresholds [PackSize>=246] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_packsize":{"min":246}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_1994551050"},{"id":"explicit.stat_92381065"}]}]},"sort":{"price":"asc"}} warnings 
+## 27: Waystone - want Any/1 tiers 1-1 rules [Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit] thresholds [PackSize>=21] raw []
+regex [46] "tier 1\)" clo "ze: \+([3-9]\d|2[1-9]|\d{3})%"
+terms Filter:"tier 1\)" Want:clo Filter:"ze: \+([3-9]\d|2[1-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 1-1 rules [Want Abyssal Monsters have increased Difficulty and Reward for each closed Pit] thresholds [PackSize>=21] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"max":1},"map_packsize":{"min":21}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_360553763"}]}]},"sort":{"price":"asc"}} warnings 
+## 28: Waystone - want All/1 tiers 0-0 rules [Want Abysses lead to an Abyssal Boss >= 42, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal >= 38] thresholds [Effectiveness>=51] raw []
+regex [71] bos "([4-9]\d|3[89]|\d{3}) additional r" "s: \+([6-9]\d|5[1-9]|\d{3})%"
+terms Want:bos Want:"([4-9]\d|3[89]|\d{3}) additional r" Filter:"s: \+([6-9]\d|5[1-9]|\d{3})%"
+warnings «Abysses lead to an Abyssal Boss»: минимум 42 регексом не выразить — ищется любое значение.
+import Waystone - want All/1 tiers 0-0 rules [Want Abysses lead to an Abyssal Boss, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal >= 38] thresholds [Effectiveness>=51] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_magic_monsters":{"min":51}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_2399592398","value":{"min":42}},{"id":"explicit.stat_243380454","value":{"min":38}}]}]},"sort":{"price":"asc"}} warnings «3 additional Rare Monsters are spawned from Abysses / Area contains (14–18) additional Abysses / Area is overrun by the Abyssal»: у мода несколько чисел — минимум 38 на трейде относится к первому в стате.
+## 29: Waystone - want Any/1 tiers 0-0 rules [Avoid Players have #% less Cooldown Recovery Rate >= 1, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Avoid Players are periodically Cursed with Enfeeble, Avoid Monsters fire # additional Projectiles, Avoid Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence / Players steal the Eaten Souls of Slain Rare Monsters in Area] thresholds [ItemRarity>=75] raw []
+regex [55] "!n r|cks|ebl|ile" "m rarity: \+([89]\d|7[5-9]|\d{3})%"
+terms Avoid:"!n r|cks|ebl|ile" Filter:"m rarity: \+([89]\d|7[5-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Players have #% less Cooldown Recovery Rate, Avoid Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence / Players steal the Eaten Souls of Slain Rare Monsters in Area, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Avoid Players are periodically Cursed with Enfeeble, Avoid Monsters fire # additional Projectiles] thresholds [ItemRarity>=75] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_iir":{"min":75}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_941368244"},{"id":"explicit.stat_4157613372"},{"id":"explicit.stat_2029171424"},{"id":"explicit.stat_1309819744"},{"id":"explicit.stat_1266185101"}]}]},"sort":{"price":"asc"}} warnings 
+## 30: Waystone - want Any/1 tiers 0-0 rules [Want Players are periodically Cursed with Elemental Weakness, Want Abysses spawn #% increased Monsters, Want Players have #% less Cooldown Recovery Rate, Want Monsters gain #% of maximum Life as Extra maximum Energy Shield, Want Monsters are Armoured, Want Players are periodically Cursed with Temporal Chains, Want Area has patches of Chilled Ground >= 16, Want Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus] thresholds [MonsterRarity>=145] raw []
+regex [79] "akn|bon|chi|coo|emp|m e|ure|es s" "r rarity: \+([2-9]\d{2}|1[5-9]\d|14[5-9])%"
+terms Want:"akn|bon|chi|coo|emp|m e|ure|es s" Filter:"r rarity: \+([2-9]\d{2}|1[5-9]\d|14[5-9])%"
+warnings «Area has patches of Chilled Ground»: минимум 16 регексом не выразить — ищется любое значение.
+import Waystone - want Any/1 tiers 0-0 rules [Want Players are periodically Cursed with Elemental Weakness, Want Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus, Want Area has patches of Chilled Ground, Want Players have #% less Cooldown Recovery Rate, Want Players are periodically Cursed with Temporal Chains, Want Monsters gain #% of maximum Life as Extra maximum Energy Shield, Want Monsters are Armoured, Want Abysses spawn #% increased Monsters] thresholds [MonsterRarity>=145] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_rare_monsters":{"min":145}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_554690751"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_941368244"},{"id":"explicit.stat_2887760183"},{"id":"explicit.stat_2539290279"},{"id":"explicit.stat_1629357380"},{"id":"explicit.stat_349586058","value":{"min":16}},{"id":"explicit.stat_2753083623"}]}]},"sort":{"price":"asc"}} warnings 
+## 31: Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters deal #% of Damage as Extra Lightning] thresholds [ItemRarity>=35] raw []
+regex [44] "!a l" "m rarity: \+([4-9]\d|3[5-9]|\d{3})%"
+terms Avoid:"!a l" Filter:"m rarity: \+([4-9]\d|3[5-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters deal #% of Damage as Extra Lightning] thresholds [ItemRarity>=35] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_iir":{"min":35}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_512071314"}]}]},"sort":{"price":"asc"}} warnings 
+## 32: Waystone - want Any/1 tiers 0-0 rules [Avoid Monster have #% increased Elemental Ailment Application, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Avoid Monsters deal #% of Damage as Extra Chaos] thresholds [Effectiveness>=12] raw []
+regex [43] !aos|app|cks "s: \+([2-9]\d|1[2-9]|\d{3})%"
+terms Avoid:!aos|app|cks Filter:"s: \+([2-9]\d|1[2-9]|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Avoid Monsters deal #% of Damage as Extra Chaos, Avoid Monster have #% increased Elemental Ailment Application, Avoid Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic] thresholds [Effectiveness>=12] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_magic_monsters":{"min":12}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_3877264671"},{"id":"explicit.stat_4157613372"},{"id":"explicit.stat_2200661314"}]}]},"sort":{"price":"asc"}} warnings 
+## 33: Waystone - want All/1 tiers 15-15 rules [Want Monsters Break Armour equal to #% of Physical Damage dealt, Want Area has patches of Chilled Ground >= 47] thresholds [] raw []
+regex [19] "tier 15\)" alt chi
+terms Filter:"tier 15\)" Want:alt Want:chi
+warnings «Area has patches of Chilled Ground»: минимум 47 регексом не выразить — ищется любое значение.
+import Waystone - want All/1 tiers 15-15 rules [Want Monsters Break Armour equal to #% of Physical Damage dealt, Want Area has patches of Chilled Ground] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":15,"max":15}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_1879340377"},{"id":"explicit.stat_349586058","value":{"min":47}}]}]},"sort":{"price":"asc"}} warnings 
+## 34: Waystone - want All/1 tiers 0-0 rules [Want #% maximum Player Resistances, Want Rare Monsters have # additional Modifiers] thresholds [] raw []
+regex [13] "nal m" "m p"
+terms Want:"nal m" Want:"m p"
+warnings 
+import Waystone - want All/1 tiers 0-0 rules [Want Rare Monsters have # additional Modifiers, Want #% maximum Player Resistances] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"and","filters":[{"id":"explicit.stat_3376488707"},{"id":"explicit.stat_2550456553"}]}]},"sort":{"price":"asc"}} warnings 
+## 35: Waystone - want Any/1 tiers 0-0 rules [Want Monsters fire # additional Projectiles, Want Rare Monsters have # additional Modifiers, Want #% Monster Elemental Resistances, Want #% increased Monster Damage, Want Monster Damage Penetrates #% Elemental Resistances, Want Players are periodically Cursed with Elemental Weakness, Want Abysses spawn #% increased Monsters >= 24] thresholds [] raw []
+regex [51] "er d|akn|ile|r el|nal m|wn ([3-9]\d|2[4-9]|\d{3})"
+terms Want:"er d|akn|ile|r el|nal m|wn ([3-9]\d|2[4-9]|\d{3})"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want #% increased Monster Damage, Want Monster Damage Penetrates #% Elemental Resistances, Want Players are periodically Cursed with Elemental Weakness, Want Monsters fire # additional Projectiles, Want #% Monster Elemental Resistances, Want Rare Monsters have # additional Modifiers, Want Abysses spawn #% increased Monsters >= 24] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_1309819744"},{"id":"explicit.stat_2550456553"},{"id":"explicit.stat_1054098949"},{"id":"explicit.stat_1890519597"},{"id":"explicit.stat_1898978455"},{"id":"explicit.stat_554690751"},{"id":"explicit.stat_944630113","value":{"min":24}}]}]},"sort":{"price":"asc"}} warnings 
+## 36: Waystone - want Any/1 tiers 0-0 rules [Want Abyssal Monsters grant #% increased Experience >= 57, Want Monsters deal #% of Damage as Extra Cold, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal >= 50, Want Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic] thresholds [] raw []
+regex [64] "cks|col|nt ([6-9]\d|5[7-9]|\d{3})|([5-9]\d|\d{3}) additional r"
+terms Want:"cks|col|nt ([6-9]\d|5[7-9]|\d{3})|([5-9]\d|\d{3}) additional r"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want Abyss Pits have #% chance to spawn all Monsters as at least Magic / Abyss Cracks have #% chance to spawn all Monsters as at least Magic, Want Monsters deal #% of Damage as Extra Cold, Want Abyssal Monsters grant #% increased Experience >= 57, Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal >= 50] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_2975078312","value":{"min":57}},{"id":"explicit.stat_211727"},{"id":"explicit.stat_243380454","value":{"min":50}},{"id":"explicit.stat_4157613372"}]}]},"sort":{"price":"asc"}} warnings «3 additional Rare Monsters are spawned from Abysses / Area contains (14–18) additional Abysses / Area is overrun by the Abyssal»: у мода несколько чисел — минимум 50 на трейде относится к первому в стате.
+## 37: Waystone - want Any/1 tiers 0-0 rules [Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal, Want Monsters deal #% of Damage as Extra Chaos, Want Players are Marked for Death for # seconds / after killing a Rare or Unique monster, Want Players have #% less Movement and Skill Speed for each time they've used a Skill Recently >= 6, Want Monsters Break Armour equal to #% of Physical Damage dealt, Want Monster Damage Penetrates #% Elemental Resistances, Want Players have #% less Cooldown Recovery Rate] thresholds [] raw []
+regex [53] "a i|a r|alt|aos|coo|etr|([6-9]|\d{2}|\d{3})% less m"
+terms Want:"a i|a r|alt|aos|coo|etr|([6-9]|\d{2}|\d{3})% less m"
+warnings 
+import Waystone - want Any/1 tiers 0-0 rules [Want # additional Rare Monsters are spawned from Abysses / Area contains # additional Abysses / Area is overrun by the Abyssal, Want Players are Marked for Death for # seconds / after killing a Rare or Unique monster, Want Monsters Break Armour equal to #% of Physical Damage dealt, Want Monsters deal #% of Damage as Extra Chaos, Want Players have #% less Cooldown Recovery Rate, Want Monster Damage Penetrates #% Elemental Resistances, Want Players have #% less Movement and Skill Speed for each time they've used a Skill Recently] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}}},"stats":[{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_243380454"},{"id":"explicit.stat_2200661314"},{"id":"explicit.stat_436406826"},{"id":"explicit.stat_4274247770","value":{"min":6}},{"id":"explicit.stat_1879340377"},{"id":"explicit.stat_1898978455"},{"id":"explicit.stat_941368244"}]}]},"sort":{"price":"asc"}} warnings 
+## 38: Waystone - want Any/1 tiers 8-13 rules [Avoid #% Monster Elemental Resistances] thresholds [MonsterRarity>=114] raw []
+regex [75] "tier ([89]|1[0-3])\)" "!r el" "r rarity: \+([2-9]\d{2}|1[2-9]\d|11[4-9])%"
+terms Filter:"tier ([89]|1[0-3])\)" Avoid:"!r el" Filter:"r rarity: \+([2-9]\d{2}|1[2-9]\d|11[4-9])%"
+warnings 
+import Waystone - want Any/1 tiers 8-13 rules [Avoid #% Monster Elemental Resistances] thresholds [MonsterRarity>=114] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":8,"max":13},"map_rare_monsters":{"min":114}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_1054098949"}]}]},"sort":{"price":"asc"}} warnings 
+## 39: Waystone - want Any/1 tiers 12-13 rules [Avoid Area has patches of Mana Siphoning Ground, Avoid Monsters have #% increased Attack, Cast and Movement Speed, Avoid Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus, Avoid Monsters deal #% of Damage as Extra Fire, Avoid Monsters are Evasive] thresholds [WaystoneChance>=8] raw []
+regex [65] "tier 1[23]\)" "!a f|ana|asi|att|bon" "ce: \+([89]|\d{2}|\d{3})%"
+terms Filter:"tier 1[23]\)" Avoid:"!a f|ana|asi|att|bon" Filter:"ce: \+([89]|\d{2}|\d{3})%"
+warnings 
+import Waystone - want Any/1 tiers 12-13 rules [Avoid Monsters deal #% of Damage as Extra Fire, Avoid Area has patches of Mana Siphoning Ground, Avoid Monsters are Evasive, Avoid Monsters have #% increased Attack, Cast and Movement Speed, Avoid Monsters have #% increased Critical Hit Chance / Monsters have #% Critical Damage Bonus] thresholds [WaystoneChance>=8] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"map_filters":{"filters":{"map_tier":{"min":12,"max":13},"map_bonus":{"min":8}}}},"stats":[{"type":"not","filters":[{"id":"explicit.stat_3190283174"},{"id":"explicit.stat_3909654181"},{"id":"explicit.stat_2753083623"},{"id":"explicit.stat_92381065"},{"id":"explicit.stat_2570249991"}]}]},"sort":{"price":"asc"}} warnings 

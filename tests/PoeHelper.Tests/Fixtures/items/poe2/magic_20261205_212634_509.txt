@@ -1,0 +1,19 @@
+Item Class: Sceptres
+Rarity: Magic
+Advisor's Omen Sceptre of Recuperation
+--------
+Spirit: 114 (augmented)
+--------
+Requires: Level 46, 12 Str, 25 Int
+--------
+Sockets: S 
+--------
+Item Level: 65
+--------
+Grants Skill: Level 14 Malice
+--------
+{ Prefix Modifier "Advisor's" (Tier: 7) }
+14(10-14)% increased Spirit
++19(17-20) to maximum Mana
+{ Suffix Modifier "of Recuperation" (Tier: 3) — Life }
+Allies in your Presence Regenerate 21.3(18.1-23) Life per second

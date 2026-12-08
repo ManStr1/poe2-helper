@@ -1,0 +1,33 @@
+Item Class: One Hand Axes
+Rarity: Unique
+Rigwald's Savagery
+Royal Axe
+--------
+One Handed Axe
+Physical Damage: 110-259 (augmented)
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.36 (augmented)
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 67
+Str: 167 (unmet)
+Dex: 57
+--------
+Sockets: G-W 
+--------
+Item Level: 85
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+Adds 56(50-70) to 159(135-165) Physical Damage
+{ Unique Modifier — Damage, Physical, Attack }
+40% increased Physical Attack Damage while Dual Wielding
+{ Unique Modifier — Attack, Speed }
+13(10-15)% increased Attack Speed
+{ Unique Modifier }
++10 to Maximum Rage while wielding a Sword
+(Every Rage grants 1% more Attack Damage. Maximum Rage is 30. Lose 10 Rage per second if you have not been Hit or gained Rage in the last 2 seconds)
+--------
+Tear the flesh from the bone. 
+Turn the bone to dust.
+Scatter the dust to the wind.

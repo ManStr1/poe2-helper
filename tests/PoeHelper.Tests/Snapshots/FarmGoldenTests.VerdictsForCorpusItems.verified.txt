@@ -1,0 +1,17 @@
+﻿## magic_20261205_213304_008: Waystone Waystone (Tier 1) of Drought tier 1 tablet - unid False
+  Neutral Players gain #% reduced Flask Charges: Players gain 24% reduced Flask Charges
+  properties PackSize=7, WaystoneChance=15
+  part Waystone - want Any/1 tiers 0-0 rules [Avoid Players gain #% reduced Flask Charges] thresholds [] raw []: ok False problems запрещённый мод marks Avoid
+  part Waystone - want Any/1 tiers 0-0 rules [Want Players gain #% reduced Flask Charges] thresholds [] raw []: ok True problems  marks Want
+  ok True best Waystone - want Any/1 tiers 0-0 rules [Want Players gain #% reduced Flask Charges] thresholds [] raw []
+## normal_20261205_213259_647: Waystone Waystone (Tier 1) tier 1 tablet - unid False
+  properties 
+## rare_20261205_213307_894: Waystone Waystone (Tier 1) tier 1 tablet - unid False
+  Neutral #% increased Monster Damage: 9% increased Monster Damage
+  Neutral Monsters gain #% of maximum Life as Extra maximum Energy Shield: Monsters gain 17% of maximum Life as Extra maximum Energy Shield
+  Neutral Monsters take #% reduced Extra Damage from Critical Hits: Monsters take 15% reduced Extra Damage from Critical Hits
+  Neutral Area has patches of Chilled Ground: Area has patches of Chilled Ground
+  properties ItemRarity=25, MonsterRarity=43, WaystoneChance=60
+  part Waystone - want Any/1 tiers 0-0 rules [Avoid #% increased Monster Damage] thresholds [] raw []: ok False problems запрещённый мод marks Avoid, Neutral, Neutral, Neutral
+  part Waystone - want Any/1 tiers 0-0 rules [Want #% increased Monster Damage] thresholds [] raw []: ok True problems  marks Want, Neutral, Neutral, Neutral
+  ok True best Waystone - want Any/1 tiers 0-0 rules [Want #% increased Monster Damage] thresholds [] raw []

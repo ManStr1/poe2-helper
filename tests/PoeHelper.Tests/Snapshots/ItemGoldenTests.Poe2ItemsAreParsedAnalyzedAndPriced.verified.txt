@@ -1,0 +1,349 @@
+﻿## currency_20261205_213152_387
+clipboard: Stackable Currency | Currency | Divine Orb | unid False corrupted False level - quality 0 stack 10 links 0 tier - spirit False
+active: Divine Orb ×10: 10 div (1.0 div за шт.) | main «10 div» detail «Divine Orb ×10 (1.0 div за шт.)»
+passive: Divine Orb: 1.0 div
+craft: not an affix item
+## currency_20261205_213159_221
+clipboard: Augment | Currency | Greater Adept Rune | unid False corrupted False level - quality 0 stack 10 links 0 tier - spirit False
+active: Greater Adept Rune ×10: 361 ex (36 ex за шт.) [▲ 325%] | main «361 ex» detail «Greater Adept Rune ×10 (36 ex за шт.)»
+passive: Greater Adept Rune: 36 ex [▲ 325%]
+craft: not an affix item
+## currency_20261205_213204_752
+clipboard: Augment | Currency | Topotante's Soul Core of Dampening | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Topotante's Soul Core of Dampening: 93 ex [мало данных] | main «93 ex» detail «Topotante's Soul Core of Dampening»
+passive: Topotante's Soul Core of Dampening: 93 ex [мало данных]
+craft: not an affix item
+## currency_20261205_213211_508
+clipboard: Omen | Currency | Omen of Greater Exaltation | unid False corrupted False level - quality 0 stack 8 links 0 tier - spirit False
+active: Omen of Greater Exaltation ×8: 92 ex (12 ex за шт.) [▼ 12%] | main «92 ex» detail «Omen of Greater Exaltation ×8 (12 ex за шт.)»
+passive: Omen of Greater Exaltation: 12 ex [▼ 12%]
+craft: not an affix item
+## currency_20261205_213220_330
+clipboard: Stackable Currency | Currency | Perfect Essence of Haste | unid False corrupted False level - quality 0 stack 6 links 0 tier - spirit False
+active: Perfect Essence of Haste ×6: 3.0 div (186 ex за шт.) [▲ 117%] | main «3.0 div» detail «Perfect Essence of Haste ×6 (186 ex за шт.)»
+passive: Perfect Essence of Haste: 186 ex [▲ 117%]
+craft: not an affix item
+## currency_20261205_213227_587
+clipboard: Stackable Currency | Currency | Ancient Diluted Liquid Guilt | unid False corrupted False level - quality 0 stack 10 links 0 tier - spirit False
+active: Ancient Diluted Liquid Greed ×10: 1.5 ex (0.15 ex за шт.) | main «1.5 ex» detail «Ancient Diluted Liquid Greed ×10 (0.15 ex за шт.)»
+passive: Ancient Diluted Liquid Greed: 0.15 ex
+craft: not an affix item
+## currency_20261205_213238_059
+clipboard: Uncut Skill Gems | Currency | Uncut Skill Gem (Level 3) | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Uncut Skill Gem (Level 3): 58 ex [▲ 295%] | main «58 ex» detail «Uncut Skill Gem (Level 3)»
+passive: Uncut Skill Gem (Level 3): 58 ex [▲ 295%]
+craft: not an affix item
+## currency_20261205_213242_860
+clipboard: Uncut Support Gems | Currency | Uncut Support Gem (Level 5) | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Uncut Support Gem (Level 5): 112 ex [▲ 194%] | main «112 ex» detail «Uncut Support Gem (Level 5)»
+passive: Uncut Support Gem (Level 5): 112 ex [▲ 194%]
+craft: not an affix item
+## currency_20261205_213249_416
+clipboard: Uncut Spirit Gems | Currency | Uncut Spirit Gem (Level 10) | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Uncut Spirit Gem (Level 10): 298 ex [мало данных] | main «298 ex» detail «Uncut Spirit Gem (Level 10)»
+passive: Uncut Spirit Gem (Level 10): 298 ex [мало данных]
+craft: not an affix item
+## currency_20261205_214033_040
+clipboard: Stackable Currency | Currency | Ancient Infuser | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Ancient Infuser: 272 ex [▲ 18%] | main «272 ex» detail «Ancient Infuser»
+passive: Ancient Infuser: 272 ex [▲ 18%]
+craft: not an affix item
+## magic_20261205_212625_999
+clipboard: Sceptres | Magic | Advisor's Omen Sceptre of Recuperation | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: Sceptres
+Sceptres / Advisor's Omen Sceptre of Recuperation Magic ilvl 65: prefixes 1/1 suffixes 1/1
+  Prefix Normal T7 «Advisor's» 14(10-14)% increased Spirit / +19(17-20) to maximum Mana => Prefix|LocalIncreasedSpiritAndMana|#% increased Spirit / +# to maximum Mana T7/7 best 2
+  Suffix Normal T3 «of Recuperation» Allies in your Presence Regenerate 21.3(18.1-23) Life per second => Suffix|LifeRegeneration|Allies in your Presence Regenerate # Life per second T3/10 best 3
+## magic_20261205_212634_509
+clipboard: Sceptres | Magic | Advisor's Omen Sceptre of Recuperation | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: Sceptres
+Sceptres / Advisor's Omen Sceptre of Recuperation Magic ilvl 65: prefixes 1/1 suffixes 1/1
+  Prefix Normal T7 «Advisor's» 14(10-14)% increased Spirit / +19(17-20) to maximum Mana => Prefix|LocalIncreasedSpiritAndMana|#% increased Spirit / +# to maximum Mana T7/7 best 2
+  Suffix Normal T3 «of Recuperation» Allies in your Presence Regenerate 21.3(18.1-23) Life per second => Suffix|LifeRegeneration|Allies in your Presence Regenerate # Life per second T3/10 best 3
+## magic_20261205_212752_459
+clipboard: Sceptres | Magic | Advisor's Omen Sceptre of Recuperation | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: Sceptres
+Sceptres / Advisor's Omen Sceptre of Recuperation Magic ilvl 65: prefixes 1/1 suffixes 1/1
+  Prefix Normal T7 «Advisor's» 14(10-14)% increased Spirit / +19(17-20) to maximum Mana => Prefix|LocalIncreasedSpiritAndMana|#% increased Spirit / +# to maximum Mana T7/7 best 2
+  Suffix Normal T3 «of Recuperation» Allies in your Presence Regenerate 21.3(18.1-23) Life per second => Suffix|LifeRegeneration|Allies in your Presence Regenerate # Life per second T3/10 best 3
+## magic_20261205_213304_008
+clipboard: Waystones | Magic | Waystone (Tier 1) of Drought | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: none
+## normal_20261205_212720_724
+clipboard: One Hand Maces | Normal | Marauding Mace | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: One_Hand_Maces
+## normal_20261205_212747_412
+clipboard: Body Armours | Normal | Wolfskin Mantle | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: Body_Armours_str_int
+## normal_20261205_213259_647
+clipboard: Waystones | Normal | Waystone (Tier 1) | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: без цены | main «» detail «без цены»
+passive: без цены
+craft page: none
+## rare-unid_20261205_212912_153
+clipboard: Body Armours | Rare | Cleric Vestments | unid True corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Body_Armours_str_int
+## rare-unid_20261205_213008_868
+clipboard: Helmets | Rare | Warded Helm | unid True corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_str_dex
+## rare_20261205_212756_439
+clipboard: Body Armours | Rare | Hate Coat / Quilted Vest | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Body_Armours_dex
+Body Armours / Quilted Vest Rare ilvl 15: prefixes 2/3 suffixes 2/3
+  Prefix Normal T11 «Agile» +11(11-18) to Evasion Rating => Prefix|BaseLocalDefences|+# to Evasion Rating T11/11 best 10
+  Prefix Normal T6 «Impala's» +4(4-6) to Evasion Rating / 6(6-13)% increased Evasion Rating => Prefix|BaseLocalDefencesAndDefencePercent|+# to Evasion Rating / #% increased Evasion Rating T6/6 best 6
+  Suffix Normal T8 «of the Whelpling» +9(6-10)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T8/8 best 7
+  Suffix Normal T8 «of the Mongoose» +7(5-8) to Dexterity => Suffix|Dexterity|+# to Dexterity T8/8 best 7
+## rare_20261205_212841_214
+clipboard: Crossbows | Rare | Chimeric Core / Cannonade Crossbow | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Crossbows
+Crossbows / Cannonade Crossbow Rare ilvl 62: prefixes 3/3 suffixes 3/3
+  Prefix Normal T5 «Vicious» 109(85-109)% increased Physical Damage => Prefix|LocalPhysicalDamagePercent|#% increased Physical Damage T5/8 best 3
+  Prefix Normal T7 «Polished» Adds 11(8-12) to 20(15-22) Physical Damage => Prefix|PhysicalDamage|Adds # to # Physical Damage T7/9 best 3
+  Prefix Normal T8 «Icy» Adds 11(10-14) to 18(15-23) Cold Damage => Prefix|ColdDamage|Adds # to # Cold Damage T8/10 best 4
+  Suffix Normal T4 «of the Locust» Leeches 6.48(6-6.9)% of Physical Damage as Life => Suffix|LifeLeech|Leeches #% of Physical Damage as Life T4/4 best 2
+  Suffix Normal T4 «of the Fletcher» +2 to Level of all Projectile Skills => Suffix|IncreaseSocketedGemLevel|+# to Level of all Projectile Skills T4/4 best 2
+  Suffix Normal T2 «of the Skilled» 30% reduced Attribute Requirements => Suffix|LocalAttributeRequirements|#% reduced Attribute Requirements T2/5 best 1
+## rare_20261205_212848_135
+clipboard: Rings | Rare | Plague Turn / Sapphire Ring | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Rings
+Rings / Sapphire Ring Rare ilvl 53: prefixes 2/3 suffixes 3/3
+  Prefix Normal T7 «Snapping» Adds 1 to 20(16-22) Lightning damage to Attacks => Prefix|LightningDamage|Adds # to # Lightning damage to Attacks T7/9 best 5
+  Prefix Normal T3 «Robust» +79(70-84) to maximum Life => Prefix|IncreasedLife|+# to maximum Life T3/8 best 2
+  Suffix Normal T8 «of the Cloud» +6(6-10)% to Lightning Resistance => Suffix|LightningResistance|+#% to Lightning Resistance T8/8 best 4
+  Suffix Normal T5 «of the Augur» +19(17-20) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/8 best 4
+  Suffix Normal T5 «of the Crystal» +3(3-5)% to all Elemental Resistances => Suffix|AllResistances|+#% to all Elemental Resistances T5/5 best 3
+## rare_20261205_212940_719
+clipboard: Sceptres | Rare | Omen Sceptre | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Sceptres
+Sceptres / Omen Sceptre Rare ilvl 68: prefixes 0/3 suffixes 0/3
+## rare_20261205_213307_894
+clipboard: Waystones | Rare | Rugged Charge / Waystone (Tier 1) | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: none
+## rare_20261205_214009_173
+clipboard: Foci | Rare | Brood Barrier / Tasalian Focus | unid False corrupted True level - quality 22 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Foci
+Foci / Tasalian Focus Rare ilvl 83: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Incandescent» +89(81-90) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T1/10 best 1
+  Prefix Normal T2 «Heavenly» 33(33-38)% increased Energy Shield / +31(27-32) to maximum Mana => Prefix|BaseLocalDefencesAndMana|#% increased Energy Shield / +# to maximum Mana T2/6 best 1
+  Prefix Desecrated T1 «Unassailable» 100(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Suffix Fractured T1 «of Haast» +45(41-45)% to Cold Resistance => Suffix|ColdResistance|+#% to Cold Resistance T1/8 best 1
+  Suffix Normal T1 «of Haast» +44(41-45)% to Cold Resistance => Suffix|ColdResistance|+#% to Cold Resistance T1/8 best 1
+  Suffix Normal T1 «of Haast» +45(41-45)% to Cold Resistance => Suffix|ColdResistance|+#% to Cold Resistance T1/8 best 1
+## rare_20261205_214039_158
+clipboard: Jewels | Rare | Brood Prism / Sapphire | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Sapphire
+Jewels / Sapphire Rare ilvl 81: prefixes 2/2 suffixes 2/2
+  Prefix Normal T1 «Chilling» 15(5-15)% increased Cold Damage => Prefix|ColdDamagePercentage|#% increased Cold Damage T1/1 best 1
+  Prefix Essence T1 «Mystic» 15(5-15)% increased Spell Damage => Prefix|WeaponCasterDamagePrefix|#% increased Spell Damage T1/1 best 1
+  Suffix Normal T1 «of Orchestration» Minions have 4(2-4)% increased Attack and Cast Speed => Suffix|MinionAttackSpeedAndCastSpeed|Minions have #% increased Attack and Cast Speed T1/1 best 1
+  Suffix Normal T1 «of Unmaking» 10(10-20)% increased Critical Spell Damage Bonus => Suffix|FormCritMultiplier|#% increased Critical Spell Damage Bonus T1/1 best 1
+## rare_comparison_20261205_213404_437
+clipboard: Body Armours | Rare | Brimstone Keep / Vile Robe | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Body_Armours_int
+Body Armours / Vile Robe Rare ilvl 81: prefixes 3/3 suffixes 3/3
+  Prefix Normal T2 «Incandescent» +81(81-90) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T2/11 best 1
+  Prefix Normal T2 «Archon's» +23(21-25) to maximum Energy Shield / 38(33-38)% increased Energy Shield => Prefix|BaseLocalDefencesAndDefencePercent|+# to maximum Energy Shield / #% increased Energy Shield T2/6 best 1
+  Prefix Desecrated T1 «Unfaltering» 103(101-110)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/8 best 1
+  Suffix Normal T5 «of Granite Skin» +103(98-124) to Stun Threshold => Suffix|StunThreshold|+# to Stun Threshold T5/10 best 1
+  Suffix Normal T4 «of Recuperation» 18.2(18.1-23) Life Regeneration per second => Suffix|LifeRegeneration|# Life Regeneration per second T4/11 best 1
+  Suffix Normal T5 «of the Thunderhead» +24(21-25)% to Lightning Resistance => Suffix|LightningResistance|+#% to Lightning Resistance T5/8 best 2
+## rare_comparison_20261205_213410_803
+clipboard: Helmets | Rare | Tempest Veil / Ancestral Tiara | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_int
+Helmets / Ancestral Tiara Rare ilvl 80: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Unassailable» 96(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Prefix Normal T1 «Mazarine» +141(125-149) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/10 best 1
+  Prefix Desecrated T3 «Pulsing» +44(42-47) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T3/8 best 1
+  Suffix Normal T2 «of Magma» +38(36-40)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T2/8 best 2
+  Suffix Normal T5 «of the Philosopher» +22(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/9 best 2
+  Suffix Essence T1 «of Archaeology» 16(15-18)% increased Rarity of Items found => Suffix|ItemFoundRarityIncrease|#% increased Rarity of Items found T1/3 best 1
+## rare_edge-bottom_20261205_213330_877
+clipboard: Helmets | Rare | Tempest Veil / Ancestral Tiara | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_int
+Helmets / Ancestral Tiara Rare ilvl 80: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Unassailable» 96(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Prefix Normal T1 «Mazarine» +141(125-149) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/10 best 1
+  Prefix Desecrated T3 «Pulsing» +44(42-47) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T3/8 best 1
+  Suffix Normal T2 «of Magma» +38(36-40)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T2/8 best 2
+  Suffix Normal T5 «of the Philosopher» +22(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/9 best 2
+  Suffix Essence T1 «of Archaeology» 16(15-18)% increased Rarity of Items found => Suffix|ItemFoundRarityIncrease|#% increased Rarity of Items found T1/3 best 1
+## rare_edge-left_20261205_213335_843
+clipboard: Helmets | Rare | Tempest Veil / Ancestral Tiara | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_int
+Helmets / Ancestral Tiara Rare ilvl 80: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Unassailable» 96(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Prefix Normal T1 «Mazarine» +141(125-149) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/10 best 1
+  Prefix Desecrated T3 «Pulsing» +44(42-47) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T3/8 best 1
+  Suffix Normal T2 «of Magma» +38(36-40)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T2/8 best 2
+  Suffix Normal T5 «of the Philosopher» +22(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/9 best 2
+  Suffix Essence T1 «of Archaeology» 16(15-18)% increased Rarity of Items found => Suffix|ItemFoundRarityIncrease|#% increased Rarity of Items found T1/3 best 1
+## rare_edge-right_20261205_213339_290
+clipboard: Helmets | Rare | Tempest Veil / Ancestral Tiara | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_int
+Helmets / Ancestral Tiara Rare ilvl 80: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Unassailable» 96(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Prefix Normal T1 «Mazarine» +141(125-149) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/10 best 1
+  Prefix Desecrated T3 «Pulsing» +44(42-47) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T3/8 best 1
+  Suffix Normal T2 «of Magma» +38(36-40)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T2/8 best 2
+  Suffix Normal T5 «of the Philosopher» +22(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/9 best 2
+  Suffix Essence T1 «of Archaeology» 16(15-18)% increased Rarity of Items found => Suffix|ItemFoundRarityIncrease|#% increased Rarity of Items found T1/3 best 1
+## rare_edge-top_20261205_213326_107
+clipboard: Helmets | Rare | Tempest Veil / Ancestral Tiara | unid False corrupted False level - quality 20 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Helmets_int
+Helmets / Ancestral Tiara Rare ilvl 80: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Unassailable» 96(92-100)% increased Energy Shield => Prefix|DefencesPercent|#% increased Energy Shield T1/7 best 1
+  Prefix Normal T1 «Mazarine» +141(125-149) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/10 best 1
+  Prefix Desecrated T3 «Pulsing» +44(42-47) to maximum Energy Shield => Prefix|BaseLocalDefences|+# to maximum Energy Shield T3/8 best 1
+  Suffix Normal T2 «of Magma» +38(36-40)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T2/8 best 2
+  Suffix Normal T5 «of the Philosopher» +22(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T5/9 best 2
+  Suffix Essence T1 «of Archaeology» 16(15-18)% increased Rarity of Items found => Suffix|ItemFoundRarityIncrease|#% increased Rarity of Items found T1/3 best 1
+## rare_inventory_20261205_213416_259
+clipboard: Belts | Rare | Torment Twine / Double Belt | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Belts
+Belts / Double Belt Rare ilvl 80: prefixes 2/3 suffixes 3/3
+  Prefix Normal T2 «Gentian» +104(90-104) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T2/9 best 1
+  Prefix Normal T2 «Galvanizing» 32(29-34)% increased Flask Mana Recovery rate => Prefix|BeltFlaskRecoveryRate|#% increased Flask Mana Recovery rate T2/6 best 1
+  Suffix Normal T4 «of Platinum Skin» +149(125-163) to Stun Threshold => Suffix|StunThreshold|+# to Stun Threshold T4/10 best 1
+  Suffix Normal T5 «of the Gorilla» +23(21-24) to Strength => Suffix|Strength|+# to Strength T5/9 best 2
+  Suffix Normal T2 «of Recuperation» 19.9(18.1-23) Life Regeneration per second => Suffix|LifeRegeneration|# Life Regeneration per second T2/9 best 1
+## rare_large-item_20261205_213436_103
+clipboard: Staves | Rare | Miracle Mast / Gelid Staff | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Staves
+Staves / Gelid Staff Rare ilvl 79: prefixes 3/3 suffixes 2/3
+  Prefix Normal T1 «Blue» +323(299-328) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/11 best 1
+  Prefix Normal T3 «Incanter's» 188(149-188)% increased Spell Damage => Prefix|WeaponCasterDamagePrefix|#% increased Spell Damage T3/8 best 2
+  Prefix Normal T1 «Lich's» 89(89-98)% increased Spell Damage / +84(83-90) to maximum Mana => Prefix|SpellDamageAndMana|#% increased Spell Damage / +# to maximum Mana T1/7 best 1
+  Suffix Normal T1 «of Legend» Gain 71(69-84) Life per enemy killed => Suffix|LifeGainedFromEnemyDeath|Gain # Life per enemy killed T1/8 best 1
+  Suffix Normal T4 «of the Philosopher» +24(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T4/8 best 1
+## rare_large-item_20261205_213439_160
+clipboard: Staves | Rare | Miracle Mast / Gelid Staff | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Staves
+Staves / Gelid Staff Rare ilvl 79: prefixes 3/3 suffixes 2/3
+  Prefix Normal T1 «Blue» +323(299-328) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/11 best 1
+  Prefix Normal T3 «Incanter's» 188(149-188)% increased Spell Damage => Prefix|WeaponCasterDamagePrefix|#% increased Spell Damage T3/8 best 2
+  Prefix Normal T1 «Lich's» 89(89-98)% increased Spell Damage / +84(83-90) to maximum Mana => Prefix|SpellDamageAndMana|#% increased Spell Damage / +# to maximum Mana T1/7 best 1
+  Suffix Normal T1 «of Legend» Gain 71(69-84) Life per enemy killed => Suffix|LifeGainedFromEnemyDeath|Gain # Life per enemy killed T1/8 best 1
+  Suffix Normal T4 «of the Philosopher» +24(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T4/8 best 1
+## rare_large-item_20261205_213445_743
+clipboard: Staves | Rare | Miracle Mast / Gelid Staff | unid False corrupted False level - quality 0 stack 1 links 1 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Staves
+Staves / Gelid Staff Rare ilvl 79: prefixes 3/3 suffixes 2/3
+  Prefix Normal T1 «Blue» +323(299-328) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/11 best 1
+  Prefix Normal T3 «Incanter's» 188(149-188)% increased Spell Damage => Prefix|WeaponCasterDamagePrefix|#% increased Spell Damage T3/8 best 2
+  Prefix Normal T1 «Lich's» 89(89-98)% increased Spell Damage / +84(83-90) to maximum Mana => Prefix|SpellDamageAndMana|#% increased Spell Damage / +# to maximum Mana T1/7 best 1
+  Suffix Normal T1 «of Legend» Gain 71(69-84) Life per enemy killed => Suffix|LifeGainedFromEnemyDeath|Gain # Life per enemy killed T1/8 best 1
+  Suffix Normal T4 «of the Philosopher» +24(21-24) to Intelligence => Suffix|Intelligence|+# to Intelligence T4/8 best 1
+## rare_stash_20261205_213420_123
+clipboard: Belts | Rare | Torment Twine / Double Belt | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Belts
+Belts / Double Belt Rare ilvl 80: prefixes 2/3 suffixes 3/3
+  Prefix Normal T2 «Gentian» +104(90-104) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T2/9 best 1
+  Prefix Normal T2 «Galvanizing» 32(29-34)% increased Flask Mana Recovery rate => Prefix|BeltFlaskRecoveryRate|#% increased Flask Mana Recovery rate T2/6 best 1
+  Suffix Normal T4 «of Platinum Skin» +149(125-163) to Stun Threshold => Suffix|StunThreshold|+# to Stun Threshold T4/10 best 1
+  Suffix Normal T5 «of the Gorilla» +23(21-24) to Strength => Suffix|Strength|+# to Strength T5/9 best 2
+  Suffix Normal T2 «of Recuperation» 19.9(18.1-23) Life Regeneration per second => Suffix|LifeRegeneration|# Life Regeneration per second T2/9 best 1
+## rare_vendor_20261205_213425_759
+clipboard: Rings | Rare | Dusk Knot / Lazuli Ring | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: редкий — без цены | main «» detail «редкий — без цены»
+passive: редкий — без цены
+craft page: Rings
+Rings / Lazuli Ring Rare ilvl 81: prefixes 3/3 suffixes 3/3
+  Prefix Normal T1 «Zaffre» +169(165-179) to maximum Mana => Prefix|IncreasedMana|+# to maximum Mana T1/12 best 1
+  Prefix Normal T6 «Fleet» +61(52-79) to Evasion Rating => Prefix|IncreasedEvasionRating|+# to Evasion Rating T6/9 best 1
+  Prefix Essence T? «Essences» 6(4-6)% increased maximum Mana => crafted:Prefix|MaximumManaIncreasePercent|#% increased maximum Mana T1/? best ?
+  Suffix Normal T2 «of the Leviathan» +29(28-30) to Strength => Suffix|Strength|+# to Strength T2/8 best 1
+  Suffix Normal T6 «of the Narwhal» +18(16-20)% to Cold Resistance => Suffix|ColdResistance|+#% to Cold Resistance T6/8 best 2
+  Suffix Normal T5 «of the Kiln» +22(21-25)% to Fire Resistance => Suffix|FireResistance|+#% to Fire Resistance T5/8 best 2
+## unique-unid_20261205_213136_309
+clipboard: Quarterstaves | Unique | Wrapped Quarterstaff | unid True corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: The Blood Thorn (неопознан): 1.83 ex | main «1.83 ex» detail «The Blood Thorn (неопознан)»
+passive: The Blood Thorn (неопознан): 1.83 ex
+craft: not an affix item
+## unique_20261205_213046_364
+clipboard: One Hand Maces | Unique | Mjölner / Torment Club | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Mjölner: 38 ex | main «38 ex» detail «Mjölner»
+passive: Mjölner: 38 ex
+craft: not an affix item
+## unique_20261205_213058_851
+clipboard: Helmets | Unique | Black Sun Crest / Wrapped Greathelm | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Black Sun Crest: 2.81 ex | main «2.81 ex» detail «Black Sun Crest»
+passive: Black Sun Crest: 2.81 ex
+craft: not an affix item
+## unique_20261205_213107_234
+clipboard: Bows | Unique | Fairgraves' Curse / Artillery Bow | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Fairgraves' Curse: 4.01 ex | main «4.01 ex» detail «Fairgraves' Curse»
+passive: Fairgraves' Curse: 4.01 ex
+craft: not an affix item
+## unique_20261205_213116_371
+clipboard: Amulets | Unique | Beacon of Azis / Solar Amulet | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Beacon of Azis: 0.92 ex | main «0.92 ex» detail «Beacon of Azis»
+passive: Beacon of Azis: 0.92 ex
+craft: not an affix item
+## unique_20261205_214015_899
+clipboard: Quivers | Unique | Drillneck / Penetrating Quiver | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Drillneck: 31 ex | main «31 ex» detail «Drillneck»
+passive: Drillneck: 31 ex
+craft: not an affix item
+## unique_20261205_214047_325
+clipboard: Sceptres | Unique | Guiding Palm of the Mind / Shrine Sceptre | unid False corrupted True level - quality 20 stack 1 links 1 tier - spirit False
+active: Guiding Palm of the Mind: 2.0 div | main «2.0 div» detail «Guiding Palm of the Mind»
+passive: Guiding Palm of the Mind: 2.0 div
+craft: not an affix item
+## unique_trade_20261205_213430_880
+clipboard: Jewels | Unique | Undying Hate / Timeless Jewel | unid False corrupted False level - quality 0 stack 1 links 0 tier - spirit False
+active: Undying Hate: 4.18 div | main «4.18 div» detail «Undying Hate»
+passive: Undying Hate: 4.18 div
+craft: not an affix item

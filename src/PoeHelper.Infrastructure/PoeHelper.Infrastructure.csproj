@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PoeHelper.Domain\PoeHelper.Domain.csproj" />
+    <ProjectReference Include="..\PoeHelper.Application\PoeHelper.Application.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Zones\zone-guide.json" LogicalName="PoeHelper.Infrastructure.Zones.zone-guide.json" />
+    <EmbeddedResource Include="Zones\zone-guide.LICENSE.txt" LogicalName="PoeHelper.Infrastructure.Zones.zone-guide.LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="PoeHelper.Domain.Common" />
+    <Using Include="PoeHelper.Domain.Crafting" />
+    <Using Include="PoeHelper.Domain.Farming" />
+    <Using Include="PoeHelper.Domain.Pricing" />
+    <Using Include="PoeHelper.Domain.Zones" />
+  </ItemGroup>
+</Project>

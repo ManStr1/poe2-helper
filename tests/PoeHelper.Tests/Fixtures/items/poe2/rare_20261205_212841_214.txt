@@ -1,0 +1,35 @@
+Item Class: Crossbows
+Rarity: Rare
+Chimeric Core
+Cannonade Crossbow
+--------
+Quality: +20% (augmented)
+Physical Damage: 100-323 (augmented)
+Cold Damage: 11-18 (cold)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.65
+Reload Time: 0.75
+--------
+Requires: Level 59, 40 (augmented) Str, 40 (augmented) Dex
+--------
+Sockets: S S 
+--------
+Item Level: 62
+--------
+36% increased Physical Damage (rune)
+--------
+{ Implicit Modifier }
+Grenade Skills Fire an additional Projectile
+--------
+{ Prefix Modifier "Vicious" (Tier: 5) — Damage, Physical, Attack }
+109(85-109)% increased Physical Damage
+{ Prefix Modifier "Polished" (Tier: 7) — Damage, Physical, Attack }
+Adds 11(8-12) to 20(15-22) Physical Damage
+{ Prefix Modifier "Icy" (Tier: 8) — Damage, Elemental, Cold, Attack }
+Adds 11(10-14) to 18(15-23) Cold Damage
+{ Suffix Modifier "of the Locust" (Tier: 4) — Life, Physical, Attack }
+Leeches 6.48(6-6.9)% of Physical Damage as Life
+{ Suffix Modifier "of the Fletcher" (Tier: 4) }
++2 to Level of all Projectile Skills
+{ Suffix Modifier "of the Skilled" (Tier: 2) }
+30% reduced Attribute Requirements

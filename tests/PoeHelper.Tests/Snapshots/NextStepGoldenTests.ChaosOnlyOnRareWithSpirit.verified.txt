@@ -1,0 +1,21 @@
+﻿Chaos Orb [Chaos Orb]
+  good 0.004273528957 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.005759023539 +3 to Level of all Spell Skills
+  outcome 0.004194337644 +(47–50) to Spirit
+  outcome 0.0677532181 +(80–89) to maximum Energy Shield
+  outcome 0.0677532181 (29.1–33) Life Regeneration per second
+Greater Chaos Orb [Greater Chaos Orb]
+  good 0.003358442382 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 35 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.004540076413 +3 to Level of all Spell Skills
+  outcome 0.003038487508 +(47–50) to Spirit
+  outcome 0.06485823447 +(41–45)% to Fire Resistance
+  outcome 0.06485823447 +(41–45)% to Cold Resistance
+Perfect Chaos Orb [Perfect Chaos Orb]
+  good 0.001435311625 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 50 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.002044989775 +(47–50) to Spirit
+  outcome 0.001946559069 +3 to Level of all Spell Skills
+  outcome 0.07786236275 +(41–45)% to Cold Resistance
+  outcome 0.07786236275 +(80–89) to maximum Energy Shield

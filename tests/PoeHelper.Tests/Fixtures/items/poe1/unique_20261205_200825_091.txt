@@ -1,0 +1,31 @@
+Item Class: Amulets
+Rarity: Unique
+Carnage Heart
+Onyx Amulet
+--------
+Requirements:
+Level: 20
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Attribute }
++15(10-16) to all Attributes
+(Attributes are Strength, Dexterity, and Intelligence)
+--------
+{ Unique Modifier — Attribute }
++22(20-40) to all Attributes
+(Attributes are Strength, Dexterity, and Intelligence)
+{ Unique Modifier — Elemental, Resistance }
++19(10-20)% to all Elemental Resistances
+{ Unique Modifier — Life, Physical, Attack }
+1.23(1.2-2)% of Physical Attack Damage Leeched as Life
+(Leeched Life is recovered over time. Multiple Leeches can occur simultaneously, up to a maximum rate)
+{ Unique Modifier }
+Extra gore — Unscalable Value
+{ Unique Modifier — Damage }
+34(30-40)% increased Damage while Leeching
+{ Unique Modifier — Life }
+50% increased total Recovery per second from Life Leech
+--------
+Forged from the blood of countless wars, 
+its thirst has only begun.

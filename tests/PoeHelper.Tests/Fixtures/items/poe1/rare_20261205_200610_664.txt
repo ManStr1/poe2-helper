@@ -1,0 +1,23 @@
+Item Class: Amulets
+Rarity: Rare
+Victory Clasp
+Citrine Amulet
+--------
+Requirements:
+Level: 35
+--------
+Item Level: 46
+--------
+{ Implicit Modifier — Attribute }
++22(16-24) to Strength and Dexterity
+--------
+{ Prefix Modifier "Arcing" (Tier: 4) — Damage, Elemental, Lightning, Attack }
+Adds 1(1-4) to 42(40-43) Lightning Damage to Attacks
+{ Prefix Modifier "Gleaming" (Tier: 5) — Damage, Physical, Attack }
+Adds 6(5-7) to 12(11-12) Physical Damage to Attacks
+{ Prefix Modifier "Sorcerer's" (Tier: 3) — Damage, Caster }
+13(13-17)% increased Spell Damage
+{ Suffix Modifier "of the Storm" (Tier: 6) — Elemental, Lightning, Resistance }
++20(18-23)% to Lightning Resistance
+{ Suffix Modifier "of the Kiln" (Tier: 5) — Elemental, Fire, Resistance }
++26(24-29)% to Fire Resistance

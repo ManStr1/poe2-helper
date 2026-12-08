@@ -1,0 +1,38 @@
+Item Class: Quivers
+Rarity: Unique
+You cannot use this item. Its stats will be ignored
+--------
+Drillneck
+Penetrating Quiver
+--------
+Requires: Level 55
+--------
+Item Level: 82
+--------
+{ Corruption Enhancement — Life }
+Gain 22(20-25) Life per enemy killed
+{ Corruption Enhancement — Mana }
+Gain 10(10-15) Mana per enemy killed
+--------
+{ Implicit Modifier }
+100% chance to Pierce an Enemy
+--------
+{ Vaal Unique Modifier — Speed }
+22(16-24)% increased Projectile Speed
+{ Unique Modifier — Attack, Speed }
+8(8-12)% increased Attack Speed
+{ Vaal Unique Modifier }
+104(100-150)% increased Evasion Rating while Sprinting
+{ Unique Modifier — Attack }
+Attack Projectiles Return if they Pierced at least 4(2-4) times
+{ Unique Modifier — Damage }
+Projectiles deal 58(42-64)% increased Damage with Hits for each time they have Pierced
+{ Unique Modifier — Critical }
+Projectiles have 56(42-64)% increased Critical Hit chance for each time they have Pierced
+--------
+"Why waste such a fine arrow on just one man?"
+- Kiravi, Vaal Archer
+--------
+Can only be equipped if you are wielding a Bow.
+--------
+Twice Corrupted

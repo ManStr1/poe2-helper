@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>0.2.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\PoeHelper.Infrastructure\PoeHelper.Infrastructure.csproj" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    <Using Include="CommunityToolkit.Mvvm.ComponentModel" />
+    <Using Include="CommunityToolkit.Mvvm.Input" />
+    <Using Include="PoeHelper.Infrastructure.Capture" />
+    <Using Include="PoeHelper.Infrastructure.Recognition" />
+    <Using Include="PoeHelper.Collector.Corpus" />
+    <Using Include="PoeHelper.Collector.Guide" />
+    <Using Include="PoeHelper.Collector.Input" />
+    <Using Include="PoeHelper.Collector.Sampling" />
+    <Using Include="PoeHelper.Collector.ViewModels" />
+    <Using Include="PoeHelper.Collector.Views" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,24 @@
+<Window x:Class="PoeHelper.App.Overlays.PriceOverlay"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:res="clr-namespace:PoeHelper.App"
+        Title="{x:Static res:Strings.Plate_WindowTitle}"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False" ShowActivated="False" Focusable="False"
+        IsHitTestVisible="False" ResizeMode="NoResize" Width="1" Height="1"
+        FontSize="14">
+    <!-- Window size is set in code (SetWindowPos) from Root: SizeToContent would fight it and jitter the plate -->
+    <Border x:Name="Root" HorizontalAlignment="Left" VerticalAlignment="Top" Background="#EE101010" BorderBrush="#C8AA6E" BorderThickness="1" CornerRadius="4"
+            Padding="10,5" MaxWidth="560">
+        <StackPanel>
+            <StackPanel x:Name="VerdictPanel" Visibility="Collapsed"/>
+            <StackPanel x:Name="PriceRow" Orientation="Horizontal">
+                <StackPanel x:Name="Amounts" Orientation="Horizontal" VerticalAlignment="Center"/>
+                <TextBlock x:Name="TrendText" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBlock x:Name="LowDataText" Text="{x:Static res:Strings.Plate_LowData}" VerticalAlignment="Center"/>
+                <TextBlock x:Name="ModeText" Foreground="#7A7A7A" FontSize="11" Margin="10,0,0,0" VerticalAlignment="Center"/>
+            </StackPanel>
+            <TextBlock x:Name="DetailText" Foreground="#D8D8D8" TextWrapping="Wrap"/>
+        </StackPanel>
+    </Border>
+</Window>

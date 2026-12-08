@@ -1,0 +1,11 @@
+Item Class: One Hand Maces
+Rarity: Normal
+Marauding Mace
+--------
+Physical Damage: 51-84
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Requires: Level 77, 163 (unmet) Str
+--------
+Item Level: 80

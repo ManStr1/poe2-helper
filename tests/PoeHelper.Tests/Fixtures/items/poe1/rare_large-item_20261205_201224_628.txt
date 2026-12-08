@@ -1,0 +1,36 @@
+Item Class: Two Hand Swords
+Rarity: Rare
+Carrion Beak
+Infernal Sword
+--------
+Two Handed Sword
+Physical Damage: 82-170 (augmented)
+Elemental Damage: 69-131 (augmented)
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.35
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 67
+Str: 113 (unmet)
+Dex: 113
+--------
+Sockets: R-W-W-W 
+--------
+Item Level: 84
+--------
+{ Implicit Modifier — Damage, Elemental, Attack }
+30% increased Elemental Damage with Attack Skills
+--------
+{ Prefix Modifier "Reaver's" (Tier: 6) — Damage, Physical, Attack }
+32(25-34)% increased Physical Damage
++48(47-72) to Accuracy Rating
+{ Prefix Modifier "Frozen" (Tier: 5) — Damage, Elemental, Cold, Attack }
+Adds 69(57-77) to 131(114-132) Cold Damage
+{ Suffix Modifier "of the Wind" (Tier: 1) — Attribute }
++54(51-55) to Dexterity
+{ Suffix Modifier "of Shining" (Tier: 2) — Attack }
+11(9-11)% increased Global Accuracy Rating
+19(16-20)% increased Light Radius
+{ Suffix Modifier "of Triumph" (Tier: 4) — Life }
+Gain 27(24-32) Life per Enemy Killed

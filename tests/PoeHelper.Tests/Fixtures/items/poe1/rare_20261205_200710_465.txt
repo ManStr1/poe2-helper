@@ -1,0 +1,20 @@
+Item Class: Wands
+Rarity: Rare
+Kinetic Wand
+--------
+Wand
+Physical Damage: 29-54
+Critical Strike Chance: 8.50%
+Attacks per Second: 1.60
+--------
+Requirements:
+Intelligence: 188
+--------
+Sockets: R-W 
+--------
+Item Level: 73
+--------
+{ Implicit Modifier }
+Cannot roll Caster Modifiers — Unscalable Value
+--------
+Unidentified (Tier 2)

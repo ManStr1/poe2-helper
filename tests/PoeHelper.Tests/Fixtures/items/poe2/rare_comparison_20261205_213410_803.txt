@@ -1,0 +1,29 @@
+Item Class: Helmets
+Rarity: Rare
+Tempest Veil
+Ancestral Tiara
+--------
+Quality: +20% (augmented)
+Energy Shield: 360 (augmented)
+--------
+Requires: Level 80, 115 Int
+--------
+Sockets: S 
+--------
+Item Level: 80
+--------
+1% increased Spirit for each Corrupted Item Equipped (rune)
+Corrupting will always result in change (rune)
+--------
+{ Prefix Modifier "Unassailable" (Tier: 1) — Energy Shield }
+96(92-100)% increased Energy Shield
+{ Prefix Modifier "Mazarine" (Tier: 1) — Mana }
++141(125-149) to maximum Mana
+{ Desecrated Prefix Modifier "Pulsing" (Tier: 3) — Energy Shield }
++44(42-47) to maximum Energy Shield
+{ Suffix Modifier "of Magma" (Tier: 2) — Elemental, Fire, Resistance }
++38(36-40)% to Fire Resistance
+{ Suffix Modifier "of the Philosopher" (Tier: 5) — Attribute }
++22(21-24) to Intelligence
+{ Crafted Suffix Modifier "of Archaeology" (Tier: 1) }
+16(15-18)% increased Rarity of Items found

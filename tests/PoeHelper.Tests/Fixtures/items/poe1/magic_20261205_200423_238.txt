@@ -1,0 +1,23 @@
+Item Class: Two Hand Axes
+Rarity: Magic
+Catalysing Woodsplitter of Impact
+--------
+Two Handed Axe
+Physical Damage: 19-39
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.30
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 13
+Str: 36
+Dex: 17
+--------
+Sockets: W-W 
+--------
+Item Level: 15
+--------
+{ Prefix Modifier "Catalysing" (Tier: 6) — Damage, Elemental, Attack }
+20(19-34)% increased Elemental Damage with Attack Skills
+{ Suffix Modifier "of Impact" (Tier: 5) }
+12(11-15)% increased Stun Duration on Enemies

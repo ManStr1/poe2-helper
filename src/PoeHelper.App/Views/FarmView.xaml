@@ -1,0 +1,350 @@
+<UserControl x:Class="PoeHelper.App.Views.FarmView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:res="clr-namespace:PoeHelper.App"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:controls="clr-namespace:PoeHelper.App.Controls"
+             xmlns:fmt="clr-namespace:PoeHelper.App.Formatting"
+             xmlns:vm="clr-namespace:PoeHelper.App.ViewModels.Farm"
+             mc:Ignorable="d" d:DataContext="{d:DesignInstance vm:FarmViewModel}" Loaded="OnLoaded">
+    <DockPanel Margin="20,16,20,16">
+        <DockPanel.Resources>
+            <DataTemplate x:Key="FarmModTemplate">
+                <Border Margin="0,2,12,2" Padding="2,4,8,4" CornerRadius="6" Background="{Binding Background}"
+                        ToolTip="{Binding TierTip}" ToolTipService.InitialShowDelay="600" ToolTipService.ShowDuration="60000">
+                    <DockPanel>
+                        <Button DockPanel.Dock="Left" Style="{StaticResource MaterialDesignIconButton}" Width="30" Height="30"
+                                Command="{Binding DataContext.Mods.ToggleWantCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Foreground="{Binding WantBrush}" VerticalAlignment="Top"
+                                AutomationProperties.AutomationId="FarmWant" ToolTip="{x:Static res:Strings.Farm_WantTip}">
+                            <materialDesign:PackIcon Kind="CheckCircleOutline" Width="19" Height="19"/>
+                        </Button>
+                        <Button DockPanel.Dock="Left" Style="{StaticResource MaterialDesignIconButton}" Width="30" Height="30"
+                                Command="{Binding DataContext.Mods.ToggleAvoidCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Foreground="{Binding AvoidBrush}" VerticalAlignment="Top" Margin="0,0,6,0"
+                                AutomationProperties.AutomationId="FarmAvoid" ToolTip="{x:Static res:Strings.Farm_AvoidTip}">
+                            <materialDesign:PackIcon Kind="Cancel" Width="19" Height="19"/>
+                        </Button>
+                        <Image DockPanel.Dock="Right" Source="{Binding TabletIcon}" Width="26" Height="26" Margin="8,2,0,0"
+                               VerticalAlignment="Top" Visibility="{Binding TabletVisibility}" ToolTip="{Binding TabletTip}"
+                               RenderOptions.BitmapScalingMode="HighQuality"/>
+                        <TextBox DockPanel.Dock="Right" Width="58" Margin="8,0,0,0" VerticalAlignment="Top" Padding="6,4"
+                                 Style="{StaticResource MaterialDesignOutlinedTextBox}" materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_MinHint}"
+                                 Text="{Binding MinText, UpdateSourceTrigger=PropertyChanged}" Visibility="{Binding MinVisibility}"
+                                 AutomationProperties.AutomationId="FarmMin"
+                                 ToolTip="{x:Static res:Strings.Farm_MinTip}"/>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock fmt:ModText.Lines="{Binding Lines}" TextWrapping="Wrap"/>
+                            <ItemsControl ItemsSource="{Binding Badges}" Focusable="False" Margin="0,3,0,0"
+                                          Visibility="{Binding ExtraVisibility}">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel/>
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Border Background="{Binding Fill}" CornerRadius="8" Padding="7,0,7,1" Margin="0,0,5,2">
+                                            <TextBlock Text="{Binding Text}" Foreground="{Binding Foreground}" FontSize="12"/>
+                                        </Border>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </DockPanel>
+                </Border>
+            </DataTemplate>
+            <DataTemplate x:Key="FarmGroupTemplate">
+                <StackPanel Orientation="Horizontal" Margin="10,10,12,4">
+                    <Image Source="{Binding Icon}" Width="22" Height="22" Margin="0,0,6,0" Visibility="{Binding IconVisibility}"
+                           RenderOptions.BitmapScalingMode="HighQuality"/>
+                    <TextBlock Text="{Binding Title}" Foreground="{Binding Foreground}" FontSize="12" FontWeight="SemiBold"
+                               VerticalAlignment="Center"/>
+                </StackPanel>
+            </DataTemplate>
+            <controls:FarmRowTemplateSelector x:Key="FarmRowSelector" ModTemplate="{StaticResource FarmModTemplate}"
+                                           HeaderTemplate="{StaticResource FarmGroupTemplate}"/>
+            <Style x:Key="FarmModList" TargetType="ItemsControl">
+                <Setter Property="ItemTemplateSelector" Value="{StaticResource FarmRowSelector}"/>
+                <Setter Property="VirtualizingPanel.IsVirtualizing" Value="True"/>
+                <Setter Property="VirtualizingPanel.VirtualizationMode" Value="Recycling"/>
+                <Setter Property="VirtualizingPanel.ScrollUnit" Value="Pixel"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="ItemsControl">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+                                          CanContentScroll="True" Focusable="False">
+                                <ItemsPresenter/>
+                            </ScrollViewer>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="ItemsPanel">
+                    <Setter.Value>
+                        <ItemsPanelTemplate>
+                            <VirtualizingStackPanel/>
+                        </ItemsPanelTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+            <Style x:Key="RegexLength" TargetType="TextBlock" BasedOn="{StaticResource Muted}">
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding Regex.IsOverLength}" Value="True">
+                        <Setter Property="Foreground" Value="{x:Static fmt:FarmUi.Over}"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+            <Style x:Key="FarmFrame" TargetType="Border">
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="CornerRadius" Value="10"/>
+                <Setter Property="Padding" Value="4,0,0,4"/>
+            </Style>
+        </DockPanel.Resources>
+
+        <TextBlock DockPanel.Dock="Bottom" Text="{Binding Status.Text}" Style="{StaticResource Muted}" Margin="0,10,0,0"/>
+        <Grid x:Name="FarmRoot" SizeChanged="OnFarmLayoutSizeChanged">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition x:Name="FarmPresetColumn" Width="250"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <materialDesign:Card UniformCornerRadius="12" Padding="12">
+                <DockPanel>
+                    <DockPanel DockPanel.Dock="Top" Margin="4,0,0,8">
+                        <Button DockPanel.Dock="Right" Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                Command="{Binding DeletePresetCommand}" ToolTip="{x:Static res:Strings.Farm_DeletePresetTip}">
+                            <materialDesign:PackIcon Kind="DeleteOutline" Width="20" Height="20"/>
+                        </Button>
+                        <Button DockPanel.Dock="Right" Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                Command="{Binding DuplicatePresetCommand}" ToolTip="{x:Static res:Strings.Farm_CopyPresetTip}">
+                            <materialDesign:PackIcon Kind="ContentDuplicate" Width="20" Height="20"/>
+                        </Button>
+                        <Button DockPanel.Dock="Right" Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                Command="{Binding AddPresetCommand}" ToolTip="{x:Static res:Strings.Farm_NewPresetTip}" AutomationProperties.AutomationId="FarmAdd">
+                            <materialDesign:PackIcon Kind="Plus" Width="20" Height="20"/>
+                        </Button>
+                        <TextBlock Text="{x:Static res:Strings.Farm_Presets}" Style="{StaticResource CardTitle}" Margin="0" VerticalAlignment="Center"/>
+                    </DockPanel>
+                    <TextBox DockPanel.Dock="Top" Text="{Binding PresetName, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_PresetNameHint}" Padding="10,8" Margin="0,0,0,8"/>
+                    <StackPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                        <Button Style="{StaticResource MaterialDesignFlatButton}" Padding="8,4" Command="{Binding SharePresetCommand}" HorizontalAlignment="Left"
+                                ToolTip="{x:Static res:Strings.Farm_ShareTip}">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="ShareVariantOutline" VerticalAlignment="Center"/>
+                                <TextBlock Text="{x:Static res:Strings.Farm_ShareCaps}" Margin="6,0,0,0"/>
+                            </StackPanel>
+                        </Button>
+                        <Button Style="{StaticResource MaterialDesignFlatButton}" Padding="8,4" Command="{Binding ReceivePresetCommand}" HorizontalAlignment="Left"
+                                ToolTip="{x:Static res:Strings.Farm_AddFromClipboardTip}">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="ContentPaste" VerticalAlignment="Center"/>
+                                <TextBlock Text="{x:Static res:Strings.Farm_AddFromClipboardCaps}" Margin="6,0,0,0"/>
+                            </StackPanel>
+                        </Button>
+                        <TextBlock Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="4,8,4,0" FontSize="12"
+                                   Text="{x:Static res:Strings.Farm_CheckHint}"/>
+                    </StackPanel>
+                    <ListBox x:Name="FarmPresetList" ItemsSource="{Binding Presets}" SelectedItem="{Binding SelectedPreset}"
+                             SelectionChanged="OnPresetSelected"
+                             ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,2">
+                                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                                    <ItemsControl ItemsSource="{Binding Parts}" Margin="0,4,0,0" Focusable="False">
+                                        <ItemsControl.ItemsPanel>
+                                            <ItemsPanelTemplate>
+                                                <WrapPanel/>
+                                            </ItemsPanelTemplate>
+                                        </ItemsControl.ItemsPanel>
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <StackPanel Orientation="Horizontal" Margin="0,0,8,2" ToolTip="{Binding Tip}">
+                                                    <Image Source="{Binding Icon}" Width="26" Height="26"
+                                                           RenderOptions.BitmapScalingMode="HighQuality"/>
+                                                    <TextBlock Text="{Binding Caption}" FontSize="11" Opacity="0.7" VerticalAlignment="Center"
+                                                               Margin="2,0,0,0" Visibility="{Binding CaptionVisibility}"/>
+                                                </StackPanel>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </DockPanel>
+            </materialDesign:Card>
+
+            <ScrollViewer x:Name="FarmScroll" Grid.Column="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <DockPanel x:Name="FarmRight">
+                <DockPanel x:Name="FarmPartStrip" DockPanel.Dock="Top" Margin="0,0,0,10" SizeChanged="OnFarmBlockSizeChanged">
+                    <StackPanel x:Name="FarmPartButtons" DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding Parts.AddWaystoneCommand}"
+                                AutomationProperties.AutomationId="FarmAddWaystone" ToolTip="{x:Static res:Strings.Farm_AddWaystoneTip}">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="Plus" VerticalAlignment="Center"/>
+                                <TextBlock Text="{x:Static res:Strings.Farm_AddWaystoneCaps}" Margin="4,0,0,0"/>
+                            </StackPanel>
+                        </Button>
+                        <Button Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding Parts.AddTabletCommand}"
+                                AutomationProperties.AutomationId="FarmAddTablet" ToolTip="{x:Static res:Strings.Farm_AddTabletTip}">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="Plus" VerticalAlignment="Center"/>
+                                <TextBlock Text="{x:Static res:Strings.Farm_AddTabletCaps}" Margin="4,0,0,0"/>
+                            </StackPanel>
+                        </Button>
+                        <Button Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                Command="{Binding Parts.DeleteCommand}" ToolTip="{x:Static res:Strings.Farm_RemovePartTip}" VerticalAlignment="Center">
+                            <materialDesign:PackIcon Kind="Close" Width="20" Height="20"/>
+                        </Button>
+                    </StackPanel>
+                    <ListBox ItemsSource="{Binding Parts.Rows}" SelectedItem="{Binding Parts.Selected}" Style="{StaticResource MaterialDesignChoiceChipPrimaryOutlineListBox}"
+                             VerticalAlignment="Center">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <Image Source="{Binding Icon}" Width="24" Height="24" Margin="-6,-4,6,-4"
+                                           RenderOptions.BitmapScalingMode="HighQuality"/>
+                                    <TextBlock Text="{Binding Label}" VerticalAlignment="Center"/>
+                                    <Border Background="{x:Static fmt:FarmUi.WantFill}" CornerRadius="8" Padding="6,0,6,1" Margin="8,0,0,0"
+                                            VerticalAlignment="Center" Visibility="{Binding WantVisibility}" ToolTip="{x:Static res:Strings.Farm_WantCountTip}">
+                                        <TextBlock Text="{Binding Want, StringFormat=✓{0}}" Foreground="{x:Static fmt:CraftColors.LogAdded}" FontSize="12"/>
+                                    </Border>
+                                    <Border Background="{x:Static fmt:FarmUi.AvoidFill}" CornerRadius="8" Padding="6,0,6,1" Margin="4,0,0,0"
+                                            VerticalAlignment="Center" Visibility="{Binding AvoidVisibility}" ToolTip="{x:Static res:Strings.Farm_AvoidCountTip}">
+                                        <TextBlock Text="{Binding Avoid, StringFormat=⊘{0}}" Foreground="{x:Static fmt:CraftColors.LogRemoved}" FontSize="12"/>
+                                    </Border>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </DockPanel>
+
+                <WrapPanel x:Name="FarmSettings" DockPanel.Dock="Top" Margin="0,0,0,12" SizeChanged="OnFarmBlockSizeChanged">
+                    <ComboBox ItemsSource="{Binding Parts.TabletOptions}" SelectedIndex="{Binding Parts.TabletIndex}"
+                              Visibility="{Binding Parts.TabletFields}" Width="180" Margin="0,0,12,0" Style="{StaticResource MaterialDesignOutlinedComboBox}"
+                              materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_TabletHint}" Padding="10,8"
+                              ToolTip="{x:Static res:Strings.Farm_TabletTip}"/>
+                    <TextBox Text="{Binding Parts.TierMin, UpdateSourceTrigger=PropertyChanged}" Visibility="{Binding Parts.WaystoneFields}" Width="90" Margin="0,0,8,0" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_TierFromHint}" Padding="10,8"/>
+                    <TextBox Text="{Binding Parts.TierMax, UpdateSourceTrigger=PropertyChanged}" Visibility="{Binding Parts.WaystoneFields}" Width="90" Margin="0,0,12,0" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_TierToHint}" Padding="10,8"/>
+                    <ListBox Style="{StaticResource MaterialDesignToolToggleListBox}"
+                             VerticalAlignment="Center" SelectedIndex="{Binding Mods.FilterIndex}">
+                        <ListBoxItem Content="{x:Static res:Strings.Farm_AllMods}" Tag="all" Padding="12,8"/>
+                        <ListBoxItem Content="{x:Static res:Strings.Farm_SelectedMods}" Tag="chosen" Padding="12,8"/>
+                    </ListBox>
+                    <TextBox Text="{Binding Mods.Search, UpdateSourceTrigger=PropertyChanged}" Width="220" Margin="12,0,0,0" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="{x:Static res:Strings.Farm_ModSearchHint}"
+                             materialDesign:TextFieldAssist.HasLeadingIcon="True" materialDesign:TextFieldAssist.LeadingIcon="Magnify"
+                             materialDesign:TextFieldAssist.HasClearButton="True" Padding="8"/>
+                </WrapPanel>
+
+                <materialDesign:Card x:Name="FarmBottom" DockPanel.Dock="Bottom" UniformCornerRadius="12" Padding="16,12" Margin="0,12,0,0"
+                                     SizeChanged="OnFarmBlockSizeChanged">
+                    <StackPanel>
+                        <WrapPanel>
+                            <TextBlock Text="{x:Static res:Strings.Farm_WantedMods}" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                            <ListBox Style="{StaticResource MaterialDesignToolToggleListBox}" VerticalAlignment="Center"
+                                     SelectedIndex="{Binding Parts.WantIndex}">
+                                <ListBoxItem Content="{x:Static res:Strings.Ui_Any}" Tag="Any" Padding="10,6"/>
+                                <ListBoxItem Content="{x:Static res:Strings.Farm_WantAll}" Tag="All" Padding="10,6"/>
+                                <ListBoxItem Content="{x:Static res:Strings.Farm_WantAtLeast}" Tag="AtLeast" Padding="10,6"
+                                             ToolTip="{x:Static res:Strings.Farm_WantAtLeastTip}"/>
+                            </ListBox>
+                            <TextBox Text="{Binding Parts.WantCount, UpdateSourceTrigger=PropertyChanged}" Visibility="{Binding Parts.WantCountVisibility}" Width="56" Margin="8,0,0,0" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                                     Padding="8,6" ToolTip="{x:Static res:Strings.Farm_WantCountHint}"/>
+                        </WrapPanel>
+                        <ItemsControl ItemsSource="{Binding Parts.Thresholds}" Visibility="{Binding Parts.WaystoneFields}" Margin="0,10,0,0" Focusable="False">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBox Width="190" Margin="0,0,8,8" Padding="10,8" Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                                             Text="{Binding Text, UpdateSourceTrigger=PropertyChanged}" ToolTip="{Binding ToolTip}"
+                                             BorderBrush="{Binding Border}" materialDesign:HintAssist.Hint="{Binding Hint}"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <DockPanel Margin="0,12,0,0">
+                            <TextBlock x:Name="FarmRegexTitle" DockPanel.Dock="Left" Text="{Binding Regex.Title}" Style="{StaticResource CardTitle}" Margin="0"
+                                       VerticalAlignment="Center" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+                            <StackPanel x:Name="FarmRegexButtons" Orientation="Horizontal" HorizontalAlignment="Right">
+                                <TextBlock Text="{Binding Regex.LengthText}" VerticalAlignment="Center" Margin="12,0,8,0"
+                                           Style="{StaticResource RegexLength}" ToolTip="{x:Static res:Strings.Regex_LengthTip}"/>
+                                <Button Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding Regex.TradeCommand}"
+                                        ToolTip="{x:Static res:Strings.Regex_TradeTip}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <materialDesign:PackIcon Kind="OpenInNew" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{x:Static res:Strings.Regex_TradeCaps}" Margin="6,0,0,0"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding Regex.CopyCommand}"
+                                        ToolTip="{x:Static res:Strings.Regex_CopyTip}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <materialDesign:PackIcon Kind="ContentCopy" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{x:Static res:Strings.Regex_CopyCaps}" Margin="6,0,0,0"/>
+                                    </StackPanel>
+                                </Button>
+                                <Button Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding Regex.ImportCommand}"
+                                        ToolTip="{x:Static res:Strings.Regex_ImportTip}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <materialDesign:PackIcon Kind="ContentPaste" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{x:Static res:Strings.Ui_FromClipboardCaps}" Margin="6,0,0,0"/>
+                                    </StackPanel>
+                                </Button>
+                            </StackPanel>
+                        </DockPanel>
+                        <Border Margin="0,8,0,0" Padding="12,10" CornerRadius="8" Background="#14FFFFFF">
+                            <Grid>
+                                <TextBlock controls:RegexTermsText.Result="{Binding Regex.Result}" FontFamily="Consolas" FontSize="14" TextWrapping="Wrap"/>
+                                <TextBlock Visibility="{Binding Regex.HintVisibility}" Style="{StaticResource Muted}" FontSize="13"
+                                           Text="{x:Static res:Strings.Regex_EmptyHint}"/>
+                            </Grid>
+                        </Border>
+                        <TextBlock Text="{Binding Regex.Warnings}" Visibility="{Binding Regex.WarningsVisibility}" Margin="0,8,0,0" FontSize="13" Foreground="#E6D280" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <Grid x:Name="FarmTables" SizeChanged="OnFarmTablesSizeChanged">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="0"/>
+                        <RowDefinition Height="0"/>
+                    </Grid.RowDefinitions>
+                    <Border x:Name="FarmPrefixFrame" Style="{StaticResource FarmFrame}"
+                            BorderBrush="{StaticResource PrefixBrush}" Background="{StaticResource PrefixFill}">
+                        <DockPanel>
+                            <DockPanel DockPanel.Dock="Top" Margin="10,8,12,4">
+                                <TextBlock Text="{Binding Mods.PrefixCount}" DockPanel.Dock="Right" FontWeight="SemiBold" FontSize="13"/>
+                                <TextBlock Text="{x:Static res:Strings.Ui_PrefixesCaps}" FontWeight="SemiBold" FontSize="13" Foreground="{StaticResource PrefixBrush}"/>
+                            </DockPanel>
+                            <ItemsControl ItemsSource="{Binding Mods.PrefixRows}" Style="{StaticResource FarmModList}"/>
+                        </DockPanel>
+                    </Border>
+                    <Border x:Name="FarmSuffixFrame" Grid.Column="2" Style="{StaticResource FarmFrame}"
+                            BorderBrush="{StaticResource SuffixBrush}" Background="{StaticResource SuffixFill}">
+                        <DockPanel>
+                            <DockPanel DockPanel.Dock="Top" Margin="10,8,12,4">
+                                <TextBlock Text="{Binding Mods.SuffixCount}" DockPanel.Dock="Right" FontWeight="SemiBold" FontSize="13"/>
+                                <TextBlock Text="{x:Static res:Strings.Ui_SuffixesCaps}" FontWeight="SemiBold" FontSize="13" Foreground="{StaticResource SuffixBrush}"/>
+                            </DockPanel>
+                            <ItemsControl ItemsSource="{Binding Mods.SuffixRows}" Style="{StaticResource FarmModList}"/>
+                        </DockPanel>
+                    </Border>
+                </Grid>
+            </DockPanel>
+            </ScrollViewer>
+        </Grid>
+    </DockPanel>
+</UserControl>

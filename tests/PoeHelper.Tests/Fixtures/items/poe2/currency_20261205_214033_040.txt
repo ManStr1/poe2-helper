@@ -1,0 +1,9 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Ancient Infuser
+--------
+Stack Size: 1/10
+--------
+Modifies a Tablet unpredictably and Corrupts it
+--------
+Right click this item then left click on a Tablet to apply it.

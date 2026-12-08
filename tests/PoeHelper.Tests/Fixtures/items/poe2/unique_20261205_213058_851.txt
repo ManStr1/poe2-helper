@@ -1,0 +1,24 @@
+Item Class: Helmets
+Rarity: Unique
+Black Sun Crest
+Wrapped Greathelm
+--------
+Armour: 154 (augmented)
+--------
+Requires: Level 16, 25 Str
+--------
+Item Level: 72
+--------
+{ Unique Modifier — Armour }
+56(50-80)% increased Armour
+{ Unique Modifier }
+20% reduced Light Radius
+{ Unique Modifier — Attribute }
+10(5-15)% increased Strength
+{ Unique Modifier — Attribute }
+14(5-15)% increased Dexterity
+{ Unique Modifier — Attribute }
+6(5-15)% increased Intelligence
+--------
+The beasts we fear the most
+are the ones who dwell in total darkness.

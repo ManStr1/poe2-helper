@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    <PackageReference Include="Verify.Xunit" Version="26.6.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\PoeHelper.Domain\PoeHelper.Domain.csproj" />
+    <ProjectReference Include="..\..\src\PoeHelper.Application\PoeHelper.Application.csproj" />
+    <ProjectReference Include="..\..\src\PoeHelper.Infrastructure\PoeHelper.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="PoeHelper.Domain.Common" />
+    <Using Include="PoeHelper.Domain.Crafting" />
+    <Using Include="PoeHelper.Domain.Farming" />
+    <Using Include="PoeHelper.Domain.Pricing" />
+    <Using Include="PoeHelper.Domain.Zones" />
+    <Using Include="PoeHelper.Application.Pricing" />
+    <Using Include="PoeHelper.Application.Text" />
+    <Using Include="PoeHelper.Infrastructure.Capture" />
+    <Using Include="PoeHelper.Infrastructure.Recognition" />
+    <Using Include="PoeHelper.Infrastructure.Poe2Db" />
+    <Using Include="PoeHelper.Infrastructure.Ninja" />
+    <Using Include="PoeHelper.Infrastructure.Trade" />
+    <Using Include="PoeHelper.Infrastructure.Storage" />
+    <Using Include="PoeHelper.Infrastructure.Zones" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <None Include="Fixtures\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

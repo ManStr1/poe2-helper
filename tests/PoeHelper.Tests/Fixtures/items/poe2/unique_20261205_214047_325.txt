@@ -1,0 +1,35 @@
+Item Class: Sceptres
+Rarity: Unique
+Guiding Palm of the Mind
+Shrine Sceptre
+--------
+Quality: +20% (augmented)
+Spirit: 100
+--------
+Requires: Level 65, 17 Str, 38 Int
+--------
+Sockets: S S 
+--------
+Item Level: 80
+--------
+Grants Skill: Level 18 Purity of Lightning
+--------
+{ Unique Modifier — Damage, Elemental, Lightning }
+Gain 25% of Damage as Extra Lightning Damage
+{ Unique Modifier — Damage, Elemental, Lightning, Attack }
+Allies in your Presence deal 1 to 57(56-70) added Attack Lightning Damage
+{ Unique Modifier }
+50% of your Base Life Regeneration is granted to Allies in your Presence
+{ Unique Modifier — Attribute }
++22(20-30) to Dexterity
+{ Unique Modifier }
+25% increased Light Radius
+{ Unique Modifier }
+Grants effect of Guided Tempest Shrine — Unscalable Value
+--------
+"Deep in thought, you would tremble the very air before you.
+Wreathed in light, you nurtured them all. 
+And yet... Your nature became you."
+The Dreamer mused with aching heart, as remnants of forking tendrils burst forth.
+--------
+Corrupted

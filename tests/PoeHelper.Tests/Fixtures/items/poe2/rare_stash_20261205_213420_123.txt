@@ -1,0 +1,24 @@
+Item Class: Belts
+Rarity: Rare
+Torment Twine
+Double Belt
+--------
+Requires: Level 46
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Charm }
+29(20-30)% increased Charm Charges gained
+{ Implicit Modifier — Charm }
+Has 3(1-3) Charm Slots
+--------
+{ Prefix Modifier "Gentian" (Tier: 2) — Mana }
++104(90-104) to maximum Mana
+{ Prefix Modifier "Galvanizing" (Tier: 2) — Mana }
+32(29-34)% increased Flask Mana Recovery rate
+{ Suffix Modifier "of Platinum Skin" (Tier: 4) }
++149(125-163) to Stun Threshold
+{ Suffix Modifier "of the Gorilla" (Tier: 5) — Attribute }
++23(21-24) to Strength
+{ Suffix Modifier "of Recuperation" (Tier: 2) — Life }
+19.9(18.1-23) Life Regeneration per second

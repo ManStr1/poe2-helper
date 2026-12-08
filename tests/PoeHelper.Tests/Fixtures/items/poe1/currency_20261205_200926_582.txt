@@ -1,0 +1,24 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Shrieking Essence of Dread
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Wand: (42-46)% increased Projectile Speed
+Bow: +2 to Level of Socketed Bow Gems
+Quiver: (42-46)% increased Projectile Speed
+Other One Handed Weapon: (17-21)% increased Impale Effect
+Two Handed Melee Weapon: (30-34)% increased Impale Effect
+
+Body Armour: (301-400) to Armour
+Helmet: (141-160) to Armour
+Shield: (226-300) to Armour
+Other Armour: (106-120) to Armour
+
+Amulet: (29-31)% increased Armour
+Ring: (121-200) to Armour
+Belt: (401-460) to Armour
+--------
+Right click this item then left click a normal or rare item to apply it.

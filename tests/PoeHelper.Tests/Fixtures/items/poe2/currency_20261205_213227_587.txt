@@ -1,0 +1,16 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Ancient Diluted Liquid Guilt
+--------
+Stack Size: 10/10
+--------
+Removes a random modifer and Augments a Rare Time-Lost Jewel with a
+new guaranteed Crafted modifier
+
+
+Ruby: Small Passive Skills in Radius also grant (1-2)% increased Fire Damage
+Sapphire: Small Passive Skills in Radius also grant (1-2)% increased Cold Damage
+Emerald: Small Passive Skills in Radius also grant (1-2)% increased Lightning Damage
+--------
+Right click this item then left click a Rare Time-Lost Jewel to apply it.
+Shift click to unstack.

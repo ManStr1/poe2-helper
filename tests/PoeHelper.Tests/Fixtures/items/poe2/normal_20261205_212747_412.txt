@@ -1,0 +1,10 @@
+Item Class: Body Armours
+Rarity: Normal
+Wolfskin Mantle
+--------
+Armour: 313
+Energy Shield: 87
+--------
+Requires: Level 65, 67 (unmet) Str, 67 Int
+--------
+Item Level: 65

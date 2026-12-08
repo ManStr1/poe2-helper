@@ -1,0 +1,13 @@
+Item Class: Sceptres
+Rarity: Rare
+Omen Sceptre
+--------
+Spirit: 100
+--------
+Requires: 12 Str, 25 Int
+--------
+Item Level: 68
+--------
+Grants Skill: Level 15 Malice
+--------
+Unidentified (Tier 2)

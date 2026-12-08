@@ -1,0 +1,12 @@
+Item Class: Body Armours
+Rarity: Rare
+Cleric Vestments
+--------
+Armour: 195
+Energy Shield: 57
+--------
+Requires: 41 (unmet) Str, 41 Int
+--------
+Item Level: 55
+--------
+Unidentified

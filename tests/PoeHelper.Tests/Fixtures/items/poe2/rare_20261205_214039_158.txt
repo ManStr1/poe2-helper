@@ -1,0 +1,17 @@
+Item Class: Jewels
+Rarity: Rare
+Brood Prism
+Sapphire
+--------
+Item Level: 81
+--------
+{ Prefix Modifier "Chilling" (Tier: 1) — Damage, Elemental, Cold }
+15(5-15)% increased Cold Damage
+{ Crafted Prefix Modifier "Mystic" (Tier: 1) — Damage, Caster }
+15(5-15)% increased Spell Damage
+{ Suffix Modifier "of Orchestration" (Tier: 1) — Attack, Caster, Speed, Minion }
+Minions have 4(2-4)% increased Attack and Cast Speed
+{ Suffix Modifier "of Unmaking" (Tier: 1) — Damage, Caster, Critical }
+10(10-20)% increased Critical Spell Damage Bonus
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

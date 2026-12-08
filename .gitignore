@@ -1,0 +1,18 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Screenshot corpus (4K PNG, ~10 MB each) is kept out of git
+/corpus/
+
+# Debug output of local runs
+/spike-out/
+
+# Release builds
+/dist/
+
+# Verify: snapshots that did not match the accepted ones
+*.received.*

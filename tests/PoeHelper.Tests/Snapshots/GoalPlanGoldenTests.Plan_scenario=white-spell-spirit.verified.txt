@@ -1,0 +1,46 @@
+﻿item Normal ilvl 82: ; max targets 2
+## fracture auto
+start 0 goal 2 total 15035.50172 stopped - samples 12 failed 0
+spent 3943.07259 .. 52457.82731 (12)
+1. +# to Level of all Spell Skills: Orb of Transmutation [Fresh] fill 0 risk 0 choice 33.61561151 => reached 1 cost 33.61561151
+   expected [198.6470588 Orb of Transmutation]
+   after Magic ilvl 82: Normal T3 +1 to Level of all Spell Skills
+2. сделать редким: Regal Orb [Once] fill 0 risk 0 choice 2.819016 => reached 1 cost 2.819016
+   expected [1 Regal Orb]
+   after Rare ilvl 82: Normal T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes
+3. закрепить цель (шанс 25 %): дальше Chaos и Annulment её не снимут; закрепится не цель — новая основа и этапы заново (в цене учтено): Exalted Orb до 4 модов + Fracturing Orb [Fracture] fill 0 risk 0 choice 13547.33042 => reached 1 cost 13560.19136
+   expected [8 Exalted Orb, 4 Fracturing Orb]
+   after Rare ilvl 82: Fractured T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes | Normal T3 +67(62-70) to maximum Energy Shield | Normal T7 +34(30-39) to maximum Life
+4. +# to Spirit: Chaos Orb [Repeat] fill 0 risk 0 choice 1398.594177 => reached 2 cost 1438.875733
+   expected [48.03707799 Chaos Orb]
+   after Rare ilvl 82: Fractured T3 +1 to Level of all Spell Skills | Normal T5 +6(6-8)% to all Elemental Resistances | Normal T4 +129(125-149) to maximum Mana | Normal T3 +39(38-42) to Spirit
+totals [198.6470588 Orb of Transmutation, 1 Regal Orb, 8 Exalted Orb, 4 Fracturing Orb, 48.03707799 Chaos Orb]
+## fracture False
+start 0 goal 2 total 33992.5108 stopped - samples 12 failed 0
+spent 4492.165534 .. 88622.20951 (12)
+1. +# to Level of all Spell Skills: Orb of Transmutation [Fresh] fill 0 risk 0 choice 33.61561151 => reached 1 cost 33.61561151
+   expected [198.6470588 Orb of Transmutation]
+   after Magic ilvl 82: Normal T3 +1 to Level of all Spell Skills
+2. сделать редким: Regal Orb [Once] fill 0 risk 0 choice 2.819016 => reached 1 cost 2.819016
+   expected [1 Regal Orb]
+   after Rare ilvl 82: Normal T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes
+3. +# to Spirit: Preserved Collarbone + Sinistral Necromancy [LightLoop] fill 0 risk 0 choice 35919.91583 => reached 2 cost 33956.07617
+   expected [8.65858393 Preserved Collarbone, 8.65858393 Omen of Sinistral Necromancy, 7.65858393 Orb of Annulment, 7.65858393 Omen of Light]
+   after Rare ilvl 82: Normal T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes | Desecrated T5 +32(30-33) to Spirit
+totals [198.6470588 Orb of Transmutation, 1 Regal Orb, 8.65858393 Preserved Collarbone, 8.65858393 Omen of Sinistral Necromancy, 7.65858393 Orb of Annulment, 7.65858393 Omen of Light]
+## fracture True
+start 0 goal 2 total 15035.50172 stopped - samples 12 failed 0
+spent 3943.07259 .. 52457.82731 (12)
+1. +# to Level of all Spell Skills: Orb of Transmutation [Fresh] fill 0 risk 0 choice 33.61561151 => reached 1 cost 33.61561151
+   expected [198.6470588 Orb of Transmutation]
+   after Magic ilvl 82: Normal T3 +1 to Level of all Spell Skills
+2. сделать редким: Regal Orb [Once] fill 0 risk 0 choice 2.819016 => reached 1 cost 2.819016
+   expected [1 Regal Orb]
+   after Rare ilvl 82: Normal T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes
+3. закрепить цель (шанс 25 %): дальше Chaos и Annulment её не снимут; закрепится не цель — новая основа и этапы заново (в цене учтено): Exalted Orb до 4 модов + Fracturing Orb [Fracture] fill 0 risk 0 choice 13547.33042 => reached 1 cost 13560.19136
+   expected [8 Exalted Orb, 4 Fracturing Orb]
+   after Rare ilvl 82: Fractured T3 +1 to Level of all Spell Skills | Normal T8 +7(5-7) to all Attributes | Normal T3 +67(62-70) to maximum Energy Shield | Normal T7 +34(30-39) to maximum Life
+4. +# to Spirit: Chaos Orb [Repeat] fill 0 risk 0 choice 1398.594177 => reached 2 cost 1438.875733
+   expected [48.03707799 Chaos Orb]
+   after Rare ilvl 82: Fractured T3 +1 to Level of all Spell Skills | Normal T5 +6(6-8)% to all Elemental Resistances | Normal T4 +129(125-149) to maximum Mana | Normal T3 +39(38-42) to Spirit
+totals [198.6470588 Orb of Transmutation, 1 Regal Orb, 8 Exalted Orb, 4 Fracturing Orb, 48.03707799 Chaos Orb]

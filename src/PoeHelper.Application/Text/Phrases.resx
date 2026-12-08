@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Literal" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="SourceOrbs" xml:space="preserve">
+    <value>сферы</value>
+  </data>
+  <data name="SourceOrbsDetail" xml:space="preserve">
+    <value>Transmutation, Augmentation — на магический; Regal, Exalted, Chaos — на редкий</value>
+  </data>
+  <data name="SourceDesecration" xml:space="preserve">
+    <value>десекрейт</value>
+  </data>
+  <data name="SourceLordDesecration" xml:space="preserve">
+    <value>десекрейт · {0}</value>
+  </data>
+  <data name="SourceBoneDetail" xml:space="preserve">
+    <value>Gnawed / Preserved / Ancient {0}: десекрейт — скрытый мод, раскрытие — один из 3 вариантов</value>
+  </data>
+  <data name="SourceLordBoneDetail" xml:space="preserve">
+    <value>Gnawed / Preserved / Ancient {0}: десекрейт — скрытый мод, раскрытие — один из 3 вариантов. Особый мод {1} — только так; вес на poe2db неизвестен</value>
+  </data>
+  <data name="EssenceGrade" xml:space="preserve">
+    <value>{0} (уровень {1}): {2}</value>
+  </data>
+  <data name="PerfectEssenceAction" xml:space="preserve">
+    <value>на редком предмете: убирает случайный мод и добавляет гарантированный</value>
+  </data>
+  <data name="EssenceAction" xml:space="preserve">
+    <value>на магическом предмете: делает его редким и добавляет гарантированный мод</value>
+  </data>
+  <data name="ArmourPage" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Attributes_str" xml:space="preserve">
+    <value>сила</value>
+  </data>
+  <data name="Attributes_dex" xml:space="preserve">
+    <value>ловк.</value>
+  </data>
+  <data name="Attributes_int" xml:space="preserve">
+    <value>инт.</value>
+  </data>
+  <data name="Attributes_str_dex" xml:space="preserve">
+    <value>сила/ловк.</value>
+  </data>
+  <data name="Attributes_str_int" xml:space="preserve">
+    <value>сила/инт.</value>
+  </data>
+  <data name="Attributes_dex_int" xml:space="preserve">
+    <value>ловк./инт.</value>
+  </data>
+  <data name="Attributes_str_dex_int" xml:space="preserve">
+    <value>все атрибуты</value>
+  </data>
+  <data name="Page_Amulets" xml:space="preserve">
+    <value>Амулеты</value>
+  </data>
+  <data name="Page_Rings" xml:space="preserve">
+    <value>Кольца</value>
+  </data>
+  <data name="Page_Belts" xml:space="preserve">
+    <value>Пояса</value>
+  </data>
+  <data name="Page_Body_Armours" xml:space="preserve">
+    <value>Нательная броня</value>
+  </data>
+  <data name="Page_Helmets" xml:space="preserve">
+    <value>Шлемы</value>
+  </data>
+  <data name="Page_Gloves" xml:space="preserve">
+    <value>Перчатки</value>
+  </data>
+  <data name="Page_Boots" xml:space="preserve">
+    <value>Сапоги</value>
+  </data>
+  <data name="Page_Shields" xml:space="preserve">
+    <value>Щиты</value>
+  </data>
+  <data name="Page_Bucklers" xml:space="preserve">
+    <value>Баклеры</value>
+  </data>
+  <data name="Page_Foci" xml:space="preserve">
+    <value>Фокусы</value>
+  </data>
+  <data name="Page_Quivers" xml:space="preserve">
+    <value>Колчаны</value>
+  </data>
+  <data name="Page_One_Hand_Maces" xml:space="preserve">
+    <value>Одноручные булавы</value>
+  </data>
+  <data name="Page_Two_Hand_Maces" xml:space="preserve">
+    <value>Двуручные булавы</value>
+  </data>
+  <data name="Page_Spears" xml:space="preserve">
+    <value>Копья</value>
+  </data>
+  <data name="Page_Quarterstaves" xml:space="preserve">
+    <value>Боевые посохи</value>
+  </data>
+  <data name="Page_Bows" xml:space="preserve">
+    <value>Луки</value>
+  </data>
+  <data name="Page_Crossbows" xml:space="preserve">
+    <value>Арбалеты</value>
+  </data>
+  <data name="Page_Wands" xml:space="preserve">
+    <value>Жезлы</value>
+  </data>
+  <data name="Page_Staves" xml:space="preserve">
+    <value>Посохи</value>
+  </data>
+  <data name="Page_Sceptres" xml:space="preserve">
+    <value>Скипетры</value>
+  </data>
+  <data name="Page_Talismans" xml:space="preserve">
+    <value>Талисманы</value>
+  </data>
+  <data name="Page_Flails" xml:space="preserve">
+    <value>Цепы</value>
+  </data>
+  <data name="Page_Claws" xml:space="preserve">
+    <value>Когти</value>
+  </data>
+  <data name="Page_Daggers" xml:space="preserve">
+    <value>Кинжалы</value>
+  </data>
+  <data name="Page_One_Hand_Swords" xml:space="preserve">
+    <value>Одноручные мечи</value>
+  </data>
+  <data name="Page_Two_Hand_Swords" xml:space="preserve">
+    <value>Двуручные мечи</value>
+  </data>
+  <data name="Page_One_Hand_Axes" xml:space="preserve">
+    <value>Одноручные топоры</value>
+  </data>
+  <data name="Page_Two_Hand_Axes" xml:space="preserve">
+    <value>Двуручные топоры</value>
+  </data>
+  <data name="Page_Traps" xml:space="preserve">
+    <value>Ловушки</value>
+  </data>
+  <data name="Page_Ruby" xml:space="preserve">
+    <value>Рубин</value>
+  </data>
+  <data name="Page_Emerald" xml:space="preserve">
+    <value>Изумруд</value>
+  </data>
+  <data name="Page_Sapphire" xml:space="preserve">
+    <value>Сапфир</value>
+  </data>
+  <data name="Page_Diamond" xml:space="preserve">
+    <value>Алмаз</value>
+  </data>
+  <data name="Page_Life_Flasks" xml:space="preserve">
+    <value>Флаконы жизни</value>
+  </data>
+  <data name="Page_Mana_Flasks" xml:space="preserve">
+    <value>Флаконы маны</value>
+  </data>
+  <data name="Page_Charms" xml:space="preserve">
+    <value>Обереги</value>
+  </data>
+  <data name="NoSuitableModsSim" xml:space="preserve">
+    <value>подходящих модов нет</value>
+  </data>
+  <data name="SimAdded" xml:space="preserve">
+    <value>добавлен {0}</value>
+  </data>
+  <data name="SimNothingToRemove" xml:space="preserve">
+    <value>убрать нечего</value>
+  </data>
+  <data name="NoModsOfLevel" xml:space="preserve">
+    <value>нет модов уровня {0}+ на ilvl {1}</value>
+  </data>
+  <data name="SimRemoved" xml:space="preserve">
+    <value>убран {0}</value>
+  </data>
+  <data name="SimRerolled" xml:space="preserve">
+    <value>значения модов переброшены</value>
+  </data>
+  <data name="SimCannotFracture" xml:space="preserve">
+    <value>закрепить нельзя</value>
+  </data>
+  <data name="SimFractured" xml:space="preserve">
+    <value>закреплён {0}</value>
+  </data>
+  <data name="SimHasDesecrated" xml:space="preserve">
+    <value>на предмете уже есть мод десекрейта</value>
+  </data>
+  <data name="NoLordMods" xml:space="preserve">
+    <value>нет модов {0} для этого предмета</value>
+  </data>
+  <data name="SimHiddenPrefix" xml:space="preserve">
+    <value>десекрейт: скрытый префикс — выберите мод</value>
+  </data>
+  <data name="SimHiddenSuffix" xml:space="preserve">
+    <value>десекрейт: скрытый суффикс — выберите мод</value>
+  </data>
+  <data name="EssenceWontFit" xml:space="preserve">
+    <value>мод эссенции не встанет: нет места его типа или группа занята</value>
+  </data>
+  <data name="SimEssenceFamilyTaken" xml:space="preserve">
+    <value>группа мода эссенции уже занята</value>
+  </data>
+  <data name="UnrevealedMod" xml:space="preserve">
+    <value>{0}нераскрытый мод</value>
+  </data>
+  <data name="ModCategory_Elemental" xml:space="preserve">
+    <value>все стихии</value>
+  </data>
+  <data name="ModCategory_Fire" xml:space="preserve">
+    <value>огонь</value>
+  </data>
+  <data name="ModCategory_Cold" xml:space="preserve">
+    <value>холод</value>
+  </data>
+  <data name="ModCategory_Lightning" xml:space="preserve">
+    <value>молния</value>
+  </data>
+  <data name="ModCategory_Chaos" xml:space="preserve">
+    <value>хаос</value>
+  </data>
+  <data name="ModCategory_Life" xml:space="preserve">
+    <value>жизнь</value>
+  </data>
+  <data name="ModCategory_Mana" xml:space="preserve">
+    <value>мана</value>
+  </data>
+  <data name="ModCategory_Defences" xml:space="preserve">
+    <value>защита</value>
+  </data>
+  <data name="ModCategory_Attribute" xml:space="preserve">
+    <value>атрибут</value>
+  </data>
+  <data name="ModCategory_Offence" xml:space="preserve">
+    <value>урон</value>
+  </data>
+  <data name="ModCategory_Other" xml:space="preserve">
+    <value>прочее</value>
+  </data>
+  <data name="StepGoal_Target" xml:space="preserve">
+    <value>цель</value>
+  </data>
+  <data name="StepGoal_FixTarget" xml:space="preserve">
+    <value>закрепить цель</value>
+  </data>
+  <data name="StepGoal_RemoveExtra" xml:space="preserve">
+    <value>убрать лишнее</value>
+  </data>
+  <data name="StepGoal_ForChaos" xml:space="preserve">
+    <value>за Chaos</value>
+  </data>
+  <data name="StepGoal_TargetValues" xml:space="preserve">
+    <value>значения целей</value>
+  </data>
+  <data name="StepGoal_MakeRare" xml:space="preserve">
+    <value>сделать редким</value>
+  </data>
+  <data name="NoFreeSlots" xml:space="preserve">
+    <value>нет свободных мест</value>
+  </data>
+  <data name="NoFreePrefix" xml:space="preserve">
+    <value>нет свободного префикса</value>
+  </data>
+  <data name="NoFreeSuffix" xml:space="preserve">
+    <value>нет свободного суффикса</value>
+  </data>
+  <data name="NoSuitableMods" xml:space="preserve">
+    <value>нет подходящих модов</value>
+  </data>
+  <data name="NeedTwoFreeSlots" xml:space="preserve">
+    <value>нужно два свободных места</value>
+  </data>
+  <data name="NothingToRemove" xml:space="preserve">
+    <value>нечего убирать</value>
+  </data>
+  <data name="RemovesOnlyTarget" xml:space="preserve">
+    <value>снимет единственный мод — цель: сначала добавьте моды Exalted — тогда Chaos снимает цель с шансом 1 / число модов</value>
+  </data>
+  <data name="RemovesATarget" xml:space="preserve">
+    <value>снимет одну из целей: других модов нет — сначала добавьте моды Exalted</value>
+  </data>
+  <data name="AlreadyFractured" xml:space="preserve">
+    <value>на предмете уже есть фрактурный мод</value>
+  </data>
+  <data name="NeedFourMods" xml:space="preserve">
+    <value>нужно не меньше 4 модов</value>
+  </data>
+  <data name="EssenceFamilyTaken" xml:space="preserve">
+    <value>группа мода уже занята модом предмета</value>
+  </data>
+  <data name="TakesLordSlot" xml:space="preserve">
+    <value>займёт единственное место десекрейта — оно нужно для цели «{0}» (только десекрейтом лорда)</value>
+  </data>
+  <data name="OnlyLowItemLevel" xml:space="preserve">
+    <value>только для предметов ilvl ≤ 64</value>
+  </data>
+  <data name="SecondDesecration" xml:space="preserve">
+    <value>на предмете уже есть мод десекрейта — второй не добавить</value>
+  </data>
+  <data name="NoFreeSlotOfKind" xml:space="preserve">
+    <value>нет свободного места этого типа</value>
+  </data>
+  <data name="NormalOnlyTargetWarning" xml:space="preserve">
+    <value>цель «только обычным модом» при раскрытии не брать — десекрейтом она не в счёт</value>
+  </data>
+  <data name="StrategyRemovesTargets" xml:space="preserve">
+    <value>снимет и моды-цели, уже стоящие на предмете: стратегия — для первой цели</value>
+  </data>
+  <data name="StrategyLabel" xml:space="preserve">
+    <value>Стратегия: {0}, затем {1} до цели</value>
+  </data>
+  <data name="PrepareFromNormal" xml:space="preserve">
+    <value>Transmutation и Regal, Annulment до одного мода</value>
+  </data>
+  <data name="PrepareFromMagic" xml:space="preserve">
+    <value>Regal, Annulment до одного мода</value>
+  </data>
+  <data name="PrepareFromRare" xml:space="preserve">
+    <value>Annulment до одного мода</value>
+  </data>
+  <data name="MagicHasTwoMods" xml:space="preserve">
+    <value>у магического предмета уже 2 мода</value>
+  </data>
+  <data name="TargetValuesMet" xml:space="preserve">
+    <value>значения целей уже не ниже порогов</value>
+  </data>
+  <data name="ThresholdAboveTier" xml:space="preserve">
+    <value>порог выше максимума тира (или значение фрактурного мода — его Divine не меняет)</value>
+  </data>
+  <data name="FillFourThenFracture" xml:space="preserve">
+    <value>Exalted Orb до 4 модов + {0}</value>
+  </data>
+  <data name="FractureGoal" xml:space="preserve">
+    <value>закрепить цель (шанс {0:0} %): дальше Chaos и Annulment её не снимут; закрепится не цель — без закрепления дальше</value>
+  </data>
+  <data name="FractureGoalRestart" xml:space="preserve">
+    <value>закрепить цель (шанс {0:0} %): дальше Chaos и Annulment её не снимут; закрепится не цель — новая основа и этапы заново (в цене учтено)</value>
+  </data>
+  <data name="DivineGoal" xml:space="preserve">
+    <value>значения целей не ниже порогов</value>
+  </data>
+  <data name="SandboxMissedGoal" xml:space="preserve">
+    <value>песочница не дошла до цели</value>
+  </data>
+  <data name="NoSafeAction" xml:space="preserve">
+    <value>дальше ни одно действие не даёт цель без риска снять уже собранные</value>
+  </data>
+  <data name="NoCurrencyPrices" xml:space="preserve">
+    <value>нет цен poe.ninja на нужную валюту</value>
+  </data>
+  <data name="MakeRareGoal" xml:space="preserve">
+    <value>сделать редким</value>
+  </data>
+  <data name="NoRerunReachedGoal" xml:space="preserve">
+    <value>ни один повторный прогон этого порядка не дошёл до цели</value>
+  </data>
+  <data name="FillThen" xml:space="preserve">
+    <value>Exalted Orb до {0} модов, затем {1}</value>
+  </data>
+  <data name="FarmModMissing" xml:space="preserve">
+    <value>Мода «{0}» нет в данных poe2db — пропущен.</value>
+  </data>
+  <data name="FarmNoSubstring" xml:space="preserve">
+    <value>«{0}» не выделить подстрокой — пропущен.</value>
+  </data>
+  <data name="FarmInexact" xml:space="preserve">
+    <value>«{0}» не выделить точно: «{1}» совпадёт и с {2}.</value>
+  </data>
+  <data name="FarmMinNotExpressible" xml:space="preserve">
+    <value>«{0}»: минимум {1} регексом не выразить — ищется любое значение.</value>
+  </data>
+  <data name="FarmAtLeastNotExpressible" xml:space="preserve">
+    <value>«Не меньше {0}» поиск по тайнику не умеет — регекс ищет любой из нужных модов.</value>
+  </data>
+  <data name="FarmTooLong" xml:space="preserve">
+    <value>Длина {0} больше лимита поиска {1} — уберите часть модов или порогов.</value>
+  </data>
+  <data name="ImportNotRegex" xml:space="preserve">
+    <value>«{0}» — не регекс, оставлен как есть.</value>
+  </data>
+  <data name="ImportNoMatch" xml:space="preserve">
+    <value>«{0}» — не совпал ни с одним модом, оставлен как есть.</value>
+  </data>
+  <data name="ImportOneOfNotExpressible" xml:space="preserve">
+    <value>«{0}» — «один из {1} модов» вместе с другими обязательными пресетом не выразить, оставлен как есть.</value>
+  </data>
+  <data name="WrongTier" xml:space="preserve">
+    <value>тир {0}, нужен {1}</value>
+  </data>
+  <data name="WrongTierRange" xml:space="preserve">
+    <value>тир {0}, нужен {1}–{2}</value>
+  </data>
+  <data name="ThresholdLow" xml:space="preserve">
+    <value>{0} {1:0}% &lt; {2}%</value>
+  </data>
+  <data name="ValueLow" xml:space="preserve">
+    <value>мало: {0}: {1:0.##} &lt; {2}</value>
+  </data>
+  <data name="AvoidedMod" xml:space="preserve">
+    <value>запрещённый мод</value>
+  </data>
+  <data name="AvoidedMods" xml:space="preserve">
+    <value>запрещённых модов: {0}</value>
+  </data>
+  <data name="Unidentified" xml:space="preserve">
+    <value>не опознан — моды неизвестны</value>
+  </data>
+  <data name="NoWantedMods" xml:space="preserve">
+    <value>нет нужных модов</value>
+  </data>
+  <data name="WantedModsCount" xml:space="preserve">
+    <value>нужных модов {0} из {1}</value>
+  </data>
+  <data name="Waystones" xml:space="preserve">
+    <value>Путевые камни</value>
+  </data>
+  <data name="WaystonesOfTiers" xml:space="preserve">
+    <value>Путевые камни T{0}–{1}</value>
+  </data>
+  <data name="Tablet" xml:space="preserve">
+    <value>Скрижаль {0}</value>
+  </data>
+  <data name="AnyTablet" xml:space="preserve">
+    <value>Скрижаль (любая)</value>
+  </data>
+  <data name="RareNoPrice" xml:space="preserve">
+    <value>редкий — без цены</value>
+  </data>
+  <data name="NoPrice" xml:space="preserve">
+    <value>без цены</value>
+  </data>
+  <data name="CutGemHint" xml:space="preserve">
+    <value>камень — цена по уровню/тиру: Ctrl+Alt+C</value>
+  </data>
+  <data name="LinkedPrice" xml:space="preserve">
+    <value>{0}L: {1}</value>
+  </data>
+  <data name="UnidentifiedUnique" xml:space="preserve">
+    <value>{0} (неопознан)</value>
+  </data>
+  <data name="UniquesOnBase" xml:space="preserve">
+    <value>{0} уник.: {1}</value>
+  </data>
+  <data name="GemVariantHint" xml:space="preserve">
+    <value>уровень/качество — Ctrl+Alt+C</value>
+  </data>
+  <data name="QualityMismatch" xml:space="preserve">
+    <value>качество не совпало</value>
+  </data>
+  <data name="NearestVariant" xml:space="preserve">
+    <value>ближайший вариант {0}</value>
+  </data>
+  <data name="NoUncutGems" xml:space="preserve">
+    <value>{0}: неогранённых камней нет на poe.ninja</value>
+  </data>
+  <data name="AsUncut" xml:space="preserve">
+    <value>как Uncut {0} Gem {1}</value>
+  </data>
+  <data name="AsUncutNearest" xml:space="preserve">
+    <value>как Uncut {0} Gem {1} — ближайший к {2}</value>
+  </data>
+  <data name="PerUnit" xml:space="preserve">
+    <value>{0} за шт.</value>
+  </data>
+  <data name="Price_PriceLine" xml:space="preserve">
+    <value>{0}: {1}{2}{3}</value>
+  </data>
+  <data name="Price_RangeLine" xml:space="preserve">
+    <value>{0}: {1}–{2}, обычно {3}{4}{5}</value>
+  </data>
+  <data name="Price_NotInDictionary" xml:space="preserve">
+    <value>«{0}» — нет в словаре</value>
+  </data>
+  <data name="Price_RangeDetail" xml:space="preserve">
+    <value>{0}, обычно {1}{2}</value>
+  </data>
+  <data name="Price_NotOnNinja" xml:space="preserve">
+    <value>«{0}» — нет на poe.ninja</value>
+  </data>
+  <data name="Price_NoteSuffix" xml:space="preserve">
+    <value> ({0})</value>
+  </data>
+  <data name="Price_LowDataMark" xml:space="preserve">
+    <value> [мало данных]</value>
+  </data>
+  <data name="Price_TrendMark" xml:space="preserve">
+    <value> [{0} {1:0}%]</value>
+  </data>
+  <data name="NinjaCategory_Currency" xml:space="preserve">
+    <value>Валюта</value>
+  </data>
+  <data name="NinjaCategory_Fragment" xml:space="preserve">
+    <value>Фрагменты</value>
+  </data>
+  <data name="NinjaCategory_Essence" xml:space="preserve">
+    <value>Эссенции</value>
+  </data>
+  <data name="NinjaCategory_Oil" xml:space="preserve">
+    <value>Масла</value>
+  </data>
+  <data name="NinjaCategory_DivinationCard" xml:space="preserve">
+    <value>Гадальные карты</value>
+  </data>
+  <data name="NinjaCategory_Fossil" xml:space="preserve">
+    <value>Ископаемые</value>
+  </data>
+  <data name="NinjaCategory_Resonator" xml:space="preserve">
+    <value>Резонаторы</value>
+  </data>
+  <data name="NinjaCategory_DeliriumOrb" xml:space="preserve">
+    <value>Сферы делириума</value>
+  </data>
+  <data name="NinjaCategory_Omen" xml:space="preserve">
+    <value>Знамения</value>
+  </data>
+  <data name="NinjaCategory_Tattoo" xml:space="preserve">
+    <value>Татуировки</value>
+  </data>
+  <data name="NinjaCategory_Artifact" xml:space="preserve">
+    <value>Артефакты</value>
+  </data>
+  <data name="NinjaCategory_Runegraft" xml:space="preserve">
+    <value>Рунические прививки</value>
+  </data>
+  <data name="NinjaCategory_AllflameEmber" xml:space="preserve">
+    <value>Угли Всепламени</value>
+  </data>
+  <data name="NinjaCategory_UniqueWeapon" xml:space="preserve">
+    <value>Уникальное оружие</value>
+  </data>
+  <data name="NinjaCategory_UniqueArmour" xml:space="preserve">
+    <value>Уникальная броня</value>
+  </data>
+  <data name="NinjaCategory_UniqueAccessory" xml:space="preserve">
+    <value>Уникальная бижутерия</value>
+  </data>
+  <data name="NinjaCategory_UniqueFlask" xml:space="preserve">
+    <value>Уникальные флаконы</value>
+  </data>
+  <data name="NinjaCategory_UniqueJewel" xml:space="preserve">
+    <value>Уникальные самоцветы</value>
+  </data>
+  <data name="NinjaCategory_UniqueRelic" xml:space="preserve">
+    <value>Реликвии</value>
+  </data>
+  <data name="NinjaCategory_UniqueTincture" xml:space="preserve">
+    <value>Уникальные настойки</value>
+  </data>
+  <data name="NinjaCategory_UniqueMap" xml:space="preserve">
+    <value>Уникальные карты</value>
+  </data>
+  <data name="NinjaCategory_SkillGem" xml:space="preserve">
+    <value>Камни</value>
+  </data>
+  <data name="NinjaCategory_Fragments" xml:space="preserve">
+    <value>Фрагменты</value>
+  </data>
+  <data name="NinjaCategory_Abyss" xml:space="preserve">
+    <value>Кости Бездны</value>
+  </data>
+  <data name="NinjaCategory_UncutGems" xml:space="preserve">
+    <value>Неогранённые камни</value>
+  </data>
+  <data name="NinjaCategory_LineageSupportGems" xml:space="preserve">
+    <value>Камни линии</value>
+  </data>
+  <data name="NinjaCategory_Essences" xml:space="preserve">
+    <value>Эссенции</value>
+  </data>
+  <data name="NinjaCategory_SoulCores" xml:space="preserve">
+    <value>Ядра душ</value>
+  </data>
+  <data name="NinjaCategory_Idols" xml:space="preserve">
+    <value>Идолы</value>
+  </data>
+  <data name="NinjaCategory_Runes" xml:space="preserve">
+    <value>Руны</value>
+  </data>
+  <data name="NinjaCategory_Ritual" xml:space="preserve">
+    <value>Знамения</value>
+  </data>
+  <data name="NinjaCategory_Expedition" xml:space="preserve">
+    <value>Экспедиция</value>
+  </data>
+  <data name="NinjaCategory_Delirium" xml:space="preserve">
+    <value>Жидкие эмоции</value>
+  </data>
+  <data name="NinjaCategory_Breach" xml:space="preserve">
+    <value>Катализаторы</value>
+  </data>
+  <data name="NinjaCategory_Verisium" xml:space="preserve">
+    <value>Верисий</value>
+  </data>
+  <data name="NinjaCategory_UniqueWeapons" xml:space="preserve">
+    <value>Уникальное оружие</value>
+  </data>
+  <data name="NinjaCategory_UniqueArmours" xml:space="preserve">
+    <value>Уникальная броня</value>
+  </data>
+  <data name="NinjaCategory_UniqueAccessories" xml:space="preserve">
+    <value>Уникальная бижутерия</value>
+  </data>
+  <data name="NinjaCategory_UniqueFlasks" xml:space="preserve">
+    <value>Уникальные флаконы</value>
+  </data>
+  <data name="NinjaCategory_UniqueCharms" xml:space="preserve">
+    <value>Уникальные обереги</value>
+  </data>
+  <data name="NinjaCategory_UniqueJewels" xml:space="preserve">
+    <value>Уникальные самоцветы</value>
+  </data>
+  <data name="NinjaCategory_UniqueSanctumRelics" xml:space="preserve">
+    <value>Реликвии</value>
+  </data>
+  <data name="NinjaCategory_UniqueTablets" xml:space="preserve">
+    <value>Уникальные скрижали</value>
+  </data>
+  <data name="TradeRateLimited" xml:space="preserve">
+    <value>лимит трейда, ещё {0:0} с</value>
+  </data>
+  <data name="TradeFailed" xml:space="preserve">
+    <value>трейд: {0} {1}</value>
+  </data>
+  <data name="TradeRawTerms" xml:space="preserve">
+    <value>Нераспознанные термы регекса на трейд не переносятся: {0}.</value>
+  </data>
+  <data name="TradeModMissing" xml:space="preserve">
+    <value>Мода «{0}» больше нет в списке poe2db — пропущен.</value>
+  </data>
+  <data name="TradeNotSearchable" xml:space="preserve">
+    <value>«{0}» на трейде не ищется — пропущен.</value>
+  </data>
+  <data name="TradeAmbiguous" xml:space="preserve">
+    <value>«{0}» на трейде не отличить от похожего мода — найдутся оба.</value>
+  </data>
+  <data name="TradeFirstNumber" xml:space="preserve">
+    <value>«{0}»: у мода несколько чисел — минимум {1} на трейде относится к первому в стате.</value>
+  </data>
+  <data name="SandboxJewelBase" xml:space="preserve">
+    <value>Песочница {0}</value>
+  </data>
+</root>

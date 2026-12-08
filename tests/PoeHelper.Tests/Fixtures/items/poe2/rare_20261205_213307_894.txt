@@ -1,0 +1,22 @@
+Item Class: Waystones
+Rarity: Rare
+Rugged Charge
+Waystone (Tier 1)
+--------
+Revives Available: 2 (augmented)
+Item Rarity: +25% (augmented)
+Monster Rarity: +43% (augmented)
+Waystone Drop Chance: +60% (augmented)
+--------
+Item Level: 62
+--------
+{ Prefix Modifier "Painful" (Tier: 1) }
+9(5-9)% increased Monster Damage
+{ Suffix Modifier "of Buffering" (Tier: 1) }
+Monsters gain 17(12-25)% of maximum Life as Extra maximum Energy Shield
+{ Suffix Modifier "of Obstruction" (Tier: 1) }
+Monsters take 15(15-19)% reduced Extra Damage from Critical Hits
+{ Suffix Modifier "of Sleet" (Tier: 1) }
+Area has patches of Chilled Ground
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.

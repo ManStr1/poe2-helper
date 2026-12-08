@@ -1,0 +1,107 @@
+<Window x:Class="PoeHelper.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:res="clr-namespace:PoeHelper.App"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:views="clr-namespace:PoeHelper.App.Views"
+        Title="PoE Helper" Icon="Assets/app.ico" Width="1000" SizeToContent="Height" MinWidth="760" MinHeight="500"
+        Style="{StaticResource MaterialDesignWindow}">
+    <DockPanel x:Name="Root" LayoutTransform="{DynamicResource UiScaleTransform}">
+        <materialDesign:ColorZone DockPanel.Dock="Top" Mode="Standard" Padding="20,12" materialDesign:ElevationAssist.Elevation="Dp2">
+            <DockPanel>
+                <ComboBox DockPanel.Dock="Right" Width="86" Margin="16,0,0,0" VerticalAlignment="Center"
+                          materialDesign:HintAssist.Hint="{x:Static res:Strings.Main_Scale}" ItemsSource="{Binding UiScaleLabels}" SelectedIndex="{Binding UiScaleIndex}"
+                          ToolTip="{x:Static res:Strings.Main_ScaleTip}"/>
+                <materialDesign:Chip DockPanel.Dock="Right" IsHitTestVisible="False" Margin="0">
+                    <materialDesign:Chip.Icon>
+                        <materialDesign:PackIcon Kind="GamepadVariantOutline"/>
+                    </materialDesign:Chip.Icon>
+                    <TextBlock Text="{Binding Status.Game}"/>
+                </materialDesign:Chip>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Image Source="Assets/app.png" Width="32" Height="32" VerticalAlignment="Center"
+                           RenderOptions.BitmapScalingMode="HighQuality"/>
+                    <TextBlock Text="PoE Helper" Margin="10,0,0,0" VerticalAlignment="Center"
+                               Style="{StaticResource MaterialDesignTitleLargeTextBlock}"/>
+                </StackPanel>
+            </DockPanel>
+        </materialDesign:ColorZone>
+
+        <TabControl x:Name="Tabs" Style="{StaticResource MaterialDesignNavigationRailTabControl}" TabStripPlacement="Left"
+                    materialDesign:NavigationRailAssist.ShowSelectionBackground="True"
+                    materialDesign:ColorZoneAssist.Mode="Standard">
+            <TabControl.ItemContainerStyle>
+                <Style TargetType="TabItem" BasedOn="{StaticResource MaterialDesignNavigationRailTabItem}">
+                    <Setter Property="Width" Value="96"/>
+                    <Setter Property="Height" Value="72"/>
+                    <Setter Property="Margin" Value="8,4"/>
+                    <Setter Property="materialDesign:NavigationRailAssist.SelectionCornerRadius" Value="12"/>
+                    <Setter Property="Padding" Value="0"/>
+                    <Setter Property="Background" Value="Transparent"/>
+                    <!-- Stretch, not Center: the same property aligns the tab content; the header centres its own StackPanel -->
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                </Style>
+            </TabControl.ItemContainerStyle>
+
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Home" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabHome}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:HomeView DataContext="{Binding Home}"/>
+            </TabItem>
+
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="FormatListBulleted" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabPrices}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:CatalogView DataContext="{Binding Catalog}"/>
+            </TabItem>
+
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Anvil" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabCraft}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:CraftView DataContext="{Binding Craft}"/>
+            </TabItem>
+
+            <TabItem x:Name="FarmTab">
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="MapSearchOutline" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabFarm}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:FarmView DataContext="{Binding Farm}"/>
+            </TabItem>
+
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="TooltipTextOutline" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabPlate}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:PlateView DataContext="{Binding Plate}"/>
+            </TabItem>
+
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel HorizontalAlignment="Center">
+                        <materialDesign:PackIcon Kind="ChartLine" Width="24" Height="24" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Main_TabDebug}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <views:DebugView DataContext="{Binding Debug}"/>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

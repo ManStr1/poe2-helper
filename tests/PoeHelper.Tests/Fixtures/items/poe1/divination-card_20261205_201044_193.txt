@@ -1,0 +1,12 @@
+Item Class: Divination Cards
+Rarity: Divination Card
+A Fate Worse Than Death
+--------
+Stack Size: 4/4
+--------
+Cortex
+Corrupted
+--------
+"It was as though my very thoughts were breaking... fracturing into tiny motes to be lost on the wind."
+--------
+Shift click to unstack.

@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{2924D64A-1172-465A-A6BC-C1DB9F5BDD30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.Collector", "tools\PoeHelper.Collector\PoeHelper.Collector.csproj", "{25F8E68F-1AF9-432A-8AF5-D029F31E50E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1ECA1B41-3E18-4BBE-A527-C7DD21D0BA39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.App", "src\PoeHelper.App\PoeHelper.App.csproj", "{917EE5A4-FD3E-408A-93FC-532E15E2A8BD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{3675F9B8-F88B-49AE-AECD-8D20D2BDEA8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.Tests", "tests\PoeHelper.Tests\PoeHelper.Tests.csproj", "{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.Domain", "src\PoeHelper.Domain\PoeHelper.Domain.csproj", "{69E5082D-18D6-4565-9E98-C6EB5F734B2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.Infrastructure", "src\PoeHelper.Infrastructure\PoeHelper.Infrastructure.csproj", "{9C9915DB-535A-4D7D-85E5-99739B6A91C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoeHelper.Application", "src\PoeHelper.Application\PoeHelper.Application.csproj", "{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{25F8E68F-1AF9-432A-8AF5-D029F31E50E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25F8E68F-1AF9-432A-8AF5-D029F31E50E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25F8E68F-1AF9-432A-8AF5-D029F31E50E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25F8E68F-1AF9-432A-8AF5-D029F31E50E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{917EE5A4-FD3E-408A-93FC-532E15E2A8BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{917EE5A4-FD3E-408A-93FC-532E15E2A8BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{917EE5A4-FD3E-408A-93FC-532E15E2A8BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{917EE5A4-FD3E-408A-93FC-532E15E2A8BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69E5082D-18D6-4565-9E98-C6EB5F734B2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69E5082D-18D6-4565-9E98-C6EB5F734B2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69E5082D-18D6-4565-9E98-C6EB5F734B2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69E5082D-18D6-4565-9E98-C6EB5F734B2B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C9915DB-535A-4D7D-85E5-99739B6A91C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C9915DB-535A-4D7D-85E5-99739B6A91C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C9915DB-535A-4D7D-85E5-99739B6A91C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C9915DB-535A-4D7D-85E5-99739B6A91C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{25F8E68F-1AF9-432A-8AF5-D029F31E50E5} = {2924D64A-1172-465A-A6BC-C1DB9F5BDD30}
+		{917EE5A4-FD3E-408A-93FC-532E15E2A8BD} = {1ECA1B41-3E18-4BBE-A527-C7DD21D0BA39}
+		{BF5795DE-2D3B-47CA-BF24-5F2D9C5989FD} = {3675F9B8-F88B-49AE-AECD-8D20D2BDEA8B}
+		{69E5082D-18D6-4565-9E98-C6EB5F734B2B} = {1ECA1B41-3E18-4BBE-A527-C7DD21D0BA39}
+		{9C9915DB-535A-4D7D-85E5-99739B6A91C0} = {1ECA1B41-3E18-4BBE-A527-C7DD21D0BA39}
+		{F8F2AEB3-6FF9-4676-93A3-9759CF72D88D} = {1ECA1B41-3E18-4BBE-A527-C7DD21D0BA39}
+	EndGlobalSection
+EndGlobal

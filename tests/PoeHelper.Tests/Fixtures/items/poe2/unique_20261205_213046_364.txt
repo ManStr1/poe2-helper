@@ -1,0 +1,27 @@
+Item Class: One Hand Maces
+Rarity: Unique
+Mjölner
+Torment Club
+--------
+Physical Damage: 187-311 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.67 (augmented)
+--------
+Requires: Level 65, 214 (augmented) Str, 200 (augmented) Int
+--------
+Item Level: 81
+--------
+Grants Skill: Level 18 Thundergod's Wrath
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+326(250-350)% increased Physical Damage
+{ Unique Modifier }
++100 Strength Requirement
+{ Unique Modifier }
++200 Intelligence Requirement
+{ Unique Modifier — Elemental, Lightning, Gem }
++4(2-4) to Level of all Lightning Skills
+{ Unique Modifier — Attack, Speed }
+15(10-20)% increased Attack Speed
+--------
+Look the storm in the eye and you will have its respect.

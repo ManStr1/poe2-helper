@@ -1,0 +1,36 @@
+Item Class: Foci
+Rarity: Rare
+Brood Barrier
+Tasalian Focus
+--------
+Quality: +22% (augmented)
+Energy Shield: 512 (augmented)
+--------
+Requires: Level 80, 103 (augmented) Int
+--------
+Sockets: S S 
+--------
+Item Level: 83
+--------
+{ Corruption Enhancement }
+10(20-10)% reduced Attribute Requirements
+--------
+24% increased Cooldown Recovery Rate (rune)
+--------
+{ Prefix Modifier "Incandescent" (Tier: 1) — Energy Shield }
++89(81-90) to maximum Energy Shield
+{ Prefix Modifier "Heavenly" (Tier: 2) — Mana, Energy Shield }
+33(33-38)% increased Energy Shield
++31(27-32) to maximum Mana
+{ Desecrated Prefix Modifier "Unassailable" (Tier: 1) — Energy Shield }
+100(92-100)% increased Energy Shield
+{ Fractured Suffix Modifier "of Haast" (Tier: 1) — Elemental, Cold, Resistance }
++45(41-45)% to Cold Resistance
+{ Suffix Modifier "of Haast" (Tier: 1) — Elemental, Cold, Resistance }
++44(41-45)% to Cold Resistance
+{ Suffix Modifier "of Haast" (Tier: 1) — Elemental, Cold, Resistance }
++45(41-45)% to Cold Resistance
+--------
+Corrupted
+--------
+Fractured Item

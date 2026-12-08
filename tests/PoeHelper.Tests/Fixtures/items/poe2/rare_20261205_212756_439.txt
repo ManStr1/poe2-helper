@@ -1,0 +1,20 @@
+Item Class: Body Armours
+Rarity: Rare
+Hate Coat
+Quilted Vest
+--------
+Evasion Rating: 68 (augmented)
+--------
+Requires: Level 6, 10 Dex
+--------
+Item Level: 15
+--------
+{ Prefix Modifier "Agile" (Tier: 11) — Evasion }
++11(11-18) to Evasion Rating
+{ Prefix Modifier "Impala's" (Tier: 6) — Evasion }
++4(4-6) to Evasion Rating
+6(6-13)% increased Evasion Rating
+{ Suffix Modifier "of the Whelpling" (Tier: 8) — Elemental, Fire, Resistance }
++9(6-10)% to Fire Resistance
+{ Suffix Modifier "of the Mongoose" (Tier: 8) — Attribute }
++7(5-8) to Dexterity

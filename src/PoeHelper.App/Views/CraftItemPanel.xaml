@@ -1,0 +1,222 @@
+<UserControl x:Class="PoeHelper.App.Views.CraftItemPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:res="clr-namespace:PoeHelper.App"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:fmt="clr-namespace:PoeHelper.App.Formatting"
+             xmlns:controls="clr-namespace:PoeHelper.App.Controls"
+             xmlns:views="clr-namespace:PoeHelper.App.Views"
+             xmlns:vm="clr-namespace:PoeHelper.App.ViewModels.Craft"
+             mc:Ignorable="d" d:DataContext="{d:DesignInstance vm:CraftViewModel}">
+    <UserControl.Resources>
+    <DataTemplate x:Key="CraftModTemplate">
+        <Grid Margin="-6,2,-6,0" Opacity="{Binding Opacity}">
+            <Rectangle RadiusX="6" RadiusY="6" Stroke="#4DFFFFFF" StrokeThickness="1" StrokeDashArray="4 3"
+                       Visibility="{Binding EmptyVisibility}"/>
+            <Border Padding="6,8,6,8" CornerRadius="6" ToolTip="{Binding ToolTip}" Background="{Binding Background}"
+                    BorderThickness="1" BorderBrush="{Binding TargetBrush}" Cursor="{Binding Cursor}"
+                    MouseEnter="OnModEnter" MouseLeave="OnModLeave" MouseLeftButtonUp="OnModClick">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="3"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="36"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Border Background="{Binding CategoryBrush}" CornerRadius="1.5"/>
+                    <Border Grid.Column="2" Background="{Binding ChipFill}" CornerRadius="4" Padding="0,2" Margin="0,1,0,0"
+                            VerticalAlignment="Top" Visibility="{Binding ChipVisibility}">
+                        <TextBlock Text="{Binding ChipText}" Foreground="{Binding ChipForeground}" FontSize="12" FontWeight="SemiBold"
+                                   HorizontalAlignment="Center"/>
+                    </Border>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock fmt:ModText.Lines="{Binding Lines}" fmt:ModText.ValueBrush="{Binding ValueBrush}"
+                                   TextWrapping="Wrap" FontStyle="{Binding FontStyle}" LineHeight="22" LineStackingStrategy="BlockLineHeight"/>
+                        <Grid Height="3" Margin="0,6,0,5" Visibility="{Binding RollVisibility}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="{Binding RollWidth}"/>
+                                <ColumnDefinition Width="{Binding RollRest}"/>
+                            </Grid.ColumnDefinitions>
+                            <Border Grid.ColumnSpan="2" Background="#26FFFFFF" CornerRadius="1.5"/>
+                            <Border Background="{Binding RollBrush}" CornerRadius="1.5"/>
+                        </Grid>
+                        <DockPanel Margin="0,2,0,0" Visibility="{Binding DetailVisibility}">
+                            <Border DockPanel.Dock="Left" Background="{Binding OriginFill}" CornerRadius="8" Padding="7,0,7,1" Margin="0,0,8,0"
+                                    VerticalAlignment="Top" Visibility="{Binding OriginVisibility}">
+                                <TextBlock Text="{Binding OriginLabel}" Foreground="{Binding OriginForeground}" FontSize="12" LineHeight="18"
+                                           LineStackingStrategy="BlockLineHeight"/>
+                            </Border>
+                            <ItemsControl DockPanel.Dock="Left" ItemsSource="{Binding TierDots}" Visibility="{Binding TierDotsVisibility}"
+                                          ToolTip="{Binding TierToolTip}" Background="Transparent" Margin="0,0,8,0" Height="18"
+                                          VerticalAlignment="Top">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel Orientation="Horizontal"/>
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Ellipse Width="{Binding Size}" Height="{Binding Size}" Fill="{Binding Fill}" Margin="0,0,3,0"
+                                                 VerticalAlignment="Center"/>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <TextBlock Text="{Binding Detail}" FontSize="13" TextWrapping="Wrap" LineHeight="19" LineStackingStrategy="BlockLineHeight"
+                                       Foreground="{DynamicResource MaterialDesign.Brush.ForegroundLight}"/>
+                        </DockPanel>
+                    </StackPanel>
+                    <TextBlock Grid.Column="5" Text="★" FontSize="16" Margin="8,0,2,0" VerticalAlignment="Top"
+                               Foreground="{Binding TargetBrush}" Visibility="{Binding TargetVisibility}" ToolTip="{Binding TargetToolTip}"/>
+                </Grid>
+            </Border>
+        </Grid>
+    </DataTemplate>
+    </UserControl.Resources>
+    <materialDesign:Card UniformCornerRadius="12" Padding="16,12">
+        <DockPanel>
+            <DockPanel DockPanel.Dock="Top">
+                <Button x:Name="CraftPasteButton" DockPanel.Dock="Right" Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding PasteCommand}"
+                        ToolTip="{x:Static res:Strings.Craft_PasteTip}">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="ContentPaste" VerticalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Ui_FromClipboardCaps}" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <Button x:Name="CraftSandboxButton" DockPanel.Dock="Right" Style="{StaticResource MaterialDesignFlatButton}"
+                        Command="{Binding Sandbox.ToggleCommand}" Visibility="{Binding Sandbox.ButtonVisibility}" Padding="8,4">
+                    <Button.ToolTip>
+                        <TextBlock MaxWidth="360" TextWrapping="Wrap"
+                                   Text="{x:Static res:Strings.Craft_SandboxTip}"/>
+                    </Button.ToolTip>
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="FlaskOutline" VerticalAlignment="Center"/>
+                        <TextBlock Text="{x:Static res:Strings.Craft_SandboxCaps}" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+                <TextBlock Text="{Binding Sandbox.CardTitle}" Style="{StaticResource CardTitle}" VerticalAlignment="Center" Margin="0"/>
+            </DockPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="0,8,0,0">
+                <StackPanel Margin="0,0,14,0">
+                    <Border Visibility="{Binding Sandbox.PanelVisibility}" Margin="0,0,0,10" Padding="10,6,4,6" CornerRadius="8"
+                            BorderThickness="1" BorderBrush="{DynamicResource MaterialDesign.Brush.Secondary}" Background="#147FB3D5">
+                        <DockPanel>
+                            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Top">
+                                <Button x:Name="CraftSandboxUndo" Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                        Command="{Binding Sandbox.UndoCommand}" IsEnabled="{Binding Sandbox.CanUndo}" ToolTip="{x:Static res:Strings.Craft_UndoTip}">
+                                    <materialDesign:PackIcon Kind="Undo" Width="20" Height="20"/>
+                                </Button>
+                                <Button x:Name="CraftSandboxRestart" Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                        Command="{Binding Sandbox.RestartCommand}" IsEnabled="{Binding Sandbox.CanUndo}" ToolTip="{x:Static res:Strings.Craft_RestartTip}">
+                                    <materialDesign:PackIcon Kind="Restart" Width="20" Height="20"/>
+                                </Button>
+                                <Button Style="{StaticResource MaterialDesignIconButton}" Width="32" Height="32"
+                                        Command="{Binding Sandbox.ExitCommand}" ToolTip="{x:Static res:Strings.Craft_ExitSandboxTip}">
+                                    <materialDesign:PackIcon Kind="Close" Width="20" Height="20"/>
+                                </Button>
+                            </StackPanel>
+                            <TextBlock controls:RichText.Parts="{Binding Sandbox.Summary}" TextWrapping="Wrap" VerticalAlignment="Center" FontSize="13"/>
+                        </DockPanel>
+                    </Border>
+                    <TextBlock Visibility="{Binding Item.HintVisibility}" Style="{StaticResource Muted}" TextWrapping="Wrap"
+                               Text="{x:Static res:Strings.Craft_NoItemHint}"/>
+                    <TextBlock Text="{Binding Item.Title}" Foreground="{Binding Item.TitleBrush}" FontSize="17" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                    <TextBlock Text="{Binding Item.Info}" Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,2,0,0"/>
+                    <TextBlock Text="{Binding Item.Slots}" Visibility="{Binding Item.SlotsVisibility}" Margin="0,8,0,0" Style="{StaticResource Muted}"/>
+                    <Border Visibility="{Binding Sandbox.RevealVisibility}" Margin="0,10,0,0" Padding="10,8" CornerRadius="8"
+                            BorderThickness="1" BorderBrush="#B57EDC" Background="#1EB57EDC">
+                        <StackPanel>
+                            <TextBlock Text="{x:Static res:Strings.Craft_RevealTitle}" FontWeight="SemiBold" Foreground="#CBA6E8"/>
+                            <ItemsControl ItemsSource="{Binding Sandbox.RevealRows}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Style="{StaticResource MaterialDesignOutlinedButton}" Margin="0,6,0,0" Height="NaN"
+                                                Padding="8,4" HorizontalContentAlignment="Left" AutomationProperties.AutomationId="RevealOption"
+                                                Command="{Binding DataContext.Sandbox.RevealCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                CommandParameter="{Binding}">
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Text}" TextWrapping="Wrap" FontWeight="Normal"/>
+                                                <TextBlock Text="{Binding Detail}" FontSize="12" Opacity="0.65" FontWeight="Normal"/>
+                                            </StackPanel>
+                                        </Button>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <Button Content="{x:Static res:Strings.Craft_RevealReroll}" Style="{StaticResource MaterialDesignFlatButton}"
+                                    Margin="0,6,0,0" HorizontalAlignment="Left" AutomationProperties.AutomationId="RevealReroll"
+                                    Visibility="{Binding Sandbox.RerollVisibility}" Command="{Binding Sandbox.RerollCommand}"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource PrefixFrame}" Visibility="{Binding Item.FramesVisibility}">
+                        <StackPanel>
+                            <DockPanel>
+                                <TextBlock Text="{Binding Item.PrefixCount}" DockPanel.Dock="Right" Style="{StaticResource AffixFrameTitle}"
+                                           Foreground="{StaticResource PrefixBrush}"/>
+                                <TextBlock Text="{x:Static res:Strings.Ui_PrefixesCaps}" Style="{StaticResource AffixFrameTitle}" Foreground="{StaticResource PrefixBrush}"/>
+                            </DockPanel>
+                            <ItemsControl ItemsSource="{Binding Item.Prefixes}" ItemTemplate="{StaticResource CraftModTemplate}"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource SuffixFrame}" Visibility="{Binding Item.FramesVisibility}">
+                        <StackPanel>
+                            <DockPanel>
+                                <TextBlock Text="{Binding Item.SuffixCount}" DockPanel.Dock="Right" Style="{StaticResource AffixFrameTitle}"
+                                           Foreground="{StaticResource SuffixBrush}"/>
+                                <TextBlock Text="{x:Static res:Strings.Ui_SuffixesCaps}" Style="{StaticResource AffixFrameTitle}" Foreground="{StaticResource SuffixBrush}"/>
+                            </DockPanel>
+                            <ItemsControl ItemsSource="{Binding Item.Suffixes}" ItemTemplate="{StaticResource CraftModTemplate}"/>
+                        </StackPanel>
+                    </Border>
+                    <StackPanel Visibility="{Binding Sandbox.LogVisibility}" Margin="0,12,0,0">
+                        <TextBlock Text="{x:Static res:Strings.Craft_JournalCaps}" Style="{StaticResource AffixFrameTitle}" Opacity="0.7"/>
+                        <ItemsControl ItemsSource="{Binding Sandbox.Log}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <DockPanel Margin="0,6,0,0">
+                                        <TextBlock DockPanel.Dock="Left" Text="{Binding Number}" Width="26" Opacity="0.6"/>
+                                        <TextBlock DockPanel.Dock="Right" controls:RichText.Parts="{Binding Cost}" FontSize="13" Margin="6,0,0,0"
+                                                   Foreground="{DynamicResource MaterialDesign.Brush.Primary}"/>
+                                        <StackPanel>
+                                            <DockPanel>
+                                                <ItemsControl DockPanel.Dock="Left" ItemsSource="{Binding Icons}" VerticalAlignment="Top" Margin="0,1,0,0">
+                                                    <ItemsControl.ItemsPanel>
+                                                        <ItemsPanelTemplate>
+                                                            <StackPanel Orientation="Horizontal"/>
+                                                        </ItemsPanelTemplate>
+                                                    </ItemsControl.ItemsPanel>
+                                                    <ItemsControl.ItemTemplate>
+                                                        <DataTemplate>
+                                                            <Image Source="{Binding}" Width="20" Height="20" Margin="0,0,3,0"
+                                                                   RenderOptions.BitmapScalingMode="HighQuality"/>
+                                                        </DataTemplate>
+                                                    </ItemsControl.ItemTemplate>
+                                                </ItemsControl>
+                                                <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                                            </DockPanel>
+                                            <TextBlock Text="{Binding Summary}" FontSize="13" Opacity="0.7" TextWrapping="Wrap"
+                                                       Visibility="{Binding SummaryVisibility}"/>
+                                            <ItemsControl ItemsSource="{Binding Changes}">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate>
+                                                        <DockPanel Margin="0,2,0,0">
+                                                            <TextBlock DockPanel.Dock="Left" Text="{Binding Sign}" Width="16" FontWeight="Bold"
+                                                                       FontSize="13" Foreground="{Binding Brush}"/>
+                                                            <TextBlock Text="{Binding Text}" FontSize="13" TextWrapping="Wrap" Foreground="{Binding Brush}"/>
+                                                        </DockPanel>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </StackPanel>
+                                    </DockPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+    </materialDesign:Card>
+</UserControl>

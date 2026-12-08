@@ -1,0 +1,22 @@
+Item Class: Life Flasks
+Rarity: Magic
+Concentrated Eternal Life Flask of Sealing
+--------
+Quality: +14% (augmented)
+Recovers 3818 (augmented) Life over 3 (augmented) Seconds
+Consumes 15 of 45 Charges on use
+Currently has 0 Charges
+--------
+Requirements:
+Level: 65
+--------
+Item Level: 69
+--------
+{ Prefix Modifier "Concentrated" (Tier: 2) }
+61(59-64)% increased Amount Recovered
+33% reduced Recovery rate
+{ Suffix Modifier "of Sealing" (Tier: 4) }
+Grants Immunity to Bleeding for 7(6-8) seconds if used while Bleeding
+Grants Immunity to Corrupted Blood for 7(6-8) seconds if used while affected by Corrupted Blood
+--------
+Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.

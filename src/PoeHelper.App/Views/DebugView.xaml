@@ -1,0 +1,45 @@
+<UserControl x:Class="PoeHelper.App.Views.DebugView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:res="clr-namespace:PoeHelper.App"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:vm="clr-namespace:PoeHelper.App.ViewModels"
+             mc:Ignorable="d" d:DataContext="{d:DesignInstance vm:DebugViewModel}">
+    <DockPanel Margin="20,16,20,16">
+        <materialDesign:Card DockPanel.Dock="Top" Style="{StaticResource PageCard}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="{x:Static res:Strings.Debug_LastFrame}" Style="{StaticResource Label}"/>
+                <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding Status.Timing}" TextWrapping="Wrap" Margin="0,0,0,10"
+                           Style="{StaticResource MaterialDesignBodyMediumTextBlock}"/>
+                <TextBlock Grid.Row="1" Text="{x:Static res:Strings.Debug_Last10Seconds}" Style="{StaticResource Label}" Margin="0,0,16,0"/>
+                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Status.Performance}" TextWrapping="Wrap"
+                           Style="{StaticResource MaterialDesignBodyMediumTextBlock}"/>
+            </Grid>
+        </materialDesign:Card>
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+            <Button DockPanel.Dock="Right" Style="{StaticResource MaterialDesignFlatButton}" Command="{Binding OpenLogsCommand}">
+                <StackPanel Orientation="Horizontal">
+                    <materialDesign:PackIcon Kind="FolderOpenOutline" VerticalAlignment="Center"/>
+                    <TextBlock Text="{x:Static res:Strings.Debug_LogFolderCaps}" Margin="8,0,0,0"/>
+                </StackPanel>
+            </Button>
+            <TextBlock Text="{x:Static res:Strings.Debug_Log}" Style="{StaticResource CardTitle}" Margin="0" VerticalAlignment="Center"/>
+        </DockPanel>
+        <materialDesign:Card UniformCornerRadius="12" Padding="4">
+            <TextBox x:Name="LogBox" Text="{Binding Log, Mode=OneWay}" TextChanged="OnLogChanged" IsReadOnly="True" BorderThickness="0" Background="Transparent"
+                     FontFamily="Consolas" FontSize="13" TextWrapping="Wrap" Padding="8" VerticalContentAlignment="Top"
+                     materialDesign:TextFieldAssist.DecorationVisibility="Hidden"
+                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/>
+        </materialDesign:Card>
+    </DockPanel>
+</UserControl>

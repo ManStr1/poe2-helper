@@ -1,0 +1,27 @@
+Item Class: Skill Gems
+Rarity: Gem
+Contagion
+--------
+Spell, AoE, Duration, Chaos
+Level: 1
+Cost: 5 Mana
+Cast Time: 0.60 sec
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 4
+--------
+Unleashes a vile contagion on enemies, dealing chaos damage over time. If an enemy dies while affected by Contagion, the debuff spreads to other enemies.
+--------
+Deals 3.4 Base Chaos Damage per second
+Base duration is 5.00 seconds
+Modifiers to Spell Damage apply to this Skill's Damage Over Time effect
+Base radius is 1.7 metres
+Spreads when affected Enemy dies
+
+Additional Effects From Quality:
+Base radius is 0.2(0-0.2) metres
+--------
+Experience: 1/841
+--------
+Place into an item socket to gain this skill. Right click to remove from a socket.

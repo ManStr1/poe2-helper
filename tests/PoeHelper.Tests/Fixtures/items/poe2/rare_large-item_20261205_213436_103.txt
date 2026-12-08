@@ -1,0 +1,26 @@
+Item Class: Staves
+Rarity: Rare
+Miracle Mast
+Gelid Staff
+--------
+Requires: Level 63
+--------
+Sockets: S S 
+--------
+Item Level: 79
+--------
++150 to maximum Mana (rune)
+--------
+Grants Skill: Level 17 Freezing Shards
+--------
+{ Prefix Modifier "Blue" (Tier: 1) — Mana }
++323(299-328) to maximum Mana
+{ Prefix Modifier "Incanter's" (Tier: 3) — Damage, Caster }
+188(149-188)% increased Spell Damage
+{ Prefix Modifier "Lich's" (Tier: 1) — Mana, Damage, Caster }
+89(89-98)% increased Spell Damage
++84(83-90) to maximum Mana
+{ Suffix Modifier "of Legend" (Tier: 1) — Life }
+Gain 71(69-84) Life per enemy killed
+{ Suffix Modifier "of the Philosopher" (Tier: 4) — Attribute }
++24(21-24) to Intelligence

@@ -1,0 +1,14 @@
+Item Class: Helmets
+Rarity: Rare
+Warded Helm
+--------
+Armour: 179
+Evasion Rating: 163
+--------
+Requires: 50 (unmet) Str, 50 Dex
+--------
+Item Level: 67
+--------
+Unidentified
+--------
+Note: ~b/o 1 transmute

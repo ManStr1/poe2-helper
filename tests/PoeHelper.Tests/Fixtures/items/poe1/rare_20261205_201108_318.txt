@@ -1,0 +1,38 @@
+Item Class: Boots
+Rarity: Rare
+Damnation Dash
+Hydrascale Boots
+--------
+Quality: +20% (augmented)
+Armour: 242 (augmented)
+Evasion Rating: 242 (augmented)
+--------
+Requirements:
+Level: 60
+Str: 56
+Dex: 56
+--------
+Sockets: R-W-W-W 
+--------
+Item Level: 78
+--------
+{ Searing Exarch Implicit Modifier (Lesser) — Elemental, Lightning, Ailment }
+35(33-35)% chance to Avoid being Shocked
+{ Eater of Worlds Implicit Modifier (Lesser) — Damage, Chaos, Ailment }
+Poisons you inflict deal Damage 5% Faster
+--------
+{ Prefix Modifier "Cheetah's" (Tier: 2) — Speed }
+30% increased Movement Speed
+{ Prefix Modifier "Hero's" (Tier: 2) — Defences, Armour, Evasion }
+82(80-91)% increased Armour and Evasion
+{ Prefix Modifier "Virile" (Tier: 2) — Life }
++103(100-114) to maximum Life
+{ Suffix Modifier "of the Polar Bear" (Tier: 3) — Elemental, Cold, Resistance }
++38(36-41)% to Cold Resistance
+{ Suffix Modifier "of Abjuration" (Tier: 2) }
++12(11-12)% chance to Suppress Spell Damage
+(40% of Damage from Suppressed Hits and Ailments they inflict is prevented)
+{ Suffix Modifier "of the Panther" (Tier: 5) — Attribute }
++31(28-32) to Dexterity
+Searing Exarch Item
+Eater of Worlds Item

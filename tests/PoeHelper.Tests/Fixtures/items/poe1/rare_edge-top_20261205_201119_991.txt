@@ -1,0 +1,36 @@
+Item Class: Helmets
+Rarity: Rare
+Soul Glance
+Grizzly Pelt
+--------
+Quality: +20% (augmented)
+Evasion Rating: 1562 (augmented)
+--------
+Requirements:
+Level: 78
+Dex: 194 (unmet)
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 85
+--------
+{ Searing Exarch Implicit Modifier (Lesser) — Caster, Curse }
+10% increased Flammability Curse Effect
+{ Eater of Worlds Implicit Modifier (Lesser) — Mana }
+7% increased Mana Reservation Efficiency of Skills
+--------
+{ Prefix Modifier "Mirage's" (Tier: 1) — Defences, Evasion }
+93(92-100)% increased Evasion Rating
+{ Prefix Modifier "Dragonfly's" (Tier: 2) — Defences, Evasion }
+35(33-38)% increased Evasion Rating
+15(14-15)% increased Stun and Block Recovery
+{ Prefix Modifier "Virile" (Tier: 3) — Life }
++104(100-114) to maximum Life
+{ Suffix Modifier "of Ephij" (Tier: 1) — Elemental, Lightning, Resistance }
++46(46-48)% to Lightning Resistance
+{ Suffix Modifier "of the Genius" (Tier: 2) — Attribute }
++51(51-55) to Intelligence
+{ Suffix Modifier "of the Phoenix" (Tier: 2) — Life }
+Regenerate 83.4(64.1-96) Life per second
+Searing Exarch Item
+Eater of Worlds Item

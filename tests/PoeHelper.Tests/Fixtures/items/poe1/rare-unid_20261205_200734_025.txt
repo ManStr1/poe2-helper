@@ -1,0 +1,16 @@
+Item Class: Helmets
+Rarity: Rare
+Secutor Helm
+--------
+Armour: 101
+Evasion Rating: 101
+--------
+Requirements:
+Str: 42
+Dex: 42
+--------
+Sockets: W-W 
+--------
+Item Level: 71
+--------
+Unidentified

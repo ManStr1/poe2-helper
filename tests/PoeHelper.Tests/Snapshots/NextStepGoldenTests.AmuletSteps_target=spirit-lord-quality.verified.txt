@@ -1,0 +1,390 @@
+﻿## white: Normal ilvl 82: 
+reached 0 max 2
+Orb of Transmutation [Orb of Transmutation]
+  good 0.01421379923 (цель) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.01421379923 +(47–50) to Spirit
+  outcome 0.0769914125 +(180–189) to maximum Mana
+  outcome 0.05922416346 +(80–89) to maximum Energy Shield
+  outcome 0.05922416346 (29.1–33) Life Regeneration per second
+Greater Orb of Transmutation [Greater Orb of Transmutation]
+  good 0.01144310235 (цель) risk 0 repeatable False approximate False
+  spec: Add min 44 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.01144310235 +(47–50) to Spirit
+  outcome 0.08900190718 +(180–189) to maximum Mana
+  outcome 0.06357279085 +(80–89) to maximum Energy Shield
+  outcome 0.05085823268 +(31–33) to Strength
+Perfect Orb of Transmutation [Perfect Orb of Transmutation]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 70 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.1158301158 +(180–189) to maximum Mana
+  outcome 0.07722007722 +(41–45)% to Fire Resistance
+  outcome 0.07722007722 +(41–45)% to Cold Resistance
+  outcome 0.07722007722 +(41–45)% to Lightning Resistance
+Orb of Alchemy [Orb of Alchemy]
+  good 0.06165716027 (цель) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x4 remove Any rarity Rare lord - essence -/- echo False
+Стратегия: Transmutation и Regal, Annulment до одного мода, затем Chaos Orb до цели [Orb of Transmutation, Regal Orb, Orb of Annulment, Chaos Orb]
+  good 0.01421379923 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.01421379923 +(47–50) to Spirit
+  outcome 0.0769914125 +(180–189) to maximum Mana
+  outcome 0.05922416346 +(80–89) to maximum Energy Shield
+  outcome 0.05922416346 (29.1–33) Life Regeneration per second
+  plan: [1 Orb of Transmutation, 1 Regal Orb, 1 Orb of Annulment, 70.35416667 Chaos Orb]
+Стратегия: Transmutation и Regal, Annulment до одного мода, затем Greater Chaos Orb до цели [Orb of Transmutation, Regal Orb, Orb of Annulment, Greater Chaos Orb]
+  good 0.01008403361 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.01008403361 +(47–50) to Spirit
+  outcome 0.08963585434 +(180–189) to maximum Mana
+  outcome 0.05602240896 +(41–45)% to Fire Resistance
+  outcome 0.05602240896 +(41–45)% to Cold Resistance
+  plan: [1 Orb of Transmutation, 1 Regal Orb, 1 Orb of Annulment, 99.16666667 Greater Chaos Orb]
+Стратегия: Transmutation и Regal, Annulment до одного мода, затем Perfect Chaos Orb до цели [Orb of Transmutation, Regal Orb, Orb of Annulment, Perfect Chaos Orb]
+  good 0.006633499171 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Magic lord - essence -/- echo False
+  outcome 0.006633499171 +(47–50) to Spirit
+  outcome 0.09950248756 +(180–189) to maximum Mana
+  outcome 0.06633499171 +(41–45)% to Cold Resistance
+  outcome 0.06633499171 +(80–89) to maximum Energy Shield
+  plan: [1 Orb of Transmutation, 1 Regal Orb, 1 Orb of Annulment, 150.75 Perfect Chaos Orb]
+## magic: Magic ilvl 82: Normal T4 +9(9-11)% to all Elemental Resistances | Normal T4 +140(125-149) to maximum Mana
+reached 0 max 2
+Orb of Augmentation [Orb of Augmentation]
+  good 0 (цель) risk 0 repeatable False approximate False
+  unavailable: у магического предмета уже 2 мода
+  spec: null
+Greater Orb of Augmentation [Greater Orb of Augmentation]
+  good 0 (цель) risk 0 repeatable False approximate False
+  unavailable: у магического предмета уже 2 мода
+  spec: null
+Perfect Orb of Augmentation [Perfect Orb of Augmentation]
+  good 0 (цель) risk 0 repeatable False approximate False
+  unavailable: у магического предмета уже 2 мода
+  spec: null
+Regal Orb [Regal Orb]
+  good 0.01588877855 (цель) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.01588877855 +(47–50) to Spirit
+  outcome 0.06620324396 +(80–89) to maximum Energy Shield
+  outcome 0.06620324396 (29.1–33) Life Regeneration per second
+  outcome 0.05958291956 +(120–149) to maximum Life
+Greater Regal Orb [Greater Regal Orb]
+  good 0.01153106983 (цель) risk 0 repeatable False approximate False
+  spec: Add min 35 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.01153106983 +(47–50) to Spirit
+  outcome 0.06406149904 +(41–45)% to Fire Resistance
+  outcome 0.06406149904 +(41–45)% to Cold Resistance
+  outcome 0.06406149904 +(41–45)% to Lightning Resistance
+Perfect Regal Orb [Perfect Regal Orb]
+  good 0.007707129094 (цель) risk 0 repeatable False approximate False
+  spec: Add min 50 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.007707129094 +(47–50) to Spirit
+  outcome 0.07707129094 +(41–45)% to Cold Resistance
+  outcome 0.07707129094 +(80–89) to maximum Energy Shield
+  outcome 0.06165703276 +(23–24) to all Attributes
+Стратегия: Regal, Annulment до одного мода, затем Chaos Orb до цели [Regal Orb, Orb of Annulment, Chaos Orb]
+  good 0.01421379923 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.01421379923 +(47–50) to Spirit
+  outcome 0.0769914125 +(180–189) to maximum Mana
+  outcome 0.05922416346 +(80–89) to maximum Energy Shield
+  outcome 0.05922416346 (29.1–33) Life Regeneration per second
+  plan: [1 Regal Orb, 2 Orb of Annulment, 70.35416667 Chaos Orb]
+Стратегия: Regal, Annulment до одного мода, затем Greater Chaos Orb до цели [Regal Orb, Orb of Annulment, Greater Chaos Orb]
+  good 0.01008403361 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.01008403361 +(47–50) to Spirit
+  outcome 0.08963585434 +(180–189) to maximum Mana
+  outcome 0.05602240896 +(41–45)% to Fire Resistance
+  outcome 0.05602240896 +(41–45)% to Cold Resistance
+  plan: [1 Regal Orb, 2 Orb of Annulment, 99.16666667 Greater Chaos Orb]
+Стратегия: Regal, Annulment до одного мода, затем Perfect Chaos Orb до цели [Regal Orb, Orb of Annulment, Perfect Chaos Orb]
+  good 0.006633499171 (за Chaos) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity Rare lord - essence -/- echo False
+  outcome 0.006633499171 +(47–50) to Spirit
+  outcome 0.09950248756 +(180–189) to maximum Mana
+  outcome 0.06633499171 +(41–45)% to Cold Resistance
+  outcome 0.06633499171 +(80–89) to maximum Energy Shield
+  plan: [1 Regal Orb, 2 Orb of Annulment, 150.75 Perfect Chaos Orb]
+## rare: Rare ilvl 82: Normal T7 +89(80-89) to maximum Mana | Normal T2 +30(28-30) to Intelligence | Normal T1 45(45-50)% increased Evasion Rating | Normal T4 14(13-17)% increased Spell Damage
+reached 0 max 2
+Exalted Orb [Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.1128031585 (29.1–33) Life Regeneration per second
+  outcome 0.09024252679 +(31–33) to Strength
+  outcome 0.09024252679 +(31–33) to Dexterity
+  outcome 0.09024252679 +(41–45)% to Fire Resistance
+  loop Orb of Annulment: [49.79109018 Exalted Orb, 48.79109018 Orb of Annulment] risk 0
+Greater Exalted Orb [Greater Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 35 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.1055966209 +(41–45)% to Fire Resistance
+  outcome 0.1055966209 +(41–45)% to Cold Resistance
+  outcome 0.1055966209 +(41–45)% to Lightning Resistance
+  outcome 0.1055966209 (29.1–33) Life Regeneration per second
+  loop Orb of Annulment: [66.63327658 Greater Exalted Orb, 65.63327658 Orb of Annulment] risk 0
+Perfect Exalted Orb [Perfect Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 50 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.126984127 +(41–45)% to Cold Resistance
+  outcome 0.1015873016 +(23–24) to all Attributes
+  outcome 0.09523809524 +(31–33) to Strength
+  outcome 0.09523809524 +(31–33) to Dexterity
+  loop Orb of Annulment: [97.95179181 Perfect Exalted Orb, 96.95179181 Orb of Annulment] risk 0
+Chaos Orb [Chaos Orb]
+  good 0.0125478382 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.0125478382 +(47–50) to Spirit
+  outcome 0.07814918787 (29.1–33) Life Regeneration per second
+  outcome 0.0625193503 +(31–33) to Strength
+  outcome 0.0625193503 +(31–33) to Dexterity
+Greater Chaos Orb [Greater Chaos Orb]
+  good 0.008977374746 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 35 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.008977374746 +(47–50) to Spirit
+  outcome 0.07421705001 +(41–45)% to Fire Resistance
+  outcome 0.07421705001 +(41–45)% to Cold Resistance
+  outcome 0.07421705001 +(41–45)% to Lightning Resistance
+Perfect Chaos Orb [Perfect Chaos Orb]
+  good 0.00601083683 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 50 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.00601083683 +(47–50) to Spirit
+  outcome 0.08909387554 +(41–45)% to Cold Resistance
+  outcome 0.07127510044 +(23–24) to all Attributes
+  outcome 0.06682040666 +(31–33) to Strength
+Chaos Orb + Whittling [Chaos Orb, Omen of Whittling]
+  good 0.01703940362 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Lowest rarity - lord - essence -/- echo False
+  outcome 0.01703940362 +(47–50) to Spirit
+  outcome 0.07099751509 +(80–89) to maximum Energy Shield
+  outcome 0.07099751509 (29.1–33) Life Regeneration per second
+  outcome 0.06389776358 +(120–149) to maximum Life
+Chaos Orb + Sinistral Erasure [Chaos Orb, Omen of Sinistral Erasure]
+  good 0.01673045093 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Prefix rarity - lord - essence -/- echo False
+  outcome 0.01673045093 +(47–50) to Spirit
+  outcome 0.06971021222 +(80–89) to maximum Energy Shield
+  outcome 0.06971021222 (29.1–33) Life Regeneration per second
+  outcome 0.062739191 +(120–149) to maximum Life
+Chaos Orb + Dextral Erasure [Chaos Orb, Omen of Dextral Erasure]
+  good 0 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Suffix rarity - lord - essence -/- echo False
+  outcome 0.1034661148 (29.1–33) Life Regeneration per second
+  outcome 0.08277289188 +(31–33) to Strength
+  outcome 0.08277289188 +(31–33) to Dexterity
+  outcome 0.08277289188 +(31–33) to Intelligence
+Orb of Annulment [Orb of Annulment]
+  good 1 (убрать лишнее) risk 0 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+Fracturing Orb [Fracturing Orb]
+  good 0 (закрепить цель) risk 0 repeatable False approximate False
+  spec: Fracture min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+Gnawed Collarbone [Gnawed Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  unavailable: только для предметов ilvl ≤ 64
+  spec: null
+Preserved Collarbone [Preserved Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  warning: займёт единственное место десекрейта — оно нужно для цели «+(3–5)% to Quality of all Skills» (только десекрейтом лорда)
+  spec: Desecrate min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.1128031585 (29.1–33) Life Regeneration per second
+  outcome 0.09024252679 +(31–33) to Strength
+  outcome 0.09024252679 +(31–33) to Dexterity
+  outcome 0.09024252679 +(41–45)% to Fire Resistance
+  loops: none computable
+Preserved Collarbone + Omen of the Blackblooded [Preserved Collarbone, Omen of the Blackblooded]
+  good 0.4285714286 (цель) risk 0 repeatable False approximate True
+  spec: Desecrate min 0 only - x1 remove Any rarity - lord Kurgal essence -/- echo False
+  outcome 0.4285714286 +(3–5)% to Quality of all Skills
+  outcome 0.4285714286 (10–15)% increased Exposure Effect
+  outcome 0.4285714286 (8–12)% increased Cooldown Recovery Rate
+  outcome 0.4285714286 Recover (2–3)% of maximum Mana on Kill
+  loop Orb of Annulment + Omen of Light: [2.333333333 Preserved Collarbone, 2.333333333 Omen of the Blackblooded, 1.333333333 Orb of Annulment, 1.333333333 Omen of Light] risk 0
+Ancient Collarbone [Ancient Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  warning: займёт единственное место десекрейта — оно нужно для цели «+(3–5)% to Quality of all Skills» (только десекрейтом лорда)
+  spec: Desecrate min 40 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.092272203 +(31–33) to Strength
+  outcome 0.092272203 +(31–33) to Dexterity
+  outcome 0.092272203 +(23–24) to all Attributes
+  outcome 0.092272203 +(41–45)% to Fire Resistance
+  loops: none computable
+Ancient Collarbone + Omen of the Blackblooded [Ancient Collarbone, Omen of the Blackblooded]
+  good 0.4285714286 (цель) risk 0 repeatable False approximate True
+  spec: Desecrate min 40 only - x1 remove Any rarity - lord Kurgal essence -/- echo False
+  outcome 0.4285714286 +(3–5)% to Quality of all Skills
+  outcome 0.4285714286 (10–15)% increased Exposure Effect
+  outcome 0.4285714286 (8–12)% increased Cooldown Recovery Rate
+  outcome 0.4285714286 Recover (2–3)% of maximum Mana on Kill
+  loop Orb of Annulment + Omen of Light: [2.333333333 Ancient Collarbone, 2.333333333 Omen of the Blackblooded, 1.333333333 Orb of Annulment, 1.333333333 Omen of Light] risk 0
+Стратегия: Annulment до одного мода, затем Chaos Orb до цели [Orb of Annulment, Chaos Orb]
+  good 0.01421379923 (за Chaos) risk 0 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.01421379923 +(47–50) to Spirit
+  outcome 0.0769914125 +(180–189) to maximum Mana
+  outcome 0.05922416346 +(80–89) to maximum Energy Shield
+  outcome 0.05922416346 (29.1–33) Life Regeneration per second
+  plan: [3 Orb of Annulment, 70.35416667 Chaos Orb]
+Стратегия: Annulment до одного мода, затем Greater Chaos Orb до цели [Orb of Annulment, Greater Chaos Orb]
+  good 0.01008403361 (за Chaos) risk 0 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.01008403361 +(47–50) to Spirit
+  outcome 0.08963585434 +(180–189) to maximum Mana
+  outcome 0.05602240896 +(41–45)% to Fire Resistance
+  outcome 0.05602240896 +(41–45)% to Cold Resistance
+  plan: [3 Orb of Annulment, 99.16666667 Greater Chaos Orb]
+Стратегия: Annulment до одного мода, затем Perfect Chaos Orb до цели [Orb of Annulment, Perfect Chaos Orb]
+  good 0.006633499171 (за Chaos) risk 0 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.006633499171 +(47–50) to Spirit
+  outcome 0.09950248756 +(180–189) to maximum Mana
+  outcome 0.06633499171 +(41–45)% to Cold Resistance
+  outcome 0.06633499171 +(80–89) to maximum Energy Shield
+  plan: [3 Orb of Annulment, 150.75 Perfect Chaos Orb]
+## rare with spirit: Rare ilvl 82: Normal T3 +38(38-42) to Spirit | Normal T3 +27(25-27) to Strength | Normal T5 +6(6-8)% to all Elemental Resistances | Normal T12 +24(15-24) to maximum Mana
+reached 1 max 2
+Exalted Orb [Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.07109847138 +(80–89) to maximum Energy Shield
+  outcome 0.07109847138 (29.1–33) Life Regeneration per second
+  outcome 0.06398862424 +(120–149) to maximum Life
+  outcome 0.05687877711 +(31–33) to Dexterity
+  loops: none computable
+Greater Exalted Orb [Greater Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 35 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.06835269993 +(41–45)% to Fire Resistance
+  outcome 0.06835269993 +(41–45)% to Cold Resistance
+  outcome 0.06835269993 +(41–45)% to Lightning Resistance
+  outcome 0.06835269993 +(80–89) to maximum Energy Shield
+  loops: none computable
+Perfect Exalted Orb [Perfect Exalted Orb]
+  good 0 (цель) risk 0 repeatable False approximate False
+  spec: Add min 50 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.0824742268 +(41–45)% to Cold Resistance
+  outcome 0.0824742268 +(80–89) to maximum Energy Shield
+  outcome 0.06597938144 +(23–24) to all Attributes
+  outcome 0.0618556701 +(31–33) to Dexterity
+  loops: none computable
+Chaos Orb [Chaos Orb]
+  good 0 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.004194337644 +(47–50) to Spirit
+  outcome 0.0677532181 +(80–89) to maximum Energy Shield
+  outcome 0.0677532181 (29.1–33) Life Regeneration per second
+  outcome 0.06097789629 +(120–149) to maximum Life
+Greater Chaos Orb [Greater Chaos Orb]
+  good 0 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 35 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.003038487508 +(47–50) to Spirit
+  outcome 0.06485823447 +(41–45)% to Fire Resistance
+  outcome 0.06485823447 +(41–45)% to Cold Resistance
+  outcome 0.06485823447 +(41–45)% to Lightning Resistance
+Perfect Chaos Orb [Perfect Chaos Orb]
+  good 0 (цель) risk 0.25 repeatable True approximate False
+  spec: Chaos min 50 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.002044989775 +(47–50) to Spirit
+  outcome 0.07786236275 +(41–45)% to Cold Resistance
+  outcome 0.07786236275 +(80–89) to maximum Energy Shield
+  outcome 0.0622898902 +(23–24) to all Attributes
+Chaos Orb + Whittling [Chaos Orb, Omen of Whittling]
+  good 0 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Lowest rarity - lord - essence -/- echo False
+  outcome 0.08460787504 +(180–189) to maximum Mana
+  outcome 0.0650829808 +(80–89) to maximum Energy Shield
+  outcome 0.0650829808 (29.1–33) Life Regeneration per second
+  outcome 0.05857468272 +(120–149) to maximum Life
+Chaos Orb + Sinistral Erasure [Chaos Orb, Omen of Sinistral Erasure]
+  good 0 (цель) risk 0.5 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Prefix rarity - lord - essence -/- echo False
+  outcome 0.008388675288 +(47–50) to Spirit
+  outcome 0.0674943041 +(80–89) to maximum Energy Shield
+  outcome 0.0674943041 (29.1–33) Life Regeneration per second
+  outcome 0.06074487369 +(120–149) to maximum Life
+Chaos Orb + Dextral Erasure [Chaos Orb, Omen of Dextral Erasure]
+  good 0 (цель) risk 0 repeatable True approximate False
+  spec: Chaos min 0 only - x1 remove Suffix rarity - lord - essence -/- echo False
+  outcome 0.06801213211 +(80–89) to maximum Energy Shield
+  outcome 0.06801213211 (29.1–33) Life Regeneration per second
+  outcome 0.0612109189 +(120–149) to maximum Life
+  outcome 0.05440970569 +(31–33) to Dexterity
+Orb of Annulment [Orb of Annulment]
+  good 0.75 (убрать лишнее) risk 0.25 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+Orb of Annulment + Sinistral Annulment [Orb of Annulment, Omen of Sinistral Annulment]
+  good 0.5 (убрать лишнее) risk 0.5 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Prefix rarity - lord - essence -/- echo False
+Orb of Annulment + Dextral Annulment [Orb of Annulment, Omen of Dextral Annulment]
+  good 1 (убрать лишнее) risk 0 repeatable False approximate False
+  spec: Annul min 0 only - x1 remove Suffix rarity - lord - essence -/- echo False
+Fracturing Orb [Fracturing Orb]
+  good 0.25 (закрепить цель) risk 0 repeatable False approximate False
+  spec: Fracture min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+Gnawed Collarbone [Gnawed Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  unavailable: только для предметов ilvl ≤ 64
+  spec: null
+Preserved Collarbone [Preserved Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  warning: займёт единственное место десекрейта — оно нужно для цели «+(3–5)% to Quality of all Skills» (только десекрейтом лорда)
+  spec: Desecrate min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.07109847138 +(80–89) to maximum Energy Shield
+  outcome 0.07109847138 (29.1–33) Life Regeneration per second
+  outcome 0.06398862424 +(120–149) to maximum Life
+  outcome 0.05687877711 +(31–33) to Dexterity
+  loops: none computable
+Preserved Collarbone + Omen of the Blackblooded [Preserved Collarbone, Omen of the Blackblooded]
+  good 0.2727272727 (цель) risk 0 repeatable False approximate True
+  spec: Desecrate min 0 only - x1 remove Any rarity - lord Kurgal essence -/- echo False
+  outcome 0.2727272727 +(3–5)% to Quality of all Skills
+  outcome 0.2727272727 (15–25)% increased Spell Damage while on Full Energy Shield
+  outcome 0.2727272727 (35–50)% increased Energy Shield from Equipped Body Armour
+  outcome 0.2727272727 Invocated Spells have (10–20)% chance to consume half as much Energy
+  loop Orb of Annulment + Omen of Light: [3.666666667 Preserved Collarbone, 3.666666667 Omen of the Blackblooded, 2.666666667 Orb of Annulment, 2.666666667 Omen of Light] risk 0
+Ancient Collarbone [Ancient Collarbone]
+  good 0 (цель) risk 0 repeatable False approximate True
+  warning: займёт единственное место десекрейта — оно нужно для цели «+(3–5)% to Quality of all Skills» (только десекрейтом лорда)
+  spec: Desecrate min 40 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.07423904974 +(80–89) to maximum Energy Shield
+  outcome 0.05939123979 +(31–33) to Dexterity
+  outcome 0.05939123979 +(31–33) to Intelligence
+  outcome 0.05939123979 +(23–24) to all Attributes
+  loops: none computable
+Ancient Collarbone + Omen of the Blackblooded [Ancient Collarbone, Omen of the Blackblooded]
+  good 0.2727272727 (цель) risk 0 repeatable False approximate True
+  spec: Desecrate min 40 only - x1 remove Any rarity - lord Kurgal essence -/- echo False
+  outcome 0.2727272727 +(3–5)% to Quality of all Skills
+  outcome 0.2727272727 (15–25)% increased Spell Damage while on Full Energy Shield
+  outcome 0.2727272727 (35–50)% increased Energy Shield from Equipped Body Armour
+  outcome 0.2727272727 Invocated Spells have (10–20)% chance to consume half as much Energy
+  loop Orb of Annulment + Omen of Light: [3.666666667 Ancient Collarbone, 3.666666667 Omen of the Blackblooded, 2.666666667 Orb of Annulment, 2.666666667 Omen of Light] risk 0
+Стратегия: Annulment до одного мода, затем Chaos Orb до цели [Orb of Annulment, Chaos Orb]
+  good 0.01421379923 (за Chaos) risk 0 repeatable False approximate False
+  warning: снимет и моды-цели, уже стоящие на предмете: стратегия — для первой цели
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.01421379923 +(47–50) to Spirit
+  outcome 0.0769914125 +(180–189) to maximum Mana
+  outcome 0.05922416346 +(80–89) to maximum Energy Shield
+  outcome 0.05922416346 (29.1–33) Life Regeneration per second
+  plan: [3 Orb of Annulment, 70.35416667 Chaos Orb]
+Стратегия: Annulment до одного мода, затем Greater Chaos Orb до цели [Orb of Annulment, Greater Chaos Orb]
+  good 0.01008403361 (за Chaos) risk 0 repeatable False approximate False
+  warning: снимет и моды-цели, уже стоящие на предмете: стратегия — для первой цели
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.01008403361 +(47–50) to Spirit
+  outcome 0.08963585434 +(180–189) to maximum Mana
+  outcome 0.05602240896 +(41–45)% to Fire Resistance
+  outcome 0.05602240896 +(41–45)% to Cold Resistance
+  plan: [3 Orb of Annulment, 99.16666667 Greater Chaos Orb]
+Стратегия: Annulment до одного мода, затем Perfect Chaos Orb до цели [Orb of Annulment, Perfect Chaos Orb]
+  good 0.006633499171 (за Chaos) risk 0 repeatable False approximate False
+  warning: снимет и моды-цели, уже стоящие на предмете: стратегия — для первой цели
+  spec: Annul min 0 only - x1 remove Any rarity - lord - essence -/- echo False
+  outcome 0.006633499171 +(47–50) to Spirit
+  outcome 0.09950248756 +(180–189) to maximum Mana
+  outcome 0.06633499171 +(41–45)% to Cold Resistance
+  outcome 0.06633499171 +(80–89) to maximum Energy Shield
+  plan: [3 Orb of Annulment, 150.75 Perfect Chaos Orb]

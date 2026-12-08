@@ -1,0 +1,29 @@
+Item Class: Body Armours
+Rarity: Rare
+Brimstone Keep
+Vile Robe
+--------
+Quality: +20% (augmented)
+Energy Shield: 914 (augmented)
+--------
+Requires: Level 65, 121 Int
+--------
+Sockets: S S 
+--------
+Item Level: 81
+--------
+36% increased Armour, Evasion and Energy Shield (rune)
+--------
+{ Prefix Modifier "Incandescent" (Tier: 2) — Energy Shield }
++81(81-90) to maximum Energy Shield
+{ Prefix Modifier "Archon's" (Tier: 2) — Energy Shield }
++23(21-25) to maximum Energy Shield
+38(33-38)% increased Energy Shield
+{ Desecrated Prefix Modifier "Unfaltering" (Tier: 1) — Energy Shield }
+103(101-110)% increased Energy Shield
+{ Suffix Modifier "of Granite Skin" (Tier: 5) }
++103(98-124) to Stun Threshold
+{ Suffix Modifier "of Recuperation" (Tier: 4) — Life }
+18.2(18.1-23) Life Regeneration per second
+{ Suffix Modifier "of the Thunderhead" (Tier: 5) — Elemental, Lightning, Resistance }
++24(21-25)% to Lightning Resistance

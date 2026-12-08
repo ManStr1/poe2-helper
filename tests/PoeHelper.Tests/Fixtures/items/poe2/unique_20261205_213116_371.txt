@@ -1,0 +1,24 @@
+Item Class: Amulets
+Rarity: Unique
+Beacon of Azis
+Solar Amulet
+--------
+Requires: Level 30
+--------
+Item Level: 77
+--------
+{ Implicit Modifier }
++15(10-15) to Spirit
+--------
+{ Unique Modifier }
++30 to Spirit
+{ Unique Modifier }
+30% increased Light Radius
+{ Unique Modifier — Mana }
++67(60-100) to maximum Mana
+{ Unique Modifier }
+Critical Hits ignore Enemy Monster Elemental Resistances — Unscalable Value
+--------
+The homeguard signalled for aid against a surprise attack,
+but it was not their dekharas that responded.
+It was Solerai herself.

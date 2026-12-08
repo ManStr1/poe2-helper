@@ -1,0 +1,1225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Affix_ChanceHeader" xml:space="preserve">
+    <value>Шанс</value>
+  </data>
+  <data name="Affix_EssenceAlsoBase" xml:space="preserve">
+    <value>гарантированно эссенцией; тот же мод есть в Base</value>
+  </data>
+  <data name="Affix_EssenceGrade" xml:space="preserve">
+    <value>{0} · уровень {1}</value>
+  </data>
+  <data name="Affix_EssenceOnly" xml:space="preserve">
+    <value>только эссенцией</value>
+  </data>
+  <data name="Affix_FamilyTaken" xml:space="preserve">
+    <value> · группа занята модом предмета</value>
+  </data>
+  <data name="Affix_FromIlvl" xml:space="preserve">
+    <value> · от ilvl {0}</value>
+  </data>
+  <data name="Affix_FromModLevel" xml:space="preserve">
+    <value>{0} · от уровня мода {1}</value>
+  </data>
+  <data name="Affix_MinValue" xml:space="preserve">
+    <value>значение от</value>
+  </data>
+  <data name="Affix_MinValueTip" xml:space="preserve">
+    <value>Минимум первого числа мода. Тиры, у которых даже максимум ниже, целью не считаются; до порога значения доводит Divine Orb («Следующий шаг» и последний этап плана). Пусто — без порога</value>
+  </data>
+  <data name="Affix_ModHeader" xml:space="preserve">
+    <value>Мод</value>
+  </data>
+  <data name="Affix_NoFreePrefix" xml:space="preserve">
+    <value> · нет свободного префикса</value>
+  </data>
+  <data name="Affix_NoFreeSuffix" xml:space="preserve">
+    <value> · нет свободного суффикса</value>
+  </data>
+  <data name="Affix_NormalOnly" xml:space="preserve">
+    <value>только обычным модом, не десекрейтом</value>
+  </data>
+  <data name="Affix_NormalOnlyTip" xml:space="preserve">
+    <value>Цель только обычным модом (сферой или эссенцией): десекрейт её не засчитывает — его единственное место нужно для другого мода</value>
+  </data>
+  <data name="Affix_NotAtIlvl" xml:space="preserve">
+    <value>нет на этом ilvl — от ilvl {0}</value>
+  </data>
+  <data name="Affix_OnItem" xml:space="preserve">
+    <value> · на предмете: T{0}</value>
+  </data>
+  <data name="Affix_SpecialSource" xml:space="preserve">
+    <value>особый источник («{0}»), в расчётах не участвует</value>
+  </data>
+  <data name="Affix_TargetHeader" xml:space="preserve">
+    <value>Цель</value>
+  </data>
+  <data name="Affix_TargetHeaderTip" xml:space="preserve">
+    <value>Цель крафта: «Следующий шаг» посчитает шанс получить этот мод</value>
+  </data>
+  <data name="Affix_TargetTierTip" xml:space="preserve">
+    <value>Какой тир считать попаданием: «общий порог» — по переключателю над «Следующим шагом», иначе выбранный тир и лучше</value>
+  </data>
+  <data name="Affix_TierAnyThreshold" xml:space="preserve">
+    <value>тир: общий порог</value>
+  </data>
+  <data name="Affix_TierOnItem" xml:space="preserve">
+    <value> · на предмете</value>
+  </data>
+  <data name="Affix_TierOrBetter" xml:space="preserve">
+    <value>T{0} и лучше: {1}</value>
+  </data>
+  <data name="Affix_TierTooltip" xml:space="preserve">
+    <value>T{0} · ilvl {1} · вес {2}</value>
+  </data>
+  <data name="Affix_Tiers" xml:space="preserve">
+    <value>тиры T1–T{0}</value>
+  </data>
+  <data name="Affix_TiersAtIlvl" xml:space="preserve">
+    <value>на ilvl {0}: T{1}–T{2} из {3}; T1 — с ilvl {4}</value>
+  </data>
+  <data name="Affix_WeightHeader" xml:space="preserve">
+    <value>Вес</value>
+  </data>
+  <data name="Catalog_AllCategories" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="Catalog_AnyIlvl" xml:space="preserve">
+    <value>любой</value>
+  </data>
+  <data name="Catalog_ChanceHint" xml:space="preserve">
+    <value>шанс — для сфер: доля среди префиксов или суффиксов, которые ещё могут выпасть на этот предмет </value>
+  </data>
+  <data name="Catalog_Corrupted" xml:space="preserve">
+    <value>осквернён</value>
+  </data>
+  <data name="Catalog_Counts" xml:space="preserve">
+    <value>{0}: префиксов {1}, суффиксов {2} · ilvl {3} · </value>
+  </data>
+  <data name="Catalog_DataHeader" xml:space="preserve">
+    <value>Данные</value>
+  </data>
+  <data name="Catalog_Elsewhere" xml:space="preserve">
+    <value>не префиксы/суффиксы (только на poe2db): {0} · </value>
+  </data>
+  <data name="Catalog_ItemHeader" xml:space="preserve">
+    <value>Предмет</value>
+  </data>
+  <data name="Catalog_Level" xml:space="preserve">
+    <value>ур. {0}</value>
+  </data>
+  <data name="Catalog_Listings" xml:space="preserve">
+    <value>лотов {0}</value>
+  </data>
+  <data name="Catalog_LowData" xml:space="preserve">
+    <value>мало данных</value>
+  </data>
+  <data name="Catalog_PriceHeader" xml:space="preserve">
+    <value>Цена</value>
+  </data>
+  <data name="Catalog_Quality" xml:space="preserve">
+    <value>кач. {0}%</value>
+  </data>
+  <data name="Catalog_Search" xml:space="preserve">
+    <value>Поиск по названию</value>
+  </data>
+  <data name="Catalog_Source" xml:space="preserve">
+    <value>(ilvl, занятые группы). Данные: {0}, загружены {1:dd.MM HH:mm}.</value>
+  </data>
+  <data name="Catalog_Summary" xml:space="preserve">
+    <value>{0} · {1} записей · 1 div = {2:0} {3}</value>
+  </data>
+  <data name="Catalog_WeekHeader" xml:space="preserve">
+    <value>Неделя</value>
+  </data>
+  <data name="Common_ClipboardBusy" xml:space="preserve">
+    <value>Буфер обмена занят — попробуйте ещё раз.</value>
+  </data>
+  <data name="Copied_InCraft" xml:space="preserve">
+    <value>{0} — во вкладке «Крафт»</value>
+  </data>
+  <data name="Copied_InCraftNeedsAdvancedCopy" xml:space="preserve">
+    <value>{0} — во вкладке «Крафт»; для тиров модов копируйте Ctrl+Alt+C</value>
+  </data>
+  <data name="Copied_NotPriced" xml:space="preserve">
+    <value>{0} — редкие, магические и обычные предметы не оцениваются</value>
+  </data>
+  <data name="Copied_PricesLoading" xml:space="preserve">
+    <value>{0} — цены ещё загружаются, попробуйте через минуту</value>
+  </data>
+  <data name="Craft_AllSources" xml:space="preserve">
+    <value>Все источники</value>
+  </data>
+  <data name="Craft_ExitSandboxTip" xml:space="preserve">
+    <value>Выйти из песочницы к исходному предмету</value>
+  </data>
+  <data name="Craft_IlvlHint" xml:space="preserve">
+    <value>Уровень предмета</value>
+  </data>
+  <data name="Craft_Intro" xml:space="preserve">
+    <value>Данные: {0}. Выберите класс предмета или нажмите Ctrl+Alt+C над предметом в игре.</value>
+  </data>
+  <data name="Craft_JournalCaps" xml:space="preserve">
+    <value>ЖУРНАЛ</value>
+  </data>
+  <data name="Craft_LoadingMods" xml:space="preserve">
+    <value>{0}: загрузка модов с poe2db…</value>
+  </data>
+  <data name="Craft_ModNotInCatalog" xml:space="preserve">
+    <value>Этого мода нет в каталоге класса (например, мод лорда или изменён осквернением).</value>
+  </data>
+  <data name="Craft_ModsFailed" xml:space="preserve">
+    <value>{0}: не удалось загрузить моды с poe2db ({1}).</value>
+  </data>
+  <data name="Craft_NeedAdvancedCopy" xml:space="preserve">
+    <value>Текст скопирован без подробностей модов (Ctrl+C) — для тиров нужен Ctrl+Alt+C.</value>
+  </data>
+  <data name="Craft_NoAffixesForClass" xml:space="preserve">
+    <value>Для класса «{0}» аффиксов на poe2db нет.</value>
+  </data>
+  <data name="Craft_NoItemHint" xml:space="preserve">
+    <value>Наведите курсор на предмет PoE 2 в игре и нажмите Ctrl+Alt+C — разбор появится здесь. Без игры: скопируйте текст предмета и нажмите «Из буфера».</value>
+  </data>
+  <data name="Craft_NoItemText" xml:space="preserve">
+    <value>В буфере нет текста предмета PoE 2 (в игре: курсор на предмет, Ctrl+Alt+C).</value>
+  </data>
+  <data name="Craft_PageHint" xml:space="preserve">
+    <value>Класс предмета (PoE 2)</value>
+  </data>
+  <data name="Craft_PasteTip" xml:space="preserve">
+    <value>Взять текст предмета из буфера обмена (скопированный в игре Ctrl+Alt+C)</value>
+  </data>
+  <data name="Craft_Prefixes" xml:space="preserve">
+    <value>Префиксы</value>
+  </data>
+  <data name="Craft_RestartTip" xml:space="preserve">
+    <value>Начать сначала с исходного предмета</value>
+  </data>
+  <data name="Craft_RevealReroll" xml:space="preserve">
+    <value>ПЕРЕБРОСИТЬ ВАРИАНТЫ (Abyssal Echoes)</value>
+  </data>
+  <data name="Craft_RevealTitle" xml:space="preserve">
+    <value>Десекрейт: раскрытие — выберите мод</value>
+  </data>
+  <data name="Craft_SandboxCaps" xml:space="preserve">
+    <value>ПЕСОЧНИЦА</value>
+  </data>
+  <data name="Craft_SandboxTip" xml:space="preserve">
+    <value>Песочница — попробовать крафт без риска: копия предмета, на которую кнопкой ▶ в «Следующем шаге» применяется валюта. Исход случайный, по весам poe2db; ничего не тратится, шаг можно отменить. Без предмета — с белой базы выбранного класса.</value>
+  </data>
+  <data name="Craft_SearchHint" xml:space="preserve">
+    <value>Поиск: life max, dmg, es…</value>
+  </data>
+  <data name="Craft_SourceDesecration" xml:space="preserve">
+    <value>Десекрейт</value>
+  </data>
+  <data name="Craft_SourceEssences" xml:space="preserve">
+    <value>Эссенции</value>
+  </data>
+  <data name="Craft_SourceOrbs" xml:space="preserve">
+    <value>Сферы</value>
+  </data>
+  <data name="Craft_SourceTip" xml:space="preserve">
+    <value>Показать аффиксы, которые можно получить этим способом</value>
+  </data>
+  <data name="Craft_SplitterTip" xml:space="preserve">
+    <value>Перетащите, чтобы изменить ширину колонки предмета; двойной щелчок — ширина по умолчанию</value>
+  </data>
+  <data name="Craft_Suffixes" xml:space="preserve">
+    <value>Суффиксы</value>
+  </data>
+  <data name="Craft_Times" xml:space="preserve">
+    <value>в {0} {1}</value>
+  </data>
+  <data name="Craft_TimesFew" xml:space="preserve">
+    <value>раза</value>
+  </data>
+  <data name="Craft_TimesFraction" xml:space="preserve">
+    <value>в {0} раза</value>
+  </data>
+  <data name="Craft_TimesMany" xml:space="preserve">
+    <value>раз</value>
+  </data>
+  <data name="Craft_UndoTip" xml:space="preserve">
+    <value>Отменить последний шаг</value>
+  </data>
+  <data name="Debug_Last10Seconds" xml:space="preserve">
+    <value>За 10 секунд</value>
+  </data>
+  <data name="Debug_LastFrame" xml:space="preserve">
+    <value>Последний кадр</value>
+  </data>
+  <data name="Debug_Log" xml:space="preserve">
+    <value>Лог</value>
+  </data>
+  <data name="Debug_LogFolderCaps" xml:space="preserve">
+    <value>ПАПКА ЛОГОВ</value>
+  </data>
+  <data name="FarmCheck_DoesNotFit" xml:space="preserve">
+    <value>не подходит: </value>
+  </data>
+  <data name="FarmCheck_Fits" xml:space="preserve">
+    <value>подходит</value>
+  </data>
+  <data name="FarmCheck_LoadingMods" xml:space="preserve">
+    <value>загружаю моды с poe2db — вердикт через пару секунд</value>
+  </data>
+  <data name="FarmCheck_ModsFailed" xml:space="preserve">
+    <value>моды poe2db не загрузились — проверьте интернет</value>
+  </data>
+  <data name="FarmCheck_NoParts" xml:space="preserve">
+    <value>нет частей</value>
+  </data>
+  <data name="FarmCheck_NoPreset" xml:space="preserve">
+    <value>нет пресета во вкладке «Фарм» — проверять не по чему</value>
+  </data>
+  <data name="Farm_AddFromClipboardCaps" xml:space="preserve">
+    <value>ДОБАВИТЬ ИЗ БУФЕРА</value>
+  </data>
+  <data name="Farm_AddFromClipboardTip" xml:space="preserve">
+    <value>Добавить пресет из строки в буфере обмена</value>
+  </data>
+  <data name="Farm_AddTabletCaps" xml:space="preserve">
+    <value>СКРИЖАЛЬ</value>
+  </data>
+  <data name="Farm_AddTabletTip" xml:space="preserve">
+    <value>Добавить в пресет скрижали (тип — в настройках части)</value>
+  </data>
+  <data name="Farm_AddWaystoneCaps" xml:space="preserve">
+    <value>КАМНИ</value>
+  </data>
+  <data name="Farm_AddWaystoneTip" xml:space="preserve">
+    <value>Добавить в пресет вариант путевых камней</value>
+  </data>
+  <data name="Farm_AllMods" xml:space="preserve">
+    <value>Все моды</value>
+  </data>
+  <data name="Farm_AnyTablet" xml:space="preserve">
+    <value>Любая</value>
+  </data>
+  <data name="Farm_AvoidCountTip" xml:space="preserve">
+    <value>Запрещённых модов</value>
+  </data>
+  <data name="Farm_AvoidTip" xml:space="preserve">
+    <value>Избегать (ещё раз — снять)</value>
+  </data>
+  <data name="Farm_CheckHint" xml:space="preserve">
+    <value>Ctrl+Alt+C над камнем или скрижалью в игре — проверка по выбранному пресету.</value>
+  </data>
+  <data name="Farm_ConfirmDelete" xml:space="preserve">
+    <value>Удалить пресет «{0}»?</value>
+  </data>
+  <data name="Farm_ConfirmRemovePart" xml:space="preserve">
+    <value>Убрать из пресета «{0}» с отмеченными модами?</value>
+  </data>
+  <data name="Farm_CopyPresetTip" xml:space="preserve">
+    <value>Копия пресета</value>
+  </data>
+  <data name="Farm_CopySuffix" xml:space="preserve">
+    <value> (копия)</value>
+  </data>
+  <data name="Farm_Counts" xml:space="preserve">
+    <value>✓{0}  ⊘{1}  из {2}</value>
+  </data>
+  <data name="Farm_DefaultPreset" xml:space="preserve">
+    <value>Мой фарм</value>
+  </data>
+  <data name="Farm_DeletePresetTip" xml:space="preserve">
+    <value>Удалить пресет</value>
+  </data>
+  <data name="Farm_DesecratedSearch" xml:space="preserve">
+    <value> десекрейт desecrated</value>
+  </data>
+  <data name="Farm_Effectiveness" xml:space="preserve">
+    <value>эффективность</value>
+  </data>
+  <data name="Farm_Group_Desecrated" xml:space="preserve">
+    <value>Десекрейт</value>
+  </data>
+  <data name="Farm_Group_Normal" xml:space="preserve">
+    <value>Обычные</value>
+  </data>
+  <data name="Farm_Group_Shared" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="Farm_Group_TabletOnly" xml:space="preserve">
+    <value>Только {0}</value>
+  </data>
+  <data name="Farm_Intro" xml:space="preserve">
+    <value>Данные: {0}. Отметьте нужные (✓) и нежелательные (⊘) моды — регекс для поиска в тайнике соберётся внизу.</value>
+  </data>
+  <data name="Farm_LoadingTabletMods" xml:space="preserve">
+    <value>Загружаю моды (скрижали) с poe2db…</value>
+  </data>
+  <data name="Farm_LoadingWaystoneMods" xml:space="preserve">
+    <value>Загружаю моды (путевые камни) с poe2db…</value>
+  </data>
+  <data name="Farm_MinHint" xml:space="preserve">
+    <value>от</value>
+  </data>
+  <data name="Farm_MinTip" xml:space="preserve">
+    <value>Значение мода не меньше (первое число). Пусто — любое.</value>
+  </data>
+  <data name="Farm_ModSearchHint" xml:space="preserve">
+    <value>Поиск по моду</value>
+  </data>
+  <data name="Farm_ModsFailed" xml:space="preserve">
+    <value>Не удалось загрузить моды с poe2db — проверьте интернет; подробности в логе.</value>
+  </data>
+  <data name="Farm_NewPreset" xml:space="preserve">
+    <value>Новый пресет</value>
+  </data>
+  <data name="Farm_NewPresetTip" xml:space="preserve">
+    <value>Новый пресет</value>
+  </data>
+  <data name="Farm_NoPresetInClipboard" xml:space="preserve">
+    <value>В буфере нет строки пресета (она начинается с «{0}»). Регекс — кнопкой «Из буфера» внизу.</value>
+  </data>
+  <data name="Farm_PresetAdded" xml:space="preserve">
+    <value>Пресет «{0}» добавлен.</value>
+  </data>
+  <data name="Farm_PresetCopied" xml:space="preserve">
+    <value>Строка пресета скопирована — отправьте её; у получателя: «Добавить из буфера».</value>
+  </data>
+  <data name="Farm_PresetNameHint" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="Farm_Presets" xml:space="preserve">
+    <value>Пресеты</value>
+  </data>
+  <data name="Farm_RemovePartTip" xml:space="preserve">
+    <value>Убрать эту часть из пресета</value>
+  </data>
+  <data name="Farm_Reward_ItemRarity" xml:space="preserve">
+    <value>редкость предметов</value>
+  </data>
+  <data name="Farm_Reward_MagicMonsters" xml:space="preserve">
+    <value>магические монстры</value>
+  </data>
+  <data name="Farm_Reward_MonsterEffectiveness" xml:space="preserve">
+    <value>эффективность монстров</value>
+  </data>
+  <data name="Farm_Reward_MonsterRarity" xml:space="preserve">
+    <value>редкость монстров</value>
+  </data>
+  <data name="Farm_Reward_PackSize" xml:space="preserve">
+    <value>размер групп</value>
+  </data>
+  <data name="Farm_Reward_RareMonsters" xml:space="preserve">
+    <value>редкие монстры</value>
+  </data>
+  <data name="Farm_Reward_WaystoneChance" xml:space="preserve">
+    <value>шанс камней</value>
+  </data>
+  <data name="Farm_SaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить пресеты — подробности в логе.</value>
+  </data>
+  <data name="Farm_SelectedMods" xml:space="preserve">
+    <value>Выбранные</value>
+  </data>
+  <data name="Farm_ShareCaps" xml:space="preserve">
+    <value>ПОДЕЛИТЬСЯ</value>
+  </data>
+  <data name="Farm_ShareTip" xml:space="preserve">
+    <value>Скопировать пресет строкой — её можно отправить другу</value>
+  </data>
+  <data name="Farm_Source" xml:space="preserve">
+    <value>Данные: {0}, загружены {1:d MMM HH:mm}.</value>
+  </data>
+  <data name="Farm_TabletHint" xml:space="preserve">
+    <value>Тип скрижали</value>
+  </data>
+  <data name="Farm_TabletMarksRemoved" xml:space="preserve">
+    <value>Сняты отметки модов другого типа скрижали ({0}) — у {1} их не бывает.</value>
+  </data>
+  <data name="Farm_TabletOnly" xml:space="preserve">
+    <value>Только для скрижали {0}</value>
+  </data>
+  <data name="Farm_TabletTip" xml:space="preserve">
+    <value>Тип скрижали: регекс добавит её название, список покажет моды этого типа и общие</value>
+  </data>
+  <data name="Farm_ThresholdHint" xml:space="preserve">
+    <value>Свойство камня «{0}» не меньше, %</value>
+  </data>
+  <data name="Farm_TierCount" xml:space="preserve">
+    <value>тиров: {0}</value>
+  </data>
+  <data name="Farm_TierFromHint" xml:space="preserve">
+    <value>Тир от</value>
+  </data>
+  <data name="Farm_TierLine" xml:space="preserve">
+    <value>Тир {0}: {1}{2}</value>
+  </data>
+  <data name="Farm_TierToHint" xml:space="preserve">
+    <value>Тир до</value>
+  </data>
+  <data name="Farm_Untitled" xml:space="preserve">
+    <value>Без названия</value>
+  </data>
+  <data name="Farm_WantAll" xml:space="preserve">
+    <value>все</value>
+  </data>
+  <data name="Farm_WantAtLeast" xml:space="preserve">
+    <value>не меньше</value>
+  </data>
+  <data name="Farm_WantAtLeastTip" xml:space="preserve">
+    <value>Поиск в тайнике не умеет считать — регекс найдёт любой из нужных; на трейде — ровно «не меньше N»</value>
+  </data>
+  <data name="Farm_WantCountHint" xml:space="preserve">
+    <value>Сколько нужных модов</value>
+  </data>
+  <data name="Farm_WantCountTip" xml:space="preserve">
+    <value>Нужных модов</value>
+  </data>
+  <data name="Farm_WantTip" xml:space="preserve">
+    <value>Нужен (ещё раз — снять)</value>
+  </data>
+  <data name="Farm_WantedMods" xml:space="preserve">
+    <value>Нужные моды:</value>
+  </data>
+  <data name="Home_HoverPrice" xml:space="preserve">
+    <value>Цена при наведении курсора</value>
+  </data>
+  <data name="Home_HowTo" xml:space="preserve">
+    <value>Как пользоваться</value>
+  </data>
+  <data name="Home_HowToCopy" xml:space="preserve">
+    <value>Ctrl+Alt+C — точная цена по тексту предмета: стак, связи, уровень и качество камня. Плашка держится 8 секунд или пока курсор на месте.</value>
+  </data>
+  <data name="Home_HowToHover" xml:space="preserve">
+    <value>Наведите курсор на предмет — цена появится плашкой у тултипа. Валюта, фрагменты, уникальные, камни; редкие, магические и обычные не оцениваются.</value>
+  </data>
+  <data name="Home_HowToWindowed" xml:space="preserve">
+    <value>Игра — в режиме «Windowed Fullscreen» или «Windowed»: поверх полноэкранного режима плашку не видно.</value>
+  </data>
+  <data name="Home_League" xml:space="preserve">
+    <value>Лига</value>
+  </data>
+  <data name="Home_NinjaPrices" xml:space="preserve">
+    <value>Цены poe.ninja</value>
+  </data>
+  <data name="Home_PricesHint" xml:space="preserve">
+    <value>Цены всех разделов скачиваются при запуске и раз в 30 минут, а плашка и каталог берут их из памяти — поэтому мгновенно. «Обновить цены» скачивает всё заново прямо сейчас. «Авто» — текущая лига (новая подхватывается сама). Без сети — последний кэш.</value>
+  </data>
+  <data name="Home_RefreshPricesCaps" xml:space="preserve">
+    <value>ОБНОВИТЬ ЦЕНЫ</value>
+  </data>
+  <data name="Home_SettingsFolderCaps" xml:space="preserve">
+    <value>ПАПКА С SETTINGS.JSON</value>
+  </data>
+  <data name="Home_UnderCursor" xml:space="preserve">
+    <value>Сейчас под курсором</value>
+  </data>
+  <data name="Hover_CursorOutside" xml:space="preserve">
+    <value>курсор вне окна игры</value>
+  </data>
+  <data name="Hover_Disabled" xml:space="preserve">
+    <value>пассивный режим выключен</value>
+  </data>
+  <data name="Hover_GameNotInFront" xml:space="preserve">
+    <value>игра не на переднем плане</value>
+  </data>
+  <data name="Hover_NoCapture" xml:space="preserve">
+    <value>Windows.Graphics.Capture не поддерживается — пассивный режим недоступен</value>
+  </data>
+  <data name="Hover_NoHeader" xml:space="preserve">
+    <value>заголовок не найден</value>
+  </data>
+  <data name="Hover_NoOcr" xml:space="preserve">
+    <value>Нет английского OCR Windows. PowerShell от администратора: </value>
+  </data>
+  <data name="Hover_PricesNotLoaded" xml:space="preserve">
+    <value>цены ещё не загружены</value>
+  </data>
+  <data name="Hover_Timing" xml:space="preserve">
+    <value>кадр {0:0.0} мс, чтение {1}</value>
+  </data>
+  <data name="Item_BestAtIlvl" xml:space="preserve">
+    <value>лучший на этом ilvl</value>
+  </data>
+  <data name="Item_BestAtIlvlUpTo" xml:space="preserve">
+    <value>на этом ilvl можно до T{0}</value>
+  </data>
+  <data name="Item_BetterTiersHigher" xml:space="preserve">
+    <value> · T1–T{0} — с ilvl выше</value>
+  </data>
+  <data name="Item_Category" xml:space="preserve">
+    <value>Категория: {0}</value>
+  </data>
+  <data name="Item_ClickFilters" xml:space="preserve">
+    <value>
+
+Щелчок — каталог только </value>
+  </data>
+  <data name="Item_CorruptedSuffix" xml:space="preserve">
+    <value> · осквернён (Vaal) — изменить нельзя</value>
+  </data>
+  <data name="Item_DesecratedNotCounted" xml:space="preserve">
+    <value>Цель «только обычным модом», а этот мод — десекрейт: не засчитывается</value>
+  </data>
+  <data name="Item_EssenceBadge" xml:space="preserve">
+    <value>Эсс</value>
+  </data>
+  <data name="Item_Free" xml:space="preserve">
+    <value>свободно</value>
+  </data>
+  <data name="Item_FreePrefix" xml:space="preserve">
+    <value>Свободный префикс</value>
+  </data>
+  <data name="Item_FreeSuffix" xml:space="preserve">
+    <value>Свободный суффикс</value>
+  </data>
+  <data name="Item_Hidden" xml:space="preserve">
+    <value>скрытый мод — раскрывается одним из 3 вариантов</value>
+  </data>
+  <data name="Item_HiddenPrefix" xml:space="preserve">
+    <value>скрытый префикс (десекрейт)</value>
+  </data>
+  <data name="Item_HiddenSuffix" xml:space="preserve">
+    <value>скрытый суффикс (десекрейт)</value>
+  </data>
+  <data name="Item_More" xml:space="preserve">
+    <value>
+… ещё {0}</value>
+  </data>
+  <data name="Item_NormalNoAffixes" xml:space="preserve">
+    <value>Обычный предмет — аффиксов нет</value>
+  </data>
+  <data name="Item_NothingRolls" xml:space="preserve">
+    <value>сферой ничего не выпадет: группы заняты или ilvl мал</value>
+  </data>
+  <data name="Item_Prefixes" xml:space="preserve">
+    <value>префиксов</value>
+  </data>
+  <data name="Item_Roll" xml:space="preserve">
+    <value> · ролл {0} — где значения стоят в диапазоне тира</value>
+  </data>
+  <data name="Item_RollShort" xml:space="preserve">
+    <value>ролл {0}</value>
+  </data>
+  <data name="Item_RollsByOrb" xml:space="preserve">
+    <value>Может выпасть сферой (доля среди </value>
+  </data>
+  <data name="Item_Suffixes" xml:space="preserve">
+    <value>суффиксов</value>
+  </data>
+  <data name="Item_TargetBelowPick" xml:space="preserve">
+    <value>Цель крафта, но тир хуже выбранного T{0}</value>
+  </data>
+  <data name="Item_TargetBelowTop" xml:space="preserve">
+    <value>Цель крафта, но тир ниже порога «топ-{0}»</value>
+  </data>
+  <data name="Item_TargetMaxBelow" xml:space="preserve">
+    <value>Цель крафта, но даже максимум тира ({0:0.##}) ниже порога {1:0.##}</value>
+  </data>
+  <data name="Item_TargetMet" xml:space="preserve">
+    <value>Цель крафта — есть на предмете</value>
+  </data>
+  <data name="Item_TargetValueBelow" xml:space="preserve">
+    <value>Цель крафта, но значение {0:0.##} ниже порога {1:0.##} — Divine Orb</value>
+  </data>
+  <data name="Item_TierOf" xml:space="preserve">
+    <value>T{0} из {1} (T1 — лучший) · </value>
+  </data>
+  <data name="Item_Variants" xml:space="preserve">
+    <value>{0} {1} · чаще всего {2} {3}</value>
+  </data>
+  <data name="League_Auto" xml:space="preserve">
+    <value>Авто — текущая лига</value>
+  </data>
+  <data name="League_AutoCurrent" xml:space="preserve">
+    <value>Авто — {0}</value>
+  </data>
+  <data name="League_Missing" xml:space="preserve">
+    <value>{0} (нет на poe.ninja)</value>
+  </data>
+  <data name="League_Updating" xml:space="preserve">
+    <value>{0} · обновляется…</value>
+  </data>
+  <data name="Main_Scale" xml:space="preserve">
+    <value>Масштаб</value>
+  </data>
+  <data name="Main_ScaleTip" xml:space="preserve">
+    <value>Масштаб окна программы. Также Ctrl+колёсико мыши, Ctrl+= / Ctrl+- и Ctrl+0 (100%)</value>
+  </data>
+  <data name="Main_TabCraft" xml:space="preserve">
+    <value>Крафт</value>
+  </data>
+  <data name="Main_TabDebug" xml:space="preserve">
+    <value>Отладка</value>
+  </data>
+  <data name="Main_TabFarm" xml:space="preserve">
+    <value>Фарм</value>
+  </data>
+  <data name="Main_TabHome" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="Main_TabPlate" xml:space="preserve">
+    <value>Плашка</value>
+  </data>
+  <data name="Main_TabPrices" xml:space="preserve">
+    <value>Цены</value>
+  </data>
+  <data name="Origin_Desecrated" xml:space="preserve">
+    <value>десекрейт</value>
+  </data>
+  <data name="Origin_Essence" xml:space="preserve">
+    <value>эссенция</value>
+  </data>
+  <data name="Origin_Fractured" xml:space="preserve">
+    <value>фрактурный</value>
+  </data>
+  <data name="Plan_Computing" xml:space="preserve">
+    <value>Считаю путь до {0} целей…</value>
+  </data>
+  <data name="Plan_Failed" xml:space="preserve">
+    <value>План не посчитался: </value>
+  </data>
+  <data name="Plan_Hint" xml:space="preserve">
+    <value>Оценка: на каждом этапе — самое выгодное за попадание действие, не рискующее собранными целями; порядок целей — самый дешёвый из перебранных; цена — в среднем по нескольким прогонам песочницы.</value>
+  </data>
+  <data name="Plan_How_Annul" xml:space="preserve">
+    <value>, промах — Annulment</value>
+  </data>
+  <data name="Plan_How_AnnulFirst" xml:space="preserve">
+    <value>, места нет — сначала Annulment, промах — тоже</value>
+  </data>
+  <data name="Plan_How_AnnulKind" xml:space="preserve">
+    <value>, промах — Annulment со знамением Sinistral/Dextral Annulment (по его типу)</value>
+  </data>
+  <data name="Plan_How_AnnulKindFirst" xml:space="preserve">
+    <value>, места нет — сначала Annulment, промах — тоже (со знамением Sinistral/Dextral Annulment по типу)</value>
+  </data>
+  <data name="Plan_How_Fresh" xml:space="preserve">
+    <value>, промах — новая основа (её цена не в счёт)</value>
+  </data>
+  <data name="Plan_How_Light" xml:space="preserve">
+    <value>, промах — Annulment + Omen of Light</value>
+  </data>
+  <data name="Plan_How_Risky" xml:space="preserve">
+    <value> до попадания; попытка снимает собранную цель с шансом {0:0} % — её возвращают (это в цене)</value>
+  </data>
+  <data name="Plan_How_ToHit" xml:space="preserve">
+    <value> до попадания</value>
+  </data>
+  <data name="Plan_LuckMatters" xml:space="preserve">
+    <value> — удача решает больше, чем среднее.</value>
+  </data>
+  <data name="Plan_NoPrices" xml:space="preserve">
+    <value>Нет цен poe.ninja — план не посчитать.</value>
+  </data>
+  <data name="Plan_SomeRunsFailed" xml:space="preserve">
+    <value>
+В {0} из {1} прогонов этот порядок не дошёл до цели — цена по остальным.</value>
+  </data>
+  <data name="Plan_SpentFrom" xml:space="preserve">
+    <value>
+В {0} прогонах песочницы этот путь стоил от </value>
+  </data>
+  <data name="Plan_SpentTo" xml:space="preserve">
+    <value> до </value>
+  </data>
+  <data name="Plan_StageReached" xml:space="preserve">
+    <value> → целей {0}  ·  в среднем {1}</value>
+  </data>
+  <data name="Plan_Stopped" xml:space="preserve">
+    <value>{0}Дальше не посчитать: {1}.</value>
+  </data>
+  <data name="Plan_Title" xml:space="preserve">
+    <value>План до всех целей</value>
+  </data>
+  <data name="Plan_TotalToGoal" xml:space="preserve">
+    <value> до {0} целей</value>
+  </data>
+  <data name="Plan_TotalToReached" xml:space="preserve">
+    <value> до {0} целей</value>
+  </data>
+  <data name="PlatePosition_Above" xml:space="preserve">
+    <value>Над тултипом</value>
+  </data>
+  <data name="PlatePosition_Cursor" xml:space="preserve">
+    <value>У курсора</value>
+  </data>
+  <data name="PlatePosition_Left" xml:space="preserve">
+    <value>Слева от тултипа (нет места — справа)</value>
+  </data>
+  <data name="PlatePosition_Right" xml:space="preserve">
+    <value>Справа от тултипа (нет места — слева)</value>
+  </data>
+  <data name="PlatePosition_TopCenter" xml:space="preserve">
+    <value>Вверху по центру экрана</value>
+  </data>
+  <data name="PlateSettings_FadeIn" xml:space="preserve">
+    <value>Плавное появление</value>
+  </data>
+  <data name="PlateSettings_NameSize" xml:space="preserve">
+    <value>Размер названия</value>
+  </data>
+  <data name="PlateSettings_Opacity" xml:space="preserve">
+    <value>Непрозрачность</value>
+  </data>
+  <data name="PlateSettings_Position" xml:space="preserve">
+    <value>Положение</value>
+  </data>
+  <data name="PlateSettings_Preview" xml:space="preserve">
+    <value>Предпросмотр — в натуральную величину</value>
+  </data>
+  <data name="PlateSettings_PreviewHint" xml:space="preserve">
+    <value>Дешёвое (меньше 2% div) — серым, обычное — белым, от 1 div — белый фон и красная рамка. «▲/▼ %» — изменение цены за неделю, «мало данных» — мало сделок или лотов, цене верить осторожно.</value>
+  </data>
+  <data name="PlateSettings_ResetCaps" xml:space="preserve">
+    <value>СБРОСИТЬ</value>
+  </data>
+  <data name="PlateSettings_Size" xml:space="preserve">
+    <value>Размер плашки</value>
+  </data>
+  <data name="PlateSettings_Title" xml:space="preserve">
+    <value>Размер и вид</value>
+  </data>
+  <data name="PlateSettings_ZoneHints" xml:space="preserve">
+    <value>Подсказки по зонам кампании (PoE 2)</value>
+  </data>
+  <data name="PlateSettings_ZoneHintsHint" xml:space="preserve">
+    <value>При входе в зону кампании слева на экране игры — куда обычно ведёт раскладка и где выход, со схемами. Зону программа узнаёт из лога игры (Client.txt), память игры не читает. Ctrl+Alt+Z — спрятать подсказку до следующей зоны. В городе и убежище подсказки нет. Заметки — на английском, как названия в игре.</value>
+  </data>
+  <data name="Plate_Closest" xml:space="preserve">
+    <value>ближе всего: {0}</value>
+  </data>
+  <data name="Plate_Copied" xml:space="preserve">
+    <value>✓ Скопировано</value>
+  </data>
+  <data name="Plate_DoesNotFit" xml:space="preserve">
+    <value>✕ Не подходит</value>
+  </data>
+  <data name="Plate_FarmTitle" xml:space="preserve">
+    <value>Фарм: {0}</value>
+  </data>
+  <data name="Plate_Fits" xml:space="preserve">
+    <value>✓ Подходит</value>
+  </data>
+  <data name="Plate_ItemTablet" xml:space="preserve">
+    <value>скрижали</value>
+  </data>
+  <data name="Plate_ItemWaystone" xml:space="preserve">
+    <value>камня</value>
+  </data>
+  <data name="Plate_LowData" xml:space="preserve">
+    <value>мало данных</value>
+  </data>
+  <data name="Plate_NoPartFor" xml:space="preserve">
+    <value>В пресете нет части для {0}</value>
+  </data>
+  <data name="Plate_Unidentified" xml:space="preserve">
+    <value>не опознан</value>
+  </data>
+  <data name="Plate_WindowTitle" xml:space="preserve">
+    <value>PoE Helper — цена</value>
+  </data>
+  <data name="Plural_AttemptsFew" xml:space="preserve">
+    <value>ки</value>
+  </data>
+  <data name="Plural_AttemptsMany" xml:space="preserve">
+    <value>ок</value>
+  </data>
+  <data name="Plural_AttemptsOne" xml:space="preserve">
+    <value>ка</value>
+  </data>
+  <data name="Plural_VariantFew" xml:space="preserve">
+    <value>варианта</value>
+  </data>
+  <data name="Plural_VariantMany" xml:space="preserve">
+    <value>вариантов</value>
+  </data>
+  <data name="Plural_VariantOne" xml:space="preserve">
+    <value>вариант</value>
+  </data>
+  <data name="Poe2Db_FarmSource" xml:space="preserve">
+    <value>poe2db.tw (CC BY-NC-SA)</value>
+  </data>
+  <data name="Poe2Db_Source" xml:space="preserve">
+    <value>poe2db.tw (веса — оценки сообщества, CC BY-NC-SA)</value>
+  </data>
+  <data name="Prices_FromCache" xml:space="preserve">
+    <value>{0} · из кэша — poe.ninja недоступен</value>
+  </data>
+  <data name="Prices_Loading" xml:space="preserve">
+    <value>цены загружаются…</value>
+  </data>
+  <data name="Prices_LoadingShort" xml:space="preserve">
+    <value>загрузка…</value>
+  </data>
+  <data name="Prices_RefreshFailed" xml:space="preserve">
+    <value> · обновить не удалось</value>
+  </data>
+  <data name="Prices_Summary" xml:space="preserve">
+    <value>{0} записей · 1 div = {1:0} {2}</value>
+  </data>
+  <data name="Prices_Unavailable" xml:space="preserve">
+    <value>нет цен: poe.ninja недоступен, кэша нет</value>
+  </data>
+  <data name="Prices_Updated" xml:space="preserve">
+    <value>{0} · обновлено {1:HH:mm}</value>
+  </data>
+  <data name="Rarity_Magic" xml:space="preserve">
+    <value>Магический</value>
+  </data>
+  <data name="Rarity_Normal" xml:space="preserve">
+    <value>Обычный</value>
+  </data>
+  <data name="Rarity_Rare" xml:space="preserve">
+    <value>Редкий</value>
+  </data>
+  <data name="Regex_ConfirmReplace" xml:space="preserve">
+    <value>Заменить моды и настройки «{0}» разобранным регексом?</value>
+  </data>
+  <data name="Regex_Copied" xml:space="preserve">
+    <value>Регекс скопирован — в игре откройте тайник, Ctrl+F и вставьте (Ctrl+V).</value>
+  </data>
+  <data name="Regex_CopyCaps" xml:space="preserve">
+    <value>КОПИРОВАТЬ</value>
+  </data>
+  <data name="Regex_CopyTip" xml:space="preserve">
+    <value>Скопировать регекс — вставить в поиск тайника в игре (Ctrl+F)</value>
+  </data>
+  <data name="Regex_Empty" xml:space="preserve">
+    <value>Регекс пуст — отметьте моды или задайте пороги.</value>
+  </data>
+  <data name="Regex_EmptyHint" xml:space="preserve">
+    <value>Отметьте ✓ нужные и ⊘ ненужные моды или задайте тиры и пороги — здесь появится строка поиска для тайника.</value>
+  </data>
+  <data name="Regex_ImportTip" xml:space="preserve">
+    <value>Разобрать регекс из буфера обмена (например, с poe2.re) в эту часть пресета</value>
+  </data>
+  <data name="Regex_Imported" xml:space="preserve">
+    <value>Разобрано: модов {0}</value>
+  </data>
+  <data name="Regex_ImportedRaw" xml:space="preserve">
+    <value>, не распознано {0} (оставлены как есть)</value>
+  </data>
+  <data name="Regex_LengthTip" xml:space="preserve">
+    <value>Длина / лимит строки поиска в игре</value>
+  </data>
+  <data name="Regex_NoLeague" xml:space="preserve">
+    <value>Лига PoE 2 ещё не известна — подождите загрузки цен.</value>
+  </data>
+  <data name="Regex_NoRegexInClipboard" xml:space="preserve">
+    <value>В буфере нет регекса — скопируйте строку поиска (одной строкой).</value>
+  </data>
+  <data name="Regex_Searching" xml:space="preserve">
+    <value>Ищу на трейде ({0})…</value>
+  </data>
+  <data name="Regex_Title" xml:space="preserve">
+    <value>Регекс</value>
+  </data>
+  <data name="Regex_TitleOf" xml:space="preserve">
+    <value>Регекс — {0}</value>
+  </data>
+  <data name="Regex_TradeCaps" xml:space="preserve">
+    <value>ТРЕЙД</value>
+  </data>
+  <data name="Regex_TradeFailed" xml:space="preserve">
+    <value>Трейд не ответил — проверьте интернет; подробности в логе.</value>
+  </data>
+  <data name="Regex_TradeFound" xml:space="preserve">
+    <value>Трейд ({0}): {1} </value>
+  </data>
+  <data name="Regex_TradeMany" xml:space="preserve">
+    <value>больше 10 000</value>
+  </data>
+  <data name="Regex_TradeOpened" xml:space="preserve">
+    <value>лотов — открыто в браузере.</value>
+  </data>
+  <data name="Regex_TradeTip" xml:space="preserve">
+    <value>Найти такие предметы на трейде (лига — как у цен) и открыть поиск в браузере</value>
+  </data>
+  <data name="Regex_TradeUnavailable" xml:space="preserve">
+    <value>Трейд недоступен: {0}.</value>
+  </data>
+  <data name="Sample_AvoidedMod" xml:space="preserve">
+    <value>запрещённый мод</value>
+  </data>
+  <data name="Sample_InCraft" xml:space="preserve">
+    <value>Doom Veil Hubris Circlet — во вкладке «Крафт»</value>
+  </data>
+  <data name="Sample_NotOnNinja" xml:space="preserve">
+    <value>«Strange Thing» — нет на poe.ninja</value>
+  </data>
+  <data name="Sample_PricesLoading" xml:space="preserve">
+    <value>Chaos Orb — цены ещё загружаются, попробуйте через минуту</value>
+  </data>
+  <data name="Sample_Stack" xml:space="preserve">
+    <value>Chaos Orb ×17 (33 ex за шт.)</value>
+  </data>
+  <data name="Sample_TierRarity" xml:space="preserve">
+    <value>T15 рарность</value>
+  </data>
+  <data name="Sample_UncutSkill" xml:space="preserve">
+    <value>Spark 20 (как Uncut Skill Gem 20)</value>
+  </data>
+  <data name="Sample_UncutSupport" xml:space="preserve">
+    <value>Projectile Acceleration III (как Uncut Support Gem 5)</value>
+  </data>
+  <data name="Sample_UniqueRange" xml:space="preserve">
+    <value>Fairgraves' Curse, обычно 12 ex</value>
+  </data>
+  <data name="Sandbox_Applied" xml:space="preserve">
+    <value>Песочница: {0} — {1}.</value>
+  </data>
+  <data name="Sandbox_AppliedRepeat" xml:space="preserve">
+    <value>Песочница: {0} — {1}{2}.</value>
+  </data>
+  <data name="Sandbox_ChoosePage" xml:space="preserve">
+    <value>Песочница: сначала выберите класс предмета — нужны моды poe2db.</value>
+  </data>
+  <data name="Sandbox_Chosen" xml:space="preserve">
+    <value>выбран </value>
+  </data>
+  <data name="Sandbox_ExpectedTries" xml:space="preserve">
+    <value> (в среднем нужно ≈ {0:0})</value>
+  </data>
+  <data name="Sandbox_Fractured" xml:space="preserve">
+    <value>закреплён </value>
+  </data>
+  <data name="Sandbox_Hint" xml:space="preserve">
+    <value>Копия предмета: нажмите ▶ у действия в «Следующем шаге» — исход случайный, по весам poe2db.</value>
+  </data>
+  <data name="Sandbox_ItemTitle" xml:space="preserve">
+    <value>Предмет</value>
+  </data>
+  <data name="Sandbox_NoTargetAfter" xml:space="preserve">
+    <value>цели нет: {0} попыт{1}</value>
+  </data>
+  <data name="Sandbox_NothingChanged" xml:space="preserve">
+    <value>ничего не изменилось</value>
+  </data>
+  <data name="Sandbox_ReachedOn" xml:space="preserve">
+    <value>цель на {0}-й попытке</value>
+  </data>
+  <data name="Sandbox_Rerolled" xml:space="preserve">
+    <value>Песочница: варианты раскрытия переброшены (Omen of Abyssal Echoes) — больше перебросить нельзя.</value>
+  </data>
+  <data name="Sandbox_Reveal" xml:space="preserve">
+    <value>Раскрытие десекрейта</value>
+  </data>
+  <data name="Sandbox_RevealBest" xml:space="preserve">
+    <value> · лучший</value>
+  </data>
+  <data name="Sandbox_RevealCanBe" xml:space="preserve">
+    <value> (можно T{0})</value>
+  </data>
+  <data name="Sandbox_RevealFirst" xml:space="preserve">
+    <value>Песочница: сначала раскройте мод десекрейта — выберите один из вариантов.</value>
+  </data>
+  <data name="Sandbox_Spent" xml:space="preserve">
+    <value>Шагов: {0} · потрачено ≈ </value>
+  </data>
+  <data name="Sandbox_SpentPartial" xml:space="preserve">
+    <value> (не у всех валют есть цена)</value>
+  </data>
+  <data name="Sandbox_StoppedAfter" xml:space="preserve">
+    <value>остановлено: {0} попыт{1}, дальше — {2}</value>
+  </data>
+  <data name="Sandbox_Title" xml:space="preserve">
+    <value>Песочница</value>
+  </data>
+  <data name="Status_WaitingForGame" xml:space="preserve">
+    <value>— (появится, когда игра будет на переднем плане)</value>
+  </data>
+  <data name="Steps_Alchemy" xml:space="preserve">
+    <value>4 случайных мода, предмет станет редким</value>
+  </data>
+  <data name="Steps_ApplyTip" xml:space="preserve">
+    <value>Применить в песочнице: копия предмета, исход случайный по весам poe2db</value>
+  </data>
+  <data name="Steps_Attempt" xml:space="preserve">
+    <value>попытка ≈ </value>
+  </data>
+  <data name="Steps_Best" xml:space="preserve">
+    <value>лучший</value>
+  </data>
+  <data name="Steps_BestChance" xml:space="preserve">
+    <value> Лучший шанс за попытку: {0} — {1}</value>
+  </data>
+  <data name="Steps_BestChanceNoPrices" xml:space="preserve">
+    <value>Лучший шанс: {0} — {1}. Цен poe.ninja нет — выгоду не сравнить.</value>
+  </data>
+  <data name="Steps_BestPerHit" xml:space="preserve">
+    <value>, за попадание ≈ </value>
+  </data>
+  <data name="Steps_Cheapest" xml:space="preserve">
+    <value>Выгоднее всего: {0} — ≈ </value>
+  </data>
+  <data name="Steps_Corrupted" xml:space="preserve">
+    <value>Предмет осквернён (Vaal) — валюта на него не действует.</value>
+  </data>
+  <data name="Steps_Dearer" xml:space="preserve">
+    <value> ({0} дороже)</value>
+  </data>
+  <data name="Steps_Echo" xml:space="preserve">
+    <value> · варианты раскрытия можно перебросить один раз</value>
+  </data>
+  <data name="Steps_GoalCount" xml:space="preserve">
+    <value>целей:</value>
+  </data>
+  <data name="Steps_GoalCountTip" xml:space="preserve">
+    <value>Сколько целей собрать на предмете</value>
+  </data>
+  <data name="Steps_Guaranteed" xml:space="preserve">
+    <value>гарантированно: {0}</value>
+  </data>
+  <data name="Steps_LordApprox" xml:space="preserve">
+    <value>≈ из 3 модов {0} при раскрытии; веса лордов неизвестны — считаю поровну</value>
+  </data>
+  <data name="Steps_MagicBecomesRare" xml:space="preserve">
+    <value> · магический предмет станет редким</value>
+  </data>
+  <data name="Steps_MarkTargets" xml:space="preserve">
+    <value>Отметьте цели в каталоге справа (колонка «Цель») — посчитаю шанс получить их каждой валютой. Пока — самые вероятные исходы.</value>
+  </data>
+  <data name="Steps_MissRisk" xml:space="preserve">
+    <value> (снимет цель с шансом {0})</value>
+  </data>
+  <data name="Steps_MissTakesSlot" xml:space="preserve">
+    <value>промах занимает место — убрать: {0}</value>
+  </data>
+  <data name="Steps_MissTotal" xml:space="preserve">
+    <value>; до попадания в среднем </value>
+  </data>
+  <data name="Steps_MostLikely" xml:space="preserve">
+    <value>чаще всего: </value>
+  </data>
+  <data name="Steps_NeedItem" xml:space="preserve">
+    <value>Нужен предмет: Ctrl+Alt+C над предметом PoE 2 в игре или «Из буфера».</value>
+  </data>
+  <data name="Steps_NextStep" xml:space="preserve">
+    <value> · ▶ — следующий шаг</value>
+  </data>
+  <data name="Steps_NoAction" xml:space="preserve">
+    <value>Ни одно действие сейчас не даст цель: нет места, ilvl мал или группа уже занята.</value>
+  </data>
+  <data name="Steps_NoMissLoop" xml:space="preserve">
+    <value>без очистки промаха — не посчитать</value>
+  </data>
+  <data name="Steps_NoMissLoopPrice" xml:space="preserve">
+    <value>без очистки промаха — нет цены {0}</value>
+  </data>
+  <data name="Steps_NoPrice" xml:space="preserve">
+    <value>цена: нет данных poe.ninja</value>
+  </data>
+  <data name="Steps_OnAverage" xml:space="preserve">
+    <value>в среднем: </value>
+  </data>
+  <data name="Steps_PerHit" xml:space="preserve">
+    <value> за попадание</value>
+  </data>
+  <data name="Steps_PerHitEnd" xml:space="preserve">
+    <value> за попадание.</value>
+  </data>
+  <data name="Steps_PerHitHint" xml:space="preserve">
+    <value> За попадание = цена попытки / шанс; у Exalted и костей — вместе с Annulment, которым убирают промах.</value>
+  </data>
+  <data name="Steps_PerfectEssence" xml:space="preserve">
+    <value> · сначала убирает случайный мод</value>
+  </data>
+  <data name="Steps_RepeatTip" xml:space="preserve">
+    <value>Повторять в песочнице, пока не появится новая цель (не больше 1000 попыток) — одной записью в журнале</value>
+  </data>
+  <data name="Steps_RevealApprox" xml:space="preserve">
+    <value>≈ из 3 вариантов при раскрытии; моды лордов не учтены</value>
+  </data>
+  <data name="Steps_Risk" xml:space="preserve">
+    <value>риск {0}</value>
+  </data>
+  <data name="Steps_TierTip" xml:space="preserve">
+    <value>Какие тиры цели считаются попаданием — от лучшего, доступного на этом ilvl</value>
+  </data>
+  <data name="Steps_Title" xml:space="preserve">
+    <value>Следующий шаг</value>
+  </data>
+  <data name="Steps_ToHitOnAverage" xml:space="preserve">
+    <value> до попадания в среднем</value>
+  </data>
+  <data name="Steps_Top2" xml:space="preserve">
+    <value>топ-2</value>
+  </data>
+  <data name="Steps_Top3" xml:space="preserve">
+    <value>топ-3</value>
+  </data>
+  <data name="Steps_TryHint" xml:space="preserve">
+    <value>▶ — попробовать действие в песочнице, на копии предмета</value>
+  </data>
+  <data name="Steps_WithMissLoop" xml:space="preserve">
+    <value>с очисткой промаха</value>
+  </data>
+  <data name="Ui_All" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="Ui_Any" xml:space="preserve">
+    <value>любой</value>
+  </data>
+  <data name="Ui_FromClipboardCaps" xml:space="preserve">
+    <value>ИЗ БУФЕРА</value>
+  </data>
+  <data name="Ui_PrefixesCaps" xml:space="preserve">
+    <value>ПРЕФИКСЫ</value>
+  </data>
+  <data name="Ui_SuffixesCaps" xml:space="preserve">
+    <value>СУФФИКСЫ</value>
+  </data>
+  <data name="Zone_Act" xml:space="preserve">
+    <value>Акт </value>
+  </data>
+  <data name="Zone_Campaign" xml:space="preserve">
+    <value>Кампания</value>
+  </data>
+  <data name="Zone_ClientLogMissing" xml:space="preserve">
+    <value>Client.txt PoE 2 не найден — появится, когда игра будет запущена</value>
+  </data>
+  <data name="Zone_Credit" xml:space="preserve">
+    <value>Заметки и схемы: Path of Levelling 2 (Jared Rabie, MIT)</value>
+  </data>
+  <data name="Zone_Footer" xml:space="preserve">
+    <value>{0} · Ctrl+Alt+Z — скрыть / показать</value>
+  </data>
+  <data name="Zone_Hint" xml:space="preserve">
+    <value>{0}, схем {1}</value>
+  </data>
+  <data name="Zone_HintsFailed" xml:space="preserve">
+    <value>Подсказки по зонам не загрузились — см. лог.</value>
+  </data>
+  <data name="Zone_LastZone" xml:space="preserve">
+    <value>
+Последняя зона: {0} (ур. {1}) — {2}</value>
+  </data>
+  <data name="Zone_LayoutLoading" xml:space="preserve">
+    <value>схема грузится…</value>
+  </data>
+  <data name="Zone_Level" xml:space="preserve">
+    <value>ур. {0}</value>
+  </data>
+  <data name="Zone_NoHint" xml:space="preserve">
+    <value>подсказки нет</value>
+  </data>
+  <data name="Zone_Summary" xml:space="preserve">
+    <value>{0}{1}
+Зон с подсказками: {2}. {3}.</value>
+  </data>
+  <data name="Zone_Town" xml:space="preserve">
+    <value>город / убежище</value>
+  </data>
+  <data name="Zone_WindowTitle" xml:space="preserve">
+    <value>PoE Helper — подсказка по зоне</value>
+  </data>
+</root>

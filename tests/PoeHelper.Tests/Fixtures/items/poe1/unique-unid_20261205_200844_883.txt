@@ -1,0 +1,18 @@
+Item Class: Shields
+Rarity: Unique
+Walnut Spirit Shield
+--------
+Chance to Block: 24%
+Energy Shield: 34
+--------
+Requirements:
+Intelligence: 92
+--------
+Sockets: W W 
+--------
+Item Level: 72
+--------
+{ Implicit Modifier — Damage, Caster }
+8(5-10)% increased Spell Damage
+--------
+Unidentified

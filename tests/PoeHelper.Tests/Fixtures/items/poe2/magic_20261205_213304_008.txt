@@ -1,0 +1,14 @@
+Item Class: Waystones
+Rarity: Magic
+Waystone (Tier 1) of Drought
+--------
+Revives Available: 5
+Pack Size: +7% (augmented)
+Waystone Drop Chance: +15% (augmented)
+--------
+Item Level: 67
+--------
+{ Suffix Modifier "of Drought" (Tier: 1) }
+Players gain 24(24-20)% reduced Flask Charges
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.

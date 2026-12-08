@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Mirror of Kalandra icon (Art/2DItems/Currency/CurrencyDuplicate) -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <AssemblyName>PoeHelper</AssemblyName>
+    <RootNamespace>PoeHelper.App</RootNamespace>
+    <Version>0.5.9</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PoeHelper.Domain\PoeHelper.Domain.csproj" />
+    <ProjectReference Include="..\PoeHelper.Application\PoeHelper.Application.csproj" />
+    <ProjectReference Include="..\PoeHelper.Infrastructure\PoeHelper.Infrastructure.csproj" />
+    <Using Include="PoeHelper.Domain.Common" />
+    <Using Include="PoeHelper.Domain.Crafting" />
+    <Using Include="PoeHelper.Domain.Farming" />
+    <Using Include="PoeHelper.Domain.Pricing" />
+    <Using Include="PoeHelper.Domain.Zones" />
+    <Using Include="PoeHelper.Infrastructure.Capture" />
+    <Using Include="PoeHelper.Infrastructure.Recognition" />
+    <Using Include="PoeHelper.Infrastructure.Poe2Db" />
+    <Using Include="PoeHelper.Infrastructure.Ninja" />
+    <Using Include="PoeHelper.Infrastructure.Trade" />
+    <Using Include="PoeHelper.Infrastructure.Storage" />
+    <Using Include="CommunityToolkit.Mvvm.ComponentModel" />
+    <Using Include="CommunityToolkit.Mvvm.Input" />
+    <Using Include="PoeHelper.App.Composition" />
+    <Using Include="PoeHelper.App.Controls" />
+    <Using Include="PoeHelper.App.Services" />
+    <Using Include="PoeHelper.App.Formatting" />
+    <Using Include="PoeHelper.App.Overlays" />
+    <Using Include="PoeHelper.App.ViewModels.Craft" />
+    <Using Include="PoeHelper.App.ViewModels.Farm" />
+    <Using Include="PoeHelper.Application.Pricing" />
+    <Using Include="PoeHelper.Application.Text" />
+    <Using Include="PoeHelper.Infrastructure.Zones" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Waystone and tablet icons from poe2db, 64 px -->
+    <Resource Include="Assets\Farm\*.png" />
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\app.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Update="Resources\Strings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Strings.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+</Project>

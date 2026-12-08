@@ -1,0 +1,22 @@
+Item Class: Rings
+Rarity: Rare
+Plague Turn
+Sapphire Ring
+--------
+Requires: Level 30
+--------
+Item Level: 53
+--------
+{ Implicit Modifier — Elemental, Cold, Resistance }
++28(20-30)% to Cold Resistance
+--------
+{ Prefix Modifier "Snapping" (Tier: 7) — Damage, Elemental, Lightning, Attack }
+Adds 1 to 20(16-22) Lightning damage to Attacks
+{ Prefix Modifier "Robust" (Tier: 3) — Life }
++79(70-84) to maximum Life
+{ Suffix Modifier "of the Cloud" (Tier: 8) — Elemental, Lightning, Resistance }
++6(6-10)% to Lightning Resistance
+{ Suffix Modifier "of the Augur" (Tier: 5) — Attribute }
++19(17-20) to Intelligence
+{ Suffix Modifier "of the Crystal" (Tier: 5) — Elemental, Fire, Cold, Lightning, Resistance }
++3(3-5)% to all Elemental Resistances

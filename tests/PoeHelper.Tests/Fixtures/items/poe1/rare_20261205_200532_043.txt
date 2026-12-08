@@ -1,0 +1,23 @@
+Item Class: Rings
+Rarity: Rare
+Corruption Eye
+Moonstone Ring
+--------
+Requirements:
+Level: 44
+--------
+Item Level: 71
+--------
+{ Implicit Modifier — Caster, Speed }
+10(7-10)% increased Cast Speed
+--------
+{ Prefix Modifier "Freezing" (Tier: 5) — Damage, Elemental, Cold, Attack }
+Adds 9(8-11) to 16(16-19) Cold Damage to Attacks
+{ Prefix Modifier "Fleet" (Tier: 4) — Defences, Evasion }
++64(61-80) to Evasion Rating
+{ Suffix Modifier "of the Leopard" (Tier: 4) — Attribute }
++37(33-37) to Dexterity
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++33(30-35)% to Fire Resistance
+{ Suffix Modifier "of the Sniper" (Tier: 3) — Attack }
++249(166-250) to Accuracy Rating

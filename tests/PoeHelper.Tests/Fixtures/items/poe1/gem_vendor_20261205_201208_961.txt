@@ -1,0 +1,32 @@
+Item Class: Skill Gems
+Rarity: Gem
+Ancestral Cry
+--------
+Warcry, AoE, Duration
+Level: 1
+Cost: 14 Mana
+Cooldown Time: 8.00 sec
+Use Time: 0.80 sec
+--------
+Requirements:
+Level: 16
+Str: 41
+--------
+Performs a warcry, taunting all nearby enemies to attack the user and exerting subsequent strike attacks. The user and nearby allies gain a buff that  grants elemental resistances.
+--------
+Base duration is 2.50 seconds
+Counts total Power of Enemies in Range
+(Normal Monsters have 1 Power, Magic Monsters 2, Rare Monsters 10, Unique Monsters 20, and Players 5)
+Buff grants +5% to all Elemental Resistances per 5 power, counting a maximum of 30 Power
+Buff grants +1% to all Maximum Elemental
+Resistances per 10 Power, counting a maximum of 30 Power
+Exerts the next 8 Melee Strike Attacks you perform
+(Vaal Attacks, Channelling Attacks, Retaliation Attacks, and Attacks which Repeat cannot be Exerted)
+Exerted Strikes target 2 additional Enemies
+
+Additional Effects From Quality:
+0(0-40)% increased Cooldown Recovery Rate
+--------
+Experience: 1/49 725
+--------
+Place into an item socket to gain this skill. Right click to remove from a socket.

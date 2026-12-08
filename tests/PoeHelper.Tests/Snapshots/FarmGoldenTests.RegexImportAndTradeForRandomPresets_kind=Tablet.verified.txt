@@ -1,0 +1,240 @@
+﻿## 0: Tablet - want All/1 tiers 0-0 rules [Want #% increased Expedition Explosive Area of Effect in Map, Want #% increased Quantity of Waystones found in Map, Want Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute] thresholds [] raw []
+regex [16] cri "a o" "es f"
+terms Want:cri Want:"a o" Want:"es f"
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute, Want #% increased Expedition Explosive Area of Effect in Map, Want #% increased Quantity of Waystones found in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_3039133122"},{"id":"explicit.stat_2777224821"},{"id":"explicit.stat_159726667"}]}]},"sort":{"price":"asc"}} warnings 
+## 1: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased number of Rare Monsters, Want Delirium Fog in Map spawns #% increased Fracturing Mirrors] thresholds [] raw []
+regex [14] "f rare m" act
+terms Want:"f rare m" Want:act
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased number of Rare Monsters, Want Delirium Fog in Map spawns #% increased Fracturing Mirrors] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_3793155082"},{"id":"explicit.stat_551040294"}]}]},"sort":{"price":"asc"}} warnings 
+## 2: Tablet - want Any/1 tiers 0-0 rules [Avoid Map contains # additional Abysses, Avoid Expeditions contain # Vaal Relics in Map, Avoid Ritual Altars in Map allow rerolling Favours # additional times, Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map] thresholds [] raw []
+regex [37] "!all|boo|ics|[+-]?\d+ additional ab"
+terms Avoid:"!all|boo|ics|[+-]?\d+ additional ab"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Ritual Altars in Map allow rerolling Favours # additional times, Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map, Avoid Expeditions contain # Vaal Relics in Map, Avoid Map contains # additional Abysses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_3490187949"},{"id":"explicit.stat_2852112245"},{"id":"explicit.stat_120737942"},{"id":"explicit.stat_1083387327"}]}]},"sort":{"price":"asc"}} warnings 
+## 3: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased chance to contain a Summoning Circle, Want Map Bosses grant #% increased Experience] thresholds [] raw []
+regex [11] "s g" "a s"
+terms Want:"s g" Want:"a s"
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want Map Bosses grant #% increased Experience, Want Map has #% increased chance to contain a Summoning Circle] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_267210597"},{"id":"explicit.stat_3860150265"}]}]},"sort":{"price":"asc"}} warnings 
+## 4: Tablet - want Any/1 tiers 0-0 rules [Want Ritual Favours in Map have #% increased chance to be Omens] thresholds [] raw []
+regex [3] ens
+terms Want:ens
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Ritual Favours in Map have #% increased chance to be Omens] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_4219853180"}]}]},"sort":{"price":"asc"}} warnings 
+## 5: Tablet - want Any/1 tiers 0-0 rules [Avoid The first # unearthed Runic Monsters will be Rare Monsters in Map >= 19, Avoid #% increased number of Rare Expedition Monsters in Map, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit >= 13, Avoid Abyss Pits in Map are twice as likely to have Rewards, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map, Avoid Map has #% increased Magic Monsters, Avoid #% increased Quantity of Waystones dropped by Map Bosses] thresholds [] raw []
+regex [34] "!ewa|art|dep|d ma|es d|ns s|re e"
+terms Avoid:"!ewa|art|dep|d ma|es d|ns s|re e"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Abyss Pits in Map are twice as likely to have Rewards, Avoid Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit, Avoid The first # unearthed Runic Monsters will be Rare Monsters in Map, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid Map has #% increased Magic Monsters, Avoid #% increased Quantity of Waystones dropped by Map Bosses, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map, Avoid #% increased number of Rare Expedition Monsters in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_3963944561"},{"id":"explicit.stat_2694800111"},{"id":"explicit.stat_2722831300"},{"id":"explicit.stat_360553763"},{"id":"explicit.stat_4256531808"},{"id":"explicit.stat_632698321"},{"id":"explicit.stat_3873704640"},{"id":"explicit.stat_1457896329"}]}]},"sort":{"price":"asc"}} warnings 
+## 6: Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Effectiveness of Rare Breach Monsters in Map, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid #% increased Quantity of Items dropped by Map Bosses >= 12, Avoid #% increased Pack Size in Map, Avoid #% increased Quantity of Hiveblood found in Map, Avoid Expeditions contain # Vaal Relics in Map] thresholds [] raw []
+regex [33] "!blo|h m|har|ics|ze i|tity of i"
+terms Avoid:"!blo|h m|har|ics|ze i|tity of i"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Quantity of Hiveblood found in Map, Avoid #% increased Effectiveness of Rare Breach Monsters in Map, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid Expeditions contain # Vaal Relics in Map, Avoid #% increased Pack Size in Map, Avoid #% increased Quantity of Items dropped by Map Bosses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2895378479"},{"id":"explicit.stat_900933517"},{"id":"explicit.stat_3119172063"},{"id":"explicit.stat_2017682521"},{"id":"explicit.stat_2778285247"},{"id":"explicit.stat_2852112245"}]}]},"sort":{"price":"asc"}} warnings 
+## 7: Tablet - want All/1 tiers 0-0 rules [Want Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised >= 52] thresholds [] raw []
+regex [29] "wn ([6-9]\d|5[2-9]|\d{3}) a"
+terms Want:"wn ([6-9]\d|5[2-9]|\d{3}) a"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised >= 52] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_3762913035","value":{"min":52}}]}]},"sort":{"price":"asc"}} warnings 
+## 8: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased Monster Rarity, Want Expeditions contain # Vaal Relics in Map] thresholds [] raw []
+regex [17] "d monster r" ics
+terms Want:"d monster r" Want:ics
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased Monster Rarity, Want Expeditions contain # Vaal Relics in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_4142653832"},{"id":"explicit.stat_2852112245"}]}]},"sort":{"price":"asc"}} warnings 
+## 9: Tablet - want Any/1 tiers 0-0 rules [Avoid #% chance to gain an additional Crystal from Vaal Beacons in Map >= 11, Avoid Ritual Altars in Map allow rerolling Favours # additional times, Avoid #% increased chance Vaal Beacon Chests are Rare in Map, Avoid Map contains # additional Shrines, Avoid #% increased Gold found in Map, Avoid #% increased Experience gain in Map >= 1, Avoid Delirium Monsters in Map have #% increased Pack Size >= 50, Avoid Ritual Favours in Map have #% increased chance to be Omens] thresholds [] raw []
+regex [33] "!gai|all|d g|ens|n c|l sh|m mon"
+terms Avoid:"!gai|all|d g|ens|n c|l sh|m mon"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Experience gain in Map, Avoid #% chance to gain an additional Crystal from Vaal Beacons in Map, Avoid Ritual Altars in Map allow rerolling Favours # additional times, Avoid #% increased Gold found in Map, Avoid Ritual Favours in Map have #% increased chance to be Omens, Avoid #% increased chance Vaal Beacon Chests are Rare in Map, Avoid Map contains # additional Shrines, Avoid Delirium Monsters in Map have #% increased Pack Size] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1940774881"},{"id":"explicit.stat_120737942"},{"id":"explicit.stat_2514439422"},{"id":"explicit.stat_1468737867"},{"id":"explicit.stat_1276056105"},{"id":"explicit.stat_57434274"},{"id":"explicit.stat_3465791711"},{"id":"explicit.stat_4219853180"}]}]},"sort":{"price":"asc"}} warnings 
+## 10: Tablet - want Any/1 tiers 0-0 rules [Avoid Map has #% increased chance to contain Rogue Exiles, Avoid Favours Deferred at Ritual Altars in Map reappear #% sooner >= 28, Avoid Map has # additional random Modifiers, Avoid Map contains # additional Shrines >= 3, Avoid Monsters from Verisium Remnants drop #% increased Verisium] thresholds [] raw []
+regex [24] "!dom|eap|n r|d ve|l sh"
+terms Avoid:"!dom|eap|n r|d ve|l sh"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Map has # additional random Modifiers, Avoid Favours Deferred at Ritual Altars in Map reappear #% sooner, Avoid Map has #% increased chance to contain Rogue Exiles, Avoid Monsters from Verisium Remnants drop #% increased Verisium, Avoid Map contains # additional Shrines] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1352729973"},{"id":"explicit.stat_28208665"},{"id":"explicit.stat_588512487"},{"id":"explicit.stat_1468737867"},{"id":"explicit.stat_3520418269"}]}]},"sort":{"price":"asc"}} warnings 
+## 11: Tablet - want Any/1 tiers 0-0 rules [Avoid Delirium Fog in Map applies #% increased Deliriousness to Players, Avoid Verisium Remnants have #% chance to add an additional Runic Modifier in Map >= 10, Avoid Delirium Monsters in Map have #% increased Pack Size, Avoid Map contains # additional Azmeri Spirits, Avoid Delirium Fog in Map spawns #% increased Fracturing Mirrors, Avoid Map has #% chance to contain four additional Abysses] thresholds [] raw []
+regex [30] "!act|aye|n f|d an|l az|m mon"
+terms Avoid:"!act|aye|n f|d an|l az|m mon"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Delirium Fog in Map spawns #% increased Fracturing Mirrors, Avoid Delirium Fog in Map applies #% increased Deliriousness to Players, Avoid Map has #% chance to contain four additional Abysses, Avoid Verisium Remnants have #% chance to add an additional Runic Modifier in Map, Avoid Map contains # additional Azmeri Spirits, Avoid Delirium Monsters in Map have #% increased Pack Size] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1769611692"},{"id":"explicit.stat_3871299443"},{"id":"explicit.stat_3465791711"},{"id":"explicit.stat_358129101"},{"id":"explicit.stat_551040294"},{"id":"explicit.stat_2890355696"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Azmeri Spirits» на трейде не отличить от похожего мода — найдутся оба.
+## 12: Tablet - want Any/1 tiers 0-0 rules [Want Abysses in Map spawn #% increased Monsters, Want Verisium Remnants have #% chance to add an additional Runic Modifier in Map] thresholds [] raw []
+regex [19] "d an|sed monsters"
+terms Want:"d an|sed monsters"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Verisium Remnants have #% chance to add an additional Runic Modifier in Map, Want Abysses in Map spawn #% increased Monsters] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_944630113"},{"id":"explicit.stat_3871299443"}]}]},"sort":{"price":"asc"}} warnings 
+## 13: Tablet - want Any/1 tiers 0-0 rules [Avoid Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised, Avoid Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute] thresholds [] raw []
+regex [8] !bil|led
+terms Avoid:!bil|led
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised, Avoid Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_3762913035"},{"id":"explicit.stat_937291386"}]}]},"sort":{"price":"asc"}} warnings 
+## 14: Tablet - want Any/1 tiers 0-0 rules [Avoid Monsters have #% increased Effectiveness, Avoid Map has #% increased Magic Monsters, Avoid Delirium Monsters in Map have #% increased Pack Size, Avoid Map contains # additional Essences, Avoid #% chance to gain an additional Crystal from Vaal Beacons in Map, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map] thresholds [] raw []
+regex [44] "!cry|l e|d ma|ns s|m mon|rs have [+-]?\d+%"
+terms Avoid:"!cry|l e|d ma|ns s|m mon|rs have [+-]?\d+%"
+warnings «Monsters have (10–15)% increased Effectiveness» не выделить точно: «rs have #%» совпадёт и с «Abyssal Monsters have (8–12)% increased Effectiveness for each closed Pit, up to 100%».
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% chance to gain an additional Crystal from Vaal Beacons in Map, Avoid Map contains # additional Essences, Avoid Map has #% increased Magic Monsters, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map, Avoid Delirium Monsters in Map have #% increased Pack Size, Avoid Monsters have #% increased Effectiveness, Avoid Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to #%] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2065500219"},{"id":"explicit.stat_3873704640"},{"id":"explicit.stat_3465791711"},{"id":"explicit.stat_395808938"},{"id":"explicit.stat_1940774881"},{"id":"explicit.stat_632698321"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Essences» на трейде не отличить от похожего мода — найдутся оба.
+## 15: Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Experience gain in Map, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid Delirium Encounters in Map are #% more likely to spawn Unique Bosses, Avoid #% increased Rarity of Items found in Map >= 3, Avoid #% increased Expedition Explosive Area of Effect in Map, Avoid Abysses in Map spawn #% increased Monsters, Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map >= 11] thresholds [] raw []
+regex [36] "!f e|cou|dep|e g|ms f|sed monsters"
+terms Avoid:"!f e|cou|dep|e g|ms f|sed monsters"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Expedition Explosive Area of Effect in Map, Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map, Avoid Delirium Encounters in Map are #% more likely to spawn Unique Bosses, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid #% increased Experience gain in Map, Avoid #% increased Rarity of Items found in Map, Avoid Abysses in Map spawn #% increased Monsters] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_57434274"},{"id":"explicit.stat_2722831300"},{"id":"explicit.stat_3962960008"},{"id":"explicit.stat_2306002879"},{"id":"explicit.stat_3039133122"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_1083387327"}]}]},"sort":{"price":"asc"}} warnings 
+## 16: Tablet - want Any/1 tiers 0-0 rules [Want Expeditions contain # Additional Verisium Sentries in Map] thresholds [] raw []
+regex [3] ntr
+terms Want:ntr
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Expeditions contain # Additional Verisium Sentries in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_1109460697"}]}]},"sort":{"price":"asc"}} warnings 
+## 17: Tablet - want Any/1 tiers 0-0 rules [Avoid Unique Monsters have # additional Rare Modifiers, Avoid Map contains # additional Shrines, Avoid #% increased Rarity of Items found in Map >= 12, Avoid Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit >= 9, Avoid Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier, Avoid Delirium Encounters in Map are #% more likely to spawn Unique Bosses >= 30, Avoid #% increased Quantity of Waystones dropped by Map Bosses, Avoid Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare] thresholds [] raw []
+regex [43] "!cou|cul|e an|es d|l sh|ms f|e mod|o be r"
+terms Avoid:"!cou|cul|e an|es d|l sh|ms f|e mod|o be r"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Delirium Encounters in Map are #% more likely to spawn Unique Bosses, Avoid Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit, Avoid Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier, Avoid #% increased Quantity of Waystones dropped by Map Bosses, Avoid Map contains # additional Shrines, Avoid #% increased Rarity of Items found in Map, Avoid Unique Monsters have # additional Rare Modifiers, Avoid Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_3371085671"},{"id":"explicit.stat_1468737867"},{"id":"explicit.stat_2306002879"},{"id":"explicit.stat_360553763"},{"id":"explicit.stat_3732878551"},{"id":"explicit.stat_3962960008"},{"id":"explicit.stat_1457896329"},{"id":"explicit.stat_3979184174"}]}]},"sort":{"price":"asc"}} warnings 
+## 18: Tablet - want Any/1 tiers 0-0 rules [Want Map contains # additional Azmeri Spirits, Want #% increased Quantity of Items dropped by Map Bosses >= 19, Want Map has #% increased chance to contain Essences >= 10, Want Map has #% increased chance to contain Azmeri Spirits] thresholds [] raw []
+regex [96] "azm|([2-9]\d|19|\d{3})% increased quantity of i|([1-9]\d|\d{3})% increased chance to contain e"
+terms Want:"azm|([2-9]\d|19|\d{3})% increased quantity of i|([1-9]\d|\d{3})% increased chance to contain e"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Map contains # additional Azmeri Spirits, Want Map has #% increased chance to contain Azmeri Spirits, Want #% increased Quantity of Items dropped by Map Bosses >= 19, Want Map has #% increased chance to contain Essences] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_358129101"},{"id":"explicit.stat_3119172063","value":{"min":19}},{"id":"explicit.stat_1825943485","value":{"min":10}},{"id":"explicit.stat_3815617979"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Azmeri Spirits» на трейде не отличить от похожего мода — найдутся оба.
+## 19: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased number of Rare Monsters >= 29, Want #% increased Experience gain in Map, Want #% increased Expedition Explosive Placement Range in Map] thresholds [] raw []
+regex [46] "e g" ace "as ([3-9]\d|29|\d{3})% increased n"
+terms Want:"e g" Want:ace Want:"as ([3-9]\d|29|\d{3})% increased n"
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want #% increased Experience gain in Map, Want #% increased Expedition Explosive Placement Range in Map, Want Map has #% increased number of Rare Monsters >= 29] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_3793155082","value":{"min":29}},{"id":"explicit.stat_57434274"},{"id":"explicit.stat_1539368271"}]}]},"sort":{"price":"asc"}} warnings 
+## 20: Tablet - want Any/1 tiers 0-0 rules [Avoid Expeditions contain # Vaal Relics in Map >= 59] thresholds [] raw []
+regex [4] !ics
+terms Avoid:!ics
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Expeditions contain # Vaal Relics in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2852112245"}]}]},"sort":{"price":"asc"}} warnings 
+## 21: Tablet - want Any/1 tiers 0-0 rules [Avoid Map has #% increased chance to contain Rogue Exiles, Avoid Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute, Avoid Map contains # additional Azmeri Spirits, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map, Avoid Map contains #% increased number of Runic Monster Markers >= 56] thresholds [] raw []
+regex [19] "!s s|ark|n r|l az"
+terms Avoid:"!s s|ark|n r|l az"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute, Avoid #% increased chance Vaal Beacons summon additional Monsters in Map, Avoid Map contains #% increased number of Runic Monster Markers, Avoid Map has #% increased chance to contain Rogue Exiles, Avoid Map contains # additional Azmeri Spirits] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1352729973"},{"id":"explicit.stat_159726667"},{"id":"explicit.stat_358129101"},{"id":"explicit.stat_632698321"},{"id":"explicit.stat_1640965354"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Azmeri Spirits» на трейде не отличить от похожего мода — найдутся оба.
+## 22: Tablet - want Any/1 tiers 0-0 rules [Want Deferring Favours at Ritual Altars in Map costs #% reduced Tribute >= 35, Want #% chance for an extra packs of Monsters around Vaal Beacons in Map, Want Delirium Fog in Map dissipates #% slower, Want #% increased chance for Desecrated Currency from Abysses in Map, Want The first # unearthed Runic Monsters will be Rare Monsters in Map >= 38, Want Map has #% increased number of Rare Monsters, Want Map contains # additional Essences] thresholds [] raw []
+regex [56] "cra|l e|p d|rri|r an|f rare m|st ([4-9]\d|3[89]|\d{3})"
+terms Want:"cra|l e|p d|rri|r an|f rare m|st ([4-9]\d|3[89]|\d{3})"
+warnings «Deferring Favours at Ritual Altars in Map costs (20–30)% reduced Tribute»: минимум 35 регексом не выразить — ищется любое значение.
+import Tablet - want Any/1 tiers 0-0 rules [Want #% increased chance for Desecrated Currency from Abysses in Map, Want Map contains # additional Essences, Want Delirium Fog in Map dissipates #% slower, Want Deferring Favours at Ritual Altars in Map costs #% reduced Tribute, Want #% chance for an extra packs of Monsters around Vaal Beacons in Map, Want Map has #% increased number of Rare Monsters, Want The first # unearthed Runic Monsters will be Rare Monsters in Map >= 38] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_1345835998","value":{"min":35}},{"id":"explicit.stat_1359775981"},{"id":"explicit.stat_3350944114"},{"id":"explicit.stat_1710200734"},{"id":"explicit.stat_3963944561","value":{"min":38}},{"id":"explicit.stat_3793155082"},{"id":"explicit.stat_395808938"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Essences» на трейде не отличить от похожего мода — найдутся оба.
+## 23: Tablet - want Any/1 tiers 0-0 rules [Avoid Map contains # additional Summoning Circles, Avoid Breaches in Map have #% increased Pack Size] thresholds [] raw []
+regex [44] "!cles|es in map have [+-]?\d+% increased p"
+terms Avoid:"!cles|es in map have [+-]?\d+% increased p"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Map contains # additional Summoning Circles, Avoid Breaches in Map have #% increased Pack Size] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2839545956"},{"id":"explicit.stat_1210760818"}]}]},"sort":{"price":"asc"}} warnings 
+## 24: Tablet - want Any/1 tiers 0-0 rules [Want Map has #% increased chance to contain Shrines, Want Map has #% chance to contain four additional Abysses, Want #% increased Expedition Explosive Area of Effect in Map, Want Map contains # additional Rare Chests] thresholds [] raw []
+regex [18] "a o|e c|n f|n sh"
+terms Want:"a o|e c|n f|n sh"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want #% increased Expedition Explosive Area of Effect in Map, Want Map contains # additional Rare Chests, Want Map has #% chance to contain four additional Abysses, Want Map has #% increased chance to contain Shrines] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_689816330"},{"id":"explicit.stat_2890355696"},{"id":"explicit.stat_3039133122"},{"id":"explicit.stat_231864447"}]}]},"sort":{"price":"asc"}} warnings 
+## 25: Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Pack Size in Map, Avoid Abysses in Map spawn #% increased Monsters, Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map, Avoid Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht] thresholds [] raw []
+regex [28] "!boo|esh|ze i|sed monsters"
+terms Avoid:"!boo|esh|ze i|sed monsters"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map, Avoid Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht, Avoid #% increased Pack Size in Map, Avoid Abysses in Map spawn #% increased Monsters] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2017682521"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_1083387327"},{"id":"explicit.stat_2433436306"}]}]},"sort":{"price":"asc"}} warnings 
+## 26: Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased number of Rare Expedition Monsters in Map, Avoid Map has # additional random Modifiers >= 37, Avoid #% increased Quantity of Waystones found in Map >= 28] thresholds [] raw []
+regex [16] "!dom|es f|re e"
+terms Avoid:"!dom|es f|re e"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Map has # additional random Modifiers, Avoid #% increased Quantity of Waystones found in Map, Avoid #% increased number of Rare Expedition Monsters in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_2694800111"},{"id":"explicit.stat_588512487"},{"id":"explicit.stat_2777224821"}]}]},"sort":{"price":"asc"}} warnings 
+## 27: Tablet - want All/1 tiers 0-0 rules [Want #% increased Quantity of Waystones dropped by Map Bosses >= 2] thresholds [] raw []
+regex [56] "([2-9]|\d{2}|\d{3})% increased quantity of waystones d"
+terms Want:"([2-9]|\d{2}|\d{3})% increased quantity of waystones d"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want #% increased Quantity of Waystones dropped by Map Bosses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_1457896329","value":{"min":2}}]}]},"sort":{"price":"asc"}} warnings 
+## 28: Tablet - want Any/1 tiers 0-0 rules [Want The first # unearthed Runic Monsters will be Rare Monsters in Map >= 32, Want Unique Monsters have # additional Rare Modifiers] thresholds [] raw []
+regex [33] "e mod|st ([4-9]\d|3[2-9]|\d{3})"
+terms Want:"e mod|st ([4-9]\d|3[2-9]|\d{3})"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Unique Monsters have # additional Rare Modifiers, Want The first # unearthed Runic Monsters will be Rare Monsters in Map >= 32] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_3963944561","value":{"min":32}},{"id":"explicit.stat_3371085671"}]}]},"sort":{"price":"asc"}} warnings 
+## 29: Tablet - want All/1 tiers 0-0 rules [Want #% increased chance Vaal Beacons summon additional Monsters in Map, Want Map contains # additional Abysses] thresholds [] raw []
+regex [31] "ns s" "[+-]?\d+ additional ab"
+terms Want:"ns s" Want:"[+-]?\d+ additional ab"
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want #% increased chance Vaal Beacons summon additional Monsters in Map, Want Map contains # additional Abysses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_632698321"},{"id":"explicit.stat_3490187949"}]}]},"sort":{"price":"asc"}} warnings 
+## 30: Tablet - want Any/1 tiers 0-0 rules [Avoid Map contains # additional Shrines, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid #% increased Expedition Monster Rarity in Map, Avoid #% increased Rarity of Items dropped by Map Bosses, Avoid Delirium Fog in Map applies #% increased Deliriousness to Players] thresholds [] raw []
+regex [35] "!aye|har|y i|l sh|rity of items d"
+terms Avoid:"!aye|har|y i|l sh|rity of items d"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid Delirium Fog in Map applies #% increased Deliriousness to Players, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid #% increased Expedition Monster Rarity in Map, Avoid Map contains # additional Shrines, Avoid #% increased Rarity of Items dropped by Map Bosses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1468737867"},{"id":"explicit.stat_900933517"},{"id":"explicit.stat_2905096233"},{"id":"explicit.stat_4255069232"},{"id":"explicit.stat_1769611692"}]}]},"sort":{"price":"asc"}} warnings 
+## 31: Tablet - want Any/1 tiers 0-0 rules [Avoid # extra packs of Monsters around Vaal Beacons in Map, Avoid #% increased chance Vaal Beacon Chests are Rare in Map, Avoid Delirium Fog in Map applies #% increased Deliriousness to Players, Avoid #% increased Stack size of Simulacrum Splinters found in Map, Avoid Expeditions contain # buried Strongboxes in Map, Avoid Abyss Pits in Map are twice as likely to have Rewards, Avoid #% increased Gold found in Map, Avoid Delirium Monsters in Map have #% increased Pack Size >= 41] thresholds [] raw []
+regex [40] "!d s|aye|d g|n c|s l|m mon|[+-]?\d+ ex"
+terms Avoid:"!d s|aye|d g|n c|s l|m mon|[+-]?\d+ ex"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Stack size of Simulacrum Splinters found in Map, Avoid Expeditions contain # buried Strongboxes in Map, Avoid Delirium Fog in Map applies #% increased Deliriousness to Players, Avoid #% increased Gold found in Map, Avoid #% increased chance Vaal Beacon Chests are Rare in Map, Avoid Abyss Pits in Map are twice as likely to have Rewards, Avoid Delirium Monsters in Map have #% increased Pack Size, Avoid # extra packs of Monsters around Vaal Beacons in Map] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_3294218801"},{"id":"explicit.stat_2514439422"},{"id":"explicit.stat_1769611692"},{"id":"explicit.stat_3836551197"},{"id":"explicit.stat_181823691"},{"id":"explicit.stat_4256531808"},{"id":"explicit.stat_1276056105"},{"id":"explicit.stat_3465791711"}]}]},"sort":{"price":"asc"}} warnings 
+## 32: Tablet - want Any/1 tiers 0-0 rules [Want Delirium Fog in Map lasts # additional seconds before dissipating] thresholds [] raw []
+regex [3] ast
+terms Want:ast
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Delirium Fog in Map lasts # additional seconds before dissipating] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_3226351972"}]}]},"sort":{"price":"asc"}} warnings 
+## 33: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased chance to contain Essences] thresholds [] raw []
+regex [6] "in e"
+terms Want:"in e"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Map has #% increased chance to contain Essences] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_1825943485"}]}]},"sort":{"price":"asc"}} warnings 
+## 34: Tablet - want Any/1 tiers 0-0 rules [Avoid Map contains # additional Essences, Avoid Abysses in Map spawn #% increased Monsters >= 40, Avoid Expeditions contain # Additional Verisium Sentries in Map, Avoid Map contains # additional Abysses >= 54, Avoid #% chance to add a Vaal Beacon Unique Monster to the Map >= 26, Avoid #% increased Quantity of Wombgifts found in Map, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid #% increased Quantity of Waystones dropped by Map Bosses] thresholds [] raw []
+regex [64] "!a v|dep|l e|ntr|es d|f wo|sed monsters|[+-]?\d+ additional ab"
+terms Avoid:"!a v|dep|l e|ntr|es d|f wo|sed monsters|[+-]?\d+ additional ab"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% chance to add a Vaal Beacon Unique Monster to the Map, Avoid Abysses in Map have #% increased chance to lead to an Abyssal Depths, Avoid Map contains # additional Essences, Avoid Expeditions contain # Additional Verisium Sentries in Map, Avoid #% increased Quantity of Waystones dropped by Map Bosses, Avoid #% increased Quantity of Wombgifts found in Map, Avoid Abysses in Map spawn #% increased Monsters, Avoid Map contains # additional Abysses] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_395808938"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_1109460697"},{"id":"explicit.stat_3490187949"},{"id":"explicit.stat_3937291366"},{"id":"explicit.stat_472809816"},{"id":"explicit.stat_2722831300"},{"id":"explicit.stat_1457896329"}]}]},"sort":{"price":"asc"}} warnings «Map contains 1 additional Essences» на трейде не отличить от похожего мода — найдутся оба.
+## 35: Tablet - want Any/1 tiers 0-0 rules [Avoid #% increased Gold found in Map >= 43, Avoid Map contains #% increased number of Runic Monster Markers, Avoid Abysses in Map spawn #% increased Monsters >= 43, Avoid Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised, Avoid Map has #% increased chance to contain Azmeri Spirits, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid #% increased Quantity of Waystones dropped by Map Bosses >= 48, Avoid #% chance to add a Vaal Beacon Unique Monster to the Map] thresholds [] raw []
+regex [39] "!a v|ark|d g|har|es d|n az|s in map s"
+terms Avoid:"!a v|ark|d g|har|es d|n az|s in map s"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Avoid #% chance to add a Vaal Beacon Unique Monster to the Map, Avoid Map contains #% increased number of Runic Monster Markers, Avoid #% increased Gold found in Map, Avoid Delirium Fog in Map spawns #% increased Mirror Shards, Avoid #% increased Quantity of Waystones dropped by Map Bosses, Avoid Map has #% increased chance to contain Azmeri Spirits, Avoid Abysses in Map spawn #% increased Monsters, Avoid Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"not","filters":[{"id":"explicit.stat_1276056105"},{"id":"explicit.stat_1640965354"},{"id":"explicit.stat_944630113"},{"id":"explicit.stat_3762913035"},{"id":"explicit.stat_3815617979"},{"id":"explicit.stat_900933517"},{"id":"explicit.stat_1457896329"},{"id":"explicit.stat_3937291366"}]}]},"sort":{"price":"asc"}} warnings 
+## 36: Tablet - want Any/1 tiers 0-0 rules [Want Map has # additional random Modifiers, Want Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare >= 55] thresholds [] raw []
+regex [54] "dom|([6-9]\d|5[5-9]|\d{3})% increased chance to be r"
+terms Want:"dom|([6-9]\d|5[5-9]|\d{3})% increased chance to be r"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Map has # additional random Modifiers, Want Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare >= 55] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_588512487"},{"id":"explicit.stat_3979184174","value":{"min":55}}]}]},"sort":{"price":"asc"}} warnings 
+## 37: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased chance to contain Rogue Exiles] thresholds [] raw []
+regex [5] "n r"
+terms Want:"n r"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Map has #% increased chance to contain Rogue Exiles] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_1352729973"}]}]},"sort":{"price":"asc"}} warnings 
+## 38: Tablet - want All/1 tiers 0-0 rules [Want Map has #% increased chance to contain Shrines, Want #% increased Quantity of Waystones found in Map >= 42, Want #% increased Quantity of Wombgifts found in Map] thresholds [] raw []
+regex [73] "f wo" "n sh" "([5-9]\d|4[2-9]|\d{3})% increased quantity of waystones f"
+terms Want:"f wo" Want:"n sh" Want:"([5-9]\d|4[2-9]|\d{3})% increased quantity of waystones f"
+warnings 
+import Tablet - want All/1 tiers 0-0 rules [Want #% increased Quantity of Wombgifts found in Map, Want Map has #% increased chance to contain Shrines, Want #% increased Quantity of Waystones found in Map >= 42] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"and","filters":[{"id":"explicit.stat_689816330"},{"id":"explicit.stat_2777224821","value":{"min":42}},{"id":"explicit.stat_472809816"}]}]},"sort":{"price":"asc"}} warnings 
+## 39: Tablet - want Any/1 tiers 0-0 rules [Want Map contains # additional Summoning Circles >= 6, Want Breaches in Map have #% increased Pack Size >= 21, Want Wombgifts have #% chance to drop one Level higher in Map, Want Map has #% increased chance to contain Shrines] thresholds [] raw []
+regex [95] "ghe|n sh|([6-9]|\d{2}|\d{3}) additional su|es in map have ([3-9]\d|2[1-9]|\d{3})% increased p"
+terms Want:"ghe|n sh|([6-9]|\d{2}|\d{3}) additional su|es in map have ([3-9]\d|2[1-9]|\d{3})% increased p"
+warnings 
+import Tablet - want Any/1 tiers 0-0 rules [Want Wombgifts have #% chance to drop one Level higher in Map, Want Map has #% increased chance to contain Shrines, Want Map contains # additional Summoning Circles, Want Breaches in Map have #% increased Pack Size >= 21] thresholds [] raw [] warnings 
+trade {"query":{"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.tablet"}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_uses_remaining","value":{"min":10}}]},{"type":"count","value":{"min":1},"filters":[{"id":"explicit.stat_2839545956","value":{"min":6}},{"id":"explicit.stat_1210760818","value":{"min":21}},{"id":"explicit.stat_2889272422"},{"id":"explicit.stat_689816330"}]}]},"sort":{"price":"asc"}} warnings 

@@ -1,0 +1,34 @@
+Item Class: Bows
+Rarity: Unique
+Fairgraves' Curse
+Artillery Bow
+--------
+Physical Damage: 39-72
+Fire Damage: 80-146 (fire)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.10
+--------
+Requires: Level 45, 80 Dex
+--------
+Item Level: 57
+--------
+{ Implicit Modifier }
+50% reduced Projectile Range
+--------
+Grants Skill: Level 13 Phantasmal Arrow
+--------
+{ Unique Modifier — Damage, Elemental, Fire, Attack }
+Adds 80(76-98) to 146(126-193) Fire Damage
+{ Unique Modifier — Elemental, Fire, Ailment }
+45(30-50)% increased Flammability Magnitude
+{ Unique Modifier — Damage, Elemental, Fire, Ailment }
+10(10-20)% increased Ignite Magnitude
+{ Unique Modifier — Life }
+30% reduced Life Recovery rate
+{ Unique Modifier — Physical }
+-30 Physical Damage taken from Hits
+{ Unique Modifier }
+Attack Hits inflict Spectral Fire for 8 seconds
+--------
+The power of the Allflame rends
+souls just as easily as flesh.

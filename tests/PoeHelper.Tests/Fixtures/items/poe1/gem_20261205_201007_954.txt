@@ -1,0 +1,35 @@
+Item Class: Skill Gems
+Rarity: Gem
+Poisonous Concoction of Bouncing
+--------
+Attack, AoE, Chaos, Projectile, Chaining
+Level: 20 (Max)
+Cost: 10 Mana
+Attack Damage: 100% of base
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 70
+Dex: 155 (unmet)
+--------
+Throws a single bottle that releases a burst when it hits the ground, dealing unarmed attack damage in an area with a chance to poison. The skill chains, bouncing randomly to deal damage multiple times. Can consume charges from a Life flask to add further damage. Requires an empty main hand, and no off-hand weapon.
+--------
+537 to 806 Added Chaos Damage
+Modifiers to number of Projectiles instead apply to the number of times this Skill Chains
+Chains +2 Times
+40% chance to Poison on Hit
+(Poison deals Chaos Damage over time, based on the base Physical and Chaos Damage of the Skill. Multiple instances of Poison stack)
++6% to Critical Strike Chance
+Base radius is 1.8 metres
+Projectiles can Chain when impacting the ground
+Projectiles Chain in random directions
+Consumes 8 Charges per Projectile Fired from 1 Life Flask, if possible
+Added Chaos Damage equal to 18% of Flask's Recovery Amount if Charges were consumed from a Life Flask
+
+Additional Effects From Quality:
+20(0-20)% chance to inflict Withered for 2 seconds on Hit
+(Withered applies 6% increased Chaos Damage Taken, and can be inflicted up to 15 times)
+--------
+Place into an item socket to gain this skill. Right click to remove from a socket.
+--------
+Transfigured

@@ -1,0 +1,25 @@
+Item Class: Claws
+Rarity: Magic
+Terror Claw of Incision
+--------
+Claw
+Physical Damage: 18-71
+Critical Strike Chance: 10.20% (augmented)
+Attacks per Second: 1.50
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 70
+Dex: 113
+Int: 113
+--------
+Sockets: W-W-W 
+--------
+Item Level: 85
+--------
+{ Implicit Modifier — Life, Physical, Attack }
+2% of Physical Attack Damage Leeched as Life
+(Leeched Life is recovered over time. Multiple Leeches can occur simultaneously, up to a maximum rate)
+--------
+{ Suffix Modifier "of Incision" (Tier: 1) — Attack, Critical }
+36(35-38)% increased Critical Strike Chance
