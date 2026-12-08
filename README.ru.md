@@ -77,20 +77,24 @@ dotnet test tests/PoeHelper.Tests -c Release
 
 ## Выпуск релиза
 
-Релиз собирает GitHub Actions ([release.yml](.github/workflows/release.yml)), когда в репозиторий приходит тег `v*`.
+Релиз собирает GitHub Actions ([release.yml](.github/workflows/release.yml)). Изменения следующей версии пишутся
+в начало `CHANGELOG.md`, в раздел «## Не выпущено»: из него берутся заметки к релизу.
 
-1. Указать новую версию в `<Version>` файла `src/PoeHelper.App/PoeHelper.App.csproj`, например `0.6.0`.
-2. В `CHANGELOG.md` переименовать раздел «Не выпущено» в `## 0.6.0 — ДД.ММ.ГГГГ`: из него берутся заметки к релизу.
-3. Закоммитить, поставить тег и отправить:
+**С GitHub:** Actions → Release → Run workflow (ветка `main`), ввести версию, например `0.6.0`. Workflow поставит
+`<Version>` в `src/PoeHelper.App/PoeHelper.App.csproj`, переименует раздел «Не выпущено» в `## 0.6.0 — ДД.ММ.ГГГГ`,
+прогонит тесты, соберёт `PoeHelper.exe`, затем отправит коммит «Release v0.6.0» с тегом `v0.6.0` и создаст релиз
+на GitHub с `PoeHelper.zip`. Если какой-то шаг упал, в репозиторий ничего не отправляется.
 
-   ```powershell
-   git tag v0.6.0
-   git push origin main v0.6.0
-   ```
+**Тегом из локальной копии:** сделать те же правки руками или скриптом `./tools/release/Set-ReleaseVersion.ps1 -Version 0.6.0`,
+закоммитить, затем:
 
-Workflow проверяет, что тег совпадает с `<Version>` и что в `CHANGELOG.md` есть раздел версии, прогоняет тесты, собирает
-`PoeHelper.exe` одним файлом, упаковывает его с файлами лицензий в `PoeHelper.zip` и создаёт релиз на GitHub.
-Если сборка упала — исправить и перенести тег: `git tag -f v0.6.0` и `git push -f origin v0.6.0`.
+```powershell
+git tag v0.6.0
+git push origin main v0.6.0
+```
+
+Workflow проверит, что тег совпадает с `<Version>` и что в `CHANGELOG.md` есть раздел этой версии. Если сборка упала
+уже после отправки тега — исправить и перенести тег: `git tag -f v0.6.0`, `git push -f origin v0.6.0`.
 
 ## Архитектура
 

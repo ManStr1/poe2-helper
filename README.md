@@ -76,20 +76,24 @@ Recognition tests over a screenshot corpus (`Category=Corpus`) are skipped when 
 
 ## Releases
 
-Releases are built by GitHub Actions ([release.yml](.github/workflows/release.yml)) when a `v*` tag is pushed.
+Releases are built by GitHub Actions ([release.yml](.github/workflows/release.yml)). Keep the changes of the next
+version at the top of `CHANGELOG.md` under an unreleased section (`## Не выпущено`); the release notes are taken from it.
 
-1. Set the new version in `<Version>` of `src/PoeHelper.App/PoeHelper.App.csproj`, e.g. `0.6.0`.
-2. In `CHANGELOG.md` turn the unreleased section into `## 0.6.0 — DD.MM.YYYY` (the release notes are taken from it).
-3. Commit, then tag and push:
+**From GitHub:** Actions → Release → Run workflow (branch `main`), enter the version, e.g. `0.6.0`. The workflow sets
+`<Version>` in `src/PoeHelper.App/PoeHelper.App.csproj`, renames the unreleased section to `## 0.6.0 — DD.MM.YYYY`,
+runs the tests, builds `PoeHelper.exe`, then pushes the "Release v0.6.0" commit with the `v0.6.0` tag and creates
+the GitHub release with `PoeHelper.zip`. Nothing is pushed if a step fails.
 
-   ```powershell
-   git tag v0.6.0
-   git push origin main v0.6.0
-   ```
+**From a local tag:** do the same edits by hand or with `./tools/release/Set-ReleaseVersion.ps1 -Version 0.6.0`,
+commit, then:
 
-The workflow checks that the tag matches `<Version>` and that `CHANGELOG.md` has the section, runs the tests, publishes
-the single-file `PoeHelper.exe`, packs it with the license files into `PoeHelper.zip` and creates the GitHub release.
-If it fails, fix the problem, then move the tag: `git tag -f v0.6.0` and `git push -f origin v0.6.0`.
+```powershell
+git tag v0.6.0
+git push origin main v0.6.0
+```
+
+The workflow checks that the tag matches `<Version>` and that `CHANGELOG.md` has the section of that version.
+If it fails after the tag was pushed, fix the problem and move the tag: `git tag -f v0.6.0`, `git push -f origin v0.6.0`.
 
 ## Architecture
 
