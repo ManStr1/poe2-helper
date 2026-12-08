@@ -15,15 +15,28 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           global-json-file: global.json
+      - name: Check version and release notes
+        shell: pwsh
+        run: |
+          $version = $env:GITHUB_REF_NAME.TrimStart('v')
+          $project = [xml](Get-Content src/PoeHelper.App/PoeHelper.App.csproj)
+          $projectVersion = @($project.Project.PropertyGroup.Version | Where-Object { $_ })[0]
+          if ($projectVersion -ne $version) { throw "Tag $env:GITHUB_REF_NAME does not match <Version>$projectVersion</Version> in PoeHelper.App.csproj" }
+          $lines = Get-Content CHANGELOG.md -Encoding utf8
+          $start = [array]::FindIndex([string[]]$lines, [Predicate[string]] { param($l) $l -match "^## $([regex]::Escape($version))(\s|$)" })
+          if ($start -lt 0) { throw "CHANGELOG.md has no '## $version' section" }
+          $end = [array]::FindIndex([string[]]$lines, $start + 1, [Predicate[string]] { param($l) $l -match '^## ' })
+          if ($end -lt 0) { $end = $lines.Count }
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $lines[($start + 1)..($end - 1)] | Set-Content dist/notes.md -Encoding utf8
       - name: Test
         run: dotnet test tests/PoeHelper.Tests -c Release
       - name: Publish
         shell: pwsh
         run: |
-          $version = $env:GITHUB_REF_NAME.TrimStart('v')
           dotnet publish src/PoeHelper.App -c Release -r win-x64 --self-contained true `
             -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
-            -p:EnableCompressionInSingleFile=true -p:DebugType=none -p:Version=$version -o dist/PoeHelper
+            -p:EnableCompressionInSingleFile=true -p:DebugType=none -o dist/PoeHelper
           Copy-Item LICENSE, THIRD-PARTY-NOTICES.md dist/PoeHelper
           Get-ChildItem docs -Filter *.txt | Copy-Item -Destination dist/PoeHelper
           Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -32,4 +45,4 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create $env:GITHUB_REF_NAME dist/PoeHelper.zip --title "PoE Helper $env:GITHUB_REF_NAME" --notes "See CHANGELOG.md."
+        run: gh release create $env:GITHUB_REF_NAME dist/PoeHelper.zip --title "PoE Helper $env:GITHUB_REF_NAME" --notes-file dist/notes.md

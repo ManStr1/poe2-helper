@@ -75,6 +75,23 @@ dotnet test tests/PoeHelper.Tests -c Release
 одобренными снимками в `tests/PoeHelper.Tests/Snapshots`; принять новые — `ACCEPT_SNAPSHOTS=1`.
 Тесты распознавания по корпусу скриншотов (`Category=Corpus`) пропускаются, если папки `corpus/` нет.
 
+## Выпуск релиза
+
+Релиз собирает GitHub Actions ([release.yml](.github/workflows/release.yml)), когда в репозиторий приходит тег `v*`.
+
+1. Указать новую версию в `<Version>` файла `src/PoeHelper.App/PoeHelper.App.csproj`, например `0.6.0`.
+2. В `CHANGELOG.md` переименовать раздел «Не выпущено» в `## 0.6.0 — ДД.ММ.ГГГГ`: из него берутся заметки к релизу.
+3. Закоммитить, поставить тег и отправить:
+
+   ```powershell
+   git tag v0.6.0
+   git push origin main v0.6.0
+   ```
+
+Workflow проверяет, что тег совпадает с `<Version>` и что в `CHANGELOG.md` есть раздел версии, прогоняет тесты, собирает
+`PoeHelper.exe` одним файлом, упаковывает его с файлами лицензий в `PoeHelper.zip` и создаёт релиз на GitHub.
+Если сборка упала — исправить и перенести тег: `git tag -f v0.6.0` и `git push -f origin v0.6.0`.
+
 ## Архитектура
 
 Clean Architecture, в слое WPF — MVVM. Зависимости направлены внутрь; это, как и лимит в 300 строк на тип,

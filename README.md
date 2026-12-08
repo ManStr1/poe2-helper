@@ -74,6 +74,23 @@ The tests run offline on fixtures in `tests/PoeHelper.Tests/Fixtures`. Crafting 
 approved snapshots in `tests/PoeHelper.Tests/Snapshots`; set `ACCEPT_SNAPSHOTS=1` to accept new ones.
 Recognition tests over a screenshot corpus (`Category=Corpus`) are skipped when `corpus/` is absent.
 
+## Releases
+
+Releases are built by GitHub Actions ([release.yml](.github/workflows/release.yml)) when a `v*` tag is pushed.
+
+1. Set the new version in `<Version>` of `src/PoeHelper.App/PoeHelper.App.csproj`, e.g. `0.6.0`.
+2. In `CHANGELOG.md` turn the unreleased section into `## 0.6.0 — DD.MM.YYYY` (the release notes are taken from it).
+3. Commit, then tag and push:
+
+   ```powershell
+   git tag v0.6.0
+   git push origin main v0.6.0
+   ```
+
+The workflow checks that the tag matches `<Version>` and that `CHANGELOG.md` has the section, runs the tests, publishes
+the single-file `PoeHelper.exe`, packs it with the license files into `PoeHelper.zip` and creates the GitHub release.
+If it fails, fix the problem, then move the tag: `git tag -f v0.6.0` and `git push -f origin v0.6.0`.
+
 ## Architecture
 
 Clean Architecture with MVVM in the WPF layer. Dependencies point inwards and are checked by tests,
